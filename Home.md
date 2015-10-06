@@ -1,7 +1,6 @@
-# TauLabs Wiki
+# dRonin wiki
 
-## Forum
-[http://forum.taulabs.org/](http://forum.taulabs.org/)
+Ported from Tau Labs wiki.  Updates/cleanup to come.
 
 ## Targets that run Tau Labs
 

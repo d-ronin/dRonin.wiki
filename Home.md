@@ -14,18 +14,19 @@ This is a partial list of targets(flight controller) that run the Tau Labs softw
 * [Quanton](http://www.quantec-networks.de/shop/en/quanton/1/quanton-flight-control-rev.-1) - powerful STM32F4 based platform with large amounts of connectivity including 8 PWM in and 8 PWM out, and four serial ports.  Fully navigation capable.
 * [Gemini](http://www.team-blacksheep.com/products/prod:gemini) - mini FPV hex racer from Team Black Sheep that uses Colibri flight controller (derivative of Quanton).
 * [Copter Control](http://www.openpilot.org/products/openpilot-coptercontrol-platform/) - Older STM32F1 based platform.  Legacy support and not recommended for new designs.
+* [[OpenNaze/Naze32|OpenNaze Naze32]] - Popular STM32F1 platform, basic support, can't yet be flashed from GCS.
 
-Schematics and board layouts for open source hardware designs are available in [/flight/targets/](https://github.com/TauLabs/TauLabs/tree/next/flight/targets).
+Schematics and board layouts for open source hardware designs are available in [/flight/targets/](https://github.com/d-ronin/dronin/tree/next/flight/targets).
 
 ## Getting started
 
- * **Download software [here](https://github.com/TauLabs/TauLabs/releases)**
- * Having problems with the GCS on windows on an intel graphics based PC? Look [here](https://github.com/TauLabs/TauLabs/wiki/Running-the-GCS-on-non-OpenGL-2.1-capable-systems)
+ * **Download software [here](https://github.com/d-ronin/dronin/releases)**
+ * Having problems with the GCS on windows on an intel graphics based PC? Look [here](https://github.com/d-ronin/dronin/wiki/Running-the-GCS-on-non-OpenGL-2.1-capable-systems)
  * A guide for getting started flying can be found [[here|Configuring-your-new-board-for-basic-flight]].
  * A great movie can be found [[here|http://vimeo.com/86279413]]
- * The best place to to ask questions is either on [irc](http://taulabs.org/webchat.html) (freenode.net #taulabs) or on the [forums](http://forums.taulabs.org).
- * For instructions on using the [Android GCS](https://play.google.com/store/apps/details?id=org.taulabs.androidgcs&hl=en)  please see the [[Android Users Guide]].
- * To follow the cutting edge development here are the builds from next.  Do not use these unless you know what you are doing.  [Next builds](http://jenkins.taulabs.org/artifacts/)
+ * The best place to to ask questions is on IRC(freenode.net #dronin).
+ * For instructions on using the [Tau Labs Android GCS](https://play.google.com/store/apps/details?id=org.taulabs.androidgcs&hl=en)  please see the [[Android Users Guide]].
+ * To follow the cutting edge development here are the builds from next.  Do not use these unless you know what you are doing.  [Next builds](#soon)
  * [[FAQs]]
 
 ## Developer Documentation ##

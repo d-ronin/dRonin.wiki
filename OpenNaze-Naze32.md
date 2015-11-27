@@ -8,9 +8,10 @@ Tau Labs now offers basic support for the [OpenNaze rev. 4](https://github.com/B
 - Autotune
 - UART on receiver pins
 - Serial receivers
+- ADC
 
 ##Currently Unsupported
-- ADC
+- GCS flashing
 - Barometer
 - Magnetometer
 

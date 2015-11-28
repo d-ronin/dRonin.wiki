@@ -1,8 +1,8 @@
-If you have a crash or problem with the GCS (or firmware) filing a bug report is the best way to bring it to the developers attention and get it resolved.  You can create one [by clicking this link](https://github.com/TauLabs/TauLabs/issues/new). It is important that the bug report be as clear and specific as possible.
+If you have a crash or problem with the GCS (or firmware) filing a bug report is the best way to bring it to the developers attention and get it resolved.  You can create one [by clicking this link](https://github.com/d-roin/dronin/issues/new). It is important that the bug report be as clear and specific as possible.
 
 ### Minimal information should include
 * Your operating system
-* The version of the software you are running (provide the git hash from "About Tau Labs GCS") and specify if you built it yourself or if it is a downloaded version
+* The version of the software you are running (provide the git hash from "About dRonin GCS") and specify if you built it yourself or if it is a downloaded version
 
 ### For a crash please include
 * Please describe as specifically as possible the steps that led up to the crash

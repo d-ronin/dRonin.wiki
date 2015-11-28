@@ -13,7 +13,7 @@ This is a partial list of targets(flight controller) that run the Tau Labs softw
 * [[FlyingF4|Creating a FlyingF4 from scratch]] - STM32F4 based discovery board but needs a shield to provide sensors.
 * [Quanton](http://www.quantec-networks.de/shop/en/quanton/1/quanton-flight-control-rev.-1) - powerful STM32F4 based platform with large amounts of connectivity including 8 PWM in and 8 PWM out, and four serial ports.  Fully navigation capable.
 * [Gemini](http://www.team-blacksheep.com/products/prod:gemini) - mini FPV hex racer from Team Black Sheep that uses Colibri flight controller (derivative of Quanton).
-* [Copter Control](http://www.openpilot.org/products/openpilot-coptercontrol-platform/) - Older STM32F1 based platform.  Legacy support and not recommended for new designs.
+* [CC3D](http://www.openpilot.org/products/openpilot-coptercontrol-platform/) - Older STM32F1 based platform.  Legacy support and not recommended for new designs.
 * [[OpenNaze/Naze32|OpenNaze Naze32]] - Popular STM32F1 platform, basic support, can't yet be flashed from GCS.
 
 Schematics and board layouts for open source hardware designs are available in [/flight/targets/](https://github.com/d-ronin/dronin/tree/next/flight/targets).

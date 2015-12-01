@@ -22,7 +22,8 @@
 
 ## Additional documentation
 
-* [Doxygen Documentation for Flight Code](http://taulabs.org/TauLabs/doxygen/flight/html/index.html)
+* [Doxygen documentation for flight code](http://ci.bertie.nz/dronin/docs/flight/html/)
+* [Doxygen documentation for ground code](http://ci.bertie.nz/dronin/docs/ground/html/)
 
 ## Open
 

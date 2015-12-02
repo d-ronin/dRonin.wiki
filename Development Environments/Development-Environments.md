@@ -20,12 +20,12 @@ The code for this project is stored in github.  There are various ways to get th
 
 You can grab a read-only clone of the source like this:
 
-    git clone git://github.com/TauLabs/TauLabs.git
+    git clone git://github.com/d-ronin/dronin.git
 
 ## If you would like to contribute back to the project ##
 
 * [Create an account on github](https://github.com/signup/free).
-* Go to the [TauLabs](https://github.com/TauLabs/TauLabs) github page.
+* Go to the [dRonin](https://github.com/d-ronin/dronin) github page.
 * Follow the github [instructions for forking](https://help.github.com/articles/fork-a-repo) the repository into your account.
   * Forks the repository
   * Shows you how to get a local clone of your fork
@@ -37,26 +37,26 @@ You may also want to take a look at some of the other articles in the [BootCamp 
 
 ## If you have direct commit access to the TauLabs project ##
 
-**NOTE**: This section only applies to a few people who are admins of the project.  If you aren't an admin for TauLabs, you should skip this section.
+**NOTE**: This section only applies to a few people who are admins of the project.  If you aren't an admin for dRonin, you should skip this section.
 
-If you have direct commit to the TauLabs repo, you can clone like this to get a read-write copy:
+If you have direct commit to the dRonin repo, you can clone like this to get a read-write copy:
 
-	git clone git@github.TauLabs/TauLabs.git
+	git clone git@github.com:d-ronin/dRonin.git
 
 # Adding git remotes for other developers #
 
 The github workflow for contributing means that most developers will work primarily in their own fork of the source tree.  To see their feature branches, you'll need to add their fork as a "remote" in your git clone.
 
-You can see a list of all github forks of the source tree here on the [Network Members Page](/TauLabs/TauLabs/network/members).
+You can see a list of all github forks of the source tree here on the [Network Members Page](/d-ronin/dRonin/network/members).
 
 Here are the git commands to add remotes for the recently active forks (alphabetical order):
 
-	git remote add gh-elafargue git://github.com/elafargue/TauLabs.git
-	git remote add gh-guilhermito git://github.com/guilhermito/TauLabs.git
-	git remote add gh-kenz git://github.com/kubark42/TauLabs.git
-	git remote add gh-lilvinz git://github.com/lilvinz/TauLabs.git
-	git remote add gh-peabody124 git://github.com/peabody124/TauLabs.git
-	git remote add gh-stac git://github.com/solidgoldbomb/TauLabs.git
+	git remote add gh-mlyle git://github.com/mlyle/dronin.git
+	git remote add gh-tracernz git://github.com/tracernz/dronin.git
+	git remote add gh-mluessi git://github.com/mluessi/dronin.git
+	git remote add gh-dustin git://github.com/dustin/dronin.git
+	git remote add gh-fujin git://github.com/fujin/dronin.git
+	git remote add gh-BrainFPV git://github.com/BrainFPV/dronin.git
 
 You can update all of your remotes like this:
 
@@ -64,10 +64,8 @@ You can update all of your remotes like this:
 
 You can create a branch from one of these remotes like this:
 
-    git checkout -tb myfeaturebranch gh-peabody124/somebranch
+    git checkout -tb myfeaturebranch gh-mlyle/somebranch
 
-**NOTE**: Some of the admins of the project work directly within the TauLabs repository.  You will find their feature branches in the `upstream` remote named like `<username>/somefeature`.
-
-# Submitting Code To TauLabs #
+# Submitting Code To dRonin #
 
 Found a bug?  Want to add a new feature?  Please read over the [Contributing Page](Contributing) for some helpful advice before you start coding.

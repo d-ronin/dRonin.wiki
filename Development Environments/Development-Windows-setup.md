@@ -27,10 +27,10 @@ The following has been validated as providing a working build environment on Win
 
 Start a shell using the "Git bash" program shortcut.
 
-Clone the repository to your computer by typing `git clone https://github.com/taulabs/taulabs`
+Clone the repository to your computer by typing `git clone https://github.com/d-ronin/dronin`
 
-Type this command to install a bash_profile suitable for developing the project: `cp taulabs/make/winx86/bash_profile ~/.bash_profile`.   Next, ensure that the bash_profile is executable by typing `chmod 755 ~/.bash_profile` .  You may have to edit bash_profile if you have changed any installation paths from the default. Then exit from the terminal and start a new "Git bash" instance.
+Type this command to install a bash_profile suitable for developing the project: `cp dronin/make/winx86/bash_profile ~/.bash_profile`.   Next, ensure that the bash_profile is executable by typing `chmod 755 ~/.bash_profile` .  You may have to edit bash_profile if you have changed any installation paths from the default. Then exit from the terminal and start a new "Git bash" instance.
 
-Next, change into the taulabs source directory with `cd taulabs` and type `make arm_sdk_install` to install the ARM SDK tools.  Next run `make openssl_install` to install openssl and associated utilities.
+Next, change into the dRonin source directory with `cd dronin` and type `make arm_sdk_install` to install the ARM SDK tools.  Next run `make openssl_install` to install openssl and associated utilities.
 
 After this you can type `make all` and compile everything!

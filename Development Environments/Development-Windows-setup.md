@@ -2,7 +2,7 @@ This page describes the procedures for setting up a Windows machine to compile _
 
 ## Download Required Programs ##
 
-Git - http://git-scm.com/downloads
+Git 2.6.3 - http://git-scm.com/downloads (older versions of git_bash have problems with the Makefiles so be sure you're on a recent build.  Version 2.6.3 has been confirmed working.)
 
 Python 2.7.4 - http://www.python.org/download/releases/2.7.4/
 

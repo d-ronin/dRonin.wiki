@@ -58,6 +58,8 @@ Following table is overview of all data sent by the module. OpenTx Name is equal
 |Revo|Yes|Yes|
 |Sparky|Yes|No|
 |Sparky2|Yes|Yes|
+|BrainFPV|Yes|Yes*|
+ *BrainFPV only supports inverted serial on the Main Port, if using Flx Port for S.PORT an external inverter is required.
 
 ##### OpenTx
 Successfuly tested with version 2.0.8 and 2.1.0. Some older versions had some bugs regarding telemetry.

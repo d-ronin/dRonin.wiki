@@ -156,7 +156,7 @@ Build the GCS by invoking the top level makefile like this:
 
 To run the GCS after building it:
 
-	./build/ground/gcs/bin/taulabsgcs
+	./build/ground/gcs/bin/drgcs
 
 **Note:** You should never need to run the GCS as root.
 

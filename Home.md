@@ -2,7 +2,7 @@
 
 Ported from Tau Labs wiki.  Updates/cleanup to come.
 
-## Targets that run Tau Labs
+## Targets that run dRonin
 
 This is a partial list of targets(flight controller) that run the Tau Labs software stack.
 

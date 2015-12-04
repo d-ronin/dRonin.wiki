@@ -1,4 +1,4 @@
-**Note: this S.Port module applies to "D16" mode telemetry. If you are using D8 mode (i.e. Sensor Hub) then see [this](https://github.com/TauLabs/TauLabs/wiki/User-Guide:-FrSKY-Sensor-Hub) article for the Sensor Hu  module. Different receivers either use D8 or D16 mode, so make sure you check what your receiver uses. E.g. D4R-SB uses D16.**
+**Note: this S.Port module applies to "D16" mode telemetry. If you are using D8 mode (i.e. Sensor Hub) then see [this](https://github.com/d-ronin/dRonin/wiki/User-Guide:-FrSKY-Sensor-Hub) article for the Sensor Hub  module. Different receivers either use D8 or D16 mode, so make sure you check what your receiver uses. E.g. D4R-SB uses D16.**
 
 FrSKY S.PORT telemetry module enables your board to send UAVO data to any FrSky receiver equipped by SmartPort.
 
@@ -68,4 +68,4 @@ Successfuly tested with version 2.0.8 and 2.1.0. Some older versions had some bu
 All receivers with SmartPort should be supported. I've tested this only with X8R though.
 
 ### More sensors on one S.PORT
-SmartPort is enginered as bus, so theoretically it's possible to connect more sensors to it parallel with your TauLabs FC. We also have positive reports from some users this really works in practice. TauLabs uses fixed sensor ID 0x1B, so your sensors must have different IDs assigned (it can be changed by FrSky Servo Channel Changer). With newer OpenTx(>=2.1.0) there is no longer problem with telemetry items duplicity, so battery voltage can be monitored by both your flight controller and FLVSS sensor and you can distinguish them in OpenTx!
+SmartPort is enginered as bus, so theoretically it's possible to connect more sensors to it parallel with your dRonin FC. We also have positive reports from some users this really works in practice. dRonin uses fixed sensor ID 0x1B, so your sensors must have different IDs assigned (it can be changed by FrSky Servo Channel Changer). With newer OpenTx(>=2.1.0) there is no longer problem with telemetry items duplicity, so battery voltage can be monitored by both your flight controller and FLVSS sensor and you can distinguish them in OpenTx!

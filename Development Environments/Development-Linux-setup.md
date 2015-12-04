@@ -1,6 +1,6 @@
 # Linux: Building and Packaging #
 
-This page describes the procedures for setting up a Linux machine to compile _TauLabs_ software (GCS, firmware and complete packages).
+This page describes the procedures for setting up a Linux machine to compile _dRonin_ software (GCS, firmware and complete packages).
 
 ## Prerequisites ##
 
@@ -56,13 +56,13 @@ Learn more about git on its [official website](http://git-scm.com/), the [Git Co
 
 Initial clone:
 
-	git clone git://github.com/TauLabs/TauLabs.git
+	git clone https://github.com/d-ronin/dRonin/
 
-Change current directory to ~/code/TauLabs:
+Change current directory to ~/code/dRonin:
 
-	cd ~/code/TauLabs
+	cd ~/code/dRonin
 
-From here this tutorial will assume that your current working directory is `~/code/TauLabs`.
+From here this tutorial will assume that your current working directory is `~/code/dRonin`.
 
 To pull the latest changes:
 
@@ -89,11 +89,11 @@ The steps in this section:
 Installing these tools only within your workspace (rather than for the entire system) is a design goal.  This provides two main features:
 
 * The tools in your workspace can evolve separately from the versions required by your distribution.
-* Installing tools for TauLabs does not destabilize any of the other tools already installed on your PC.
+* Installing tools for dRonin does not destabilize any of the other tools already installed on your PC.
 
 ### Installing the QT build tools ###
 
-The QT tools are a required component for compiling and running the TauLabs software.  The Makefile will automatically download and install the required version by running this command from the top of your workspace:
+The QT tools are a required component for compiling and running the dRonin software.  The Makefile will automatically download and install the required version by running this command from the top of your workspace:
 
 	make qt_sdk_install
 
@@ -172,7 +172,7 @@ Install ARM tools:
 
 ## Android GCS Tools ##
 
-**This step is only required if you plan to build the TauLabs Android GCS app.**
+**This step is only required if you plan to build the dRonin Android GCS app.**
 
 First, we need to install a java compiler and ant build tool.  We use the default for your distribution:
 

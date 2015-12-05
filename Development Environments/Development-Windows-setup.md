@@ -32,3 +32,5 @@ Type this command to install a bash_profile suitable for developing the project:
 Next, change into the dRonin source directory with `cd dronin` and type `make arm_sdk_install` to install the ARM SDK tools.  Next run `make openssl_install` to install openssl and associated utilities.
 
 After this you can type `make all` and compile everything!
+
+You may have to add "C:\Qt\Qt5.5.1\5.5\mingw492_32\bin" (for Qt version 5.5.1) to your system PATH to run GCS.

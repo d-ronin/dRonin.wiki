@@ -12,8 +12,6 @@ DD - http://www.chrysocome.net/downloads/dd-0.6beta3.zip
 
 JDK (only required for compiling Android GCS)- http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
 
-Win32 OpenSSL - http://slproweb.com/products/Win32OpenSSL.html
-
 ## Install Required Programs ##
 
 The following has been validated as providing a working build environment on Windows Server 2008 R2 when using the default paths that the installers provide.

@@ -8,8 +8,6 @@ Python 2.7.4 - http://www.python.org/download/releases/2.7.4/
 
 Qt 5.5.0 - http://download.qt.io/archive/qt/5.5/5.5.0/qt-opensource-windows-x86-mingw492-5.5.0.exe (use version with MinGW included, and make sure you check it on installation)
 
-DD - http://www.chrysocome.net/downloads/dd-0.6beta3.zip
-
 JDK (only required for compiling Android GCS)- http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
 
 ## Install Required Programs ##

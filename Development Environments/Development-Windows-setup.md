@@ -1,4 +1,4 @@
-This page describes the procedures for setting up a Windows machine to compile _TauLabs_ firmware and GCS software. 
+This page describes the procedures for setting up a Windows machine to compile dRonin firmware and GCS software. 
 
 ## Download Required Programs ##
 
@@ -8,13 +8,13 @@ Python 2.7.4 - http://www.python.org/download/releases/2.7.4/
 
 Qt 5.5.0 - http://download.qt.io/archive/qt/5.5/5.5.0/qt-opensource-windows-x86-mingw492-5.5.0.exe (use version with MinGW included, and make sure you check it on installation)
 
-JDK (only required for compiling Android GCS)- http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
+JDK (only required for compiling Android GCS) - http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
 
 ## Install Required Programs ##
 
 The following has been validated as providing a working build environment on Windows Server 2008 R2 when using the default paths that the installers provide.
 
-1. Install git. You will use this to clone the TauLabs repository to your machine. It also provides a bash shell and other Unix-like tools.
+1. Install git. You will use this to clone the dRonin repository to your machine. It also provides a bash shell and other Unix-like tools.
 2. Install Python 2.7.4. Python is used when building firmware.
 4. Install Qt SDK. Qt provides much of the GUI framework behind GCS.  Also, the compiler and some necessary Unix command line tools are provided.
 6. Install JDK if you want to compile AndroidGCS

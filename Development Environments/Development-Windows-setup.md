@@ -21,7 +21,7 @@ The following has been validated as providing a working build environment on Win
 
 ## Setup to build
 
-Start a shell using the "Git bash" program shortcut.
+Start a shell using the "Git bash" program shortcut in the right-click context menu.
 
 Clone the repository to your computer by typing `git clone https://github.com/d-ronin/dronin`
 

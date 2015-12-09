@@ -1,6 +1,6 @@
 **This is a work in progress and needs help**
 
-Once your have a Tau Labs compatible board, it is time to get it configured and ready for flight. Please follow the steps in this section carefully and with attention to detail.  The information in this wiki is merely a guideline and may be out of date.
+Once your have a dRonin compatible board, it is time to get it configured and ready for flight. Please follow the steps in this section carefully and with attention to detail. The information in this wiki is merely a guideline and may be out of date.
 
 [[GCS User Guides]]
 
@@ -11,7 +11,7 @@ Once your have a Tau Labs compatible board, it is time to get it configured and 
 * [[Plane-Tips-and-Tricks]]
 * [[Level Triming|Level-Triming]]
 
-## Multirotor
+## Multirotors
 
 **Please remove all propellers from the airframe before beginning this portion.**
 
@@ -22,7 +22,7 @@ Mount your board on the airframe, and verify on the primary flight display that 
 
 ### Setup Wizard
 
-For setting up a multirotor there is a setup wizard that will help with many of the steps.  This can be activated by selecting "Vehicle Setup Wizard" from the "Tools" menu (thanks to m_thread for the hard work on this). This wizard should walk you through the following steps:
+For setting up a multirotor there is a setup wizard that will help with many of the steps. This can be activated by selecting "Vehicle Setup Wizard" from the "Tools" menu. This wizard should walk you through the following steps:
 
 * Update the board firmware to a version that matches the GCS
 * Configure the input type (may not perform automatically for all targets)
@@ -31,7 +31,7 @@ For setting up a multirotor there is a setup wizard that will help with many of 
 * Set the minimal pulse duration for the outputs
 * Save those settings to the board
 
-If you are using a target that says it does not support configuring the input type, please do this manually (see instructions for your particular target).  After saving this, please power cycle the board.
+If you are using a target that says it does not support configuring the input type, please do this manually (see instructions for your particular target). After saving this, please power cycle the board.
 
 If your vehicle type isn't listed, you'll need to use a [[Custom Frame Type]].
 

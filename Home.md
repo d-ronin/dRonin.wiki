@@ -1,18 +1,22 @@
-# dRonin wiki
 ![dRonin Logo](https://github.com/d-ronin/dRonin/blob/next/branding/gcs_logo_256.png?raw=true)
-
+# dRonin wiki
 Ported from Tau Labs wiki.  Updates/cleanup to come.
 
 ## Targets that run dRonin
 
-This is a partial list of targets(flight controller) that run the dRonin software stack.
+This is a partial list of targets (flight controllers) that run the dRonin software stack.
 
-* [[Flying F3|Creating-a-FlyingF3-from-scratch]] - cheap (<15$) commercially available STM32F3 based platform system.  Typically requires a shield to break out the connectors or some manual wiring. Capable of RTH and PH.
+### Full support
+* [BrainFPV](http://brainfpv.com/) Small and light STM32F4 with integrated OSD
+* [AeroQuad32](http://aeroquad.com/showwiki.php?title=AeroQuad32-Flight-Control-Board-v2) STM32F4 flight controller
 * [[Sparky]] - small single sided STM32F3 flight controller. Capable of altitude hold, RTH and PH. [more information here](http://buildandcrash.blogspot.com/2013/05/sparky-testing-and-building-no-crashing.html)
 * [[Sparky2]] - more powerful STM32F4 version of Sparky with integrated radio. Capable of altitude hold, RTH and PH and navigation. [more information here](http://buildandcrash.blogspot.com/2014/08/sparky-20-and-taulink.html)
 * [[RevoMini|RevoMini]] - OpenPilot STM32F4 based board.
 * [Quanton](http://www.quantec-networks.de/shop/en/quanton/1/quanton-flight-control-rev.-1) - powerful STM32F4 based platform with large amounts of connectivity including 8 PWM in and 8 PWM out, and four serial ports.  Fully navigation capable.
 * [Gemini](http://www.team-blacksheep.com/products/prod:gemini) - mini FPV hex racer from Team Black Sheep that uses Colibri flight controller (derivative of Quanton).
+
+### Limited support
+* [[Discovery F3 (Flying F3)|Creating-a-FlyingF3-from-scratch]] - cheap (<15$) commercially available STM32F3 based platform system.  Typically requires a shield to break out the connectors or some manual wiring. Capable of RTH and PH.
 * [CC3D](http://www.openpilot.org/products/openpilot-coptercontrol-platform/) - Older STM32F1 based platform.  Legacy support and not recommended for new designs.
 * [[OpenNaze/Naze32|OpenNaze Naze32]] - Popular STM32F1 platform, basic support, can't yet be flashed from GCS.
 

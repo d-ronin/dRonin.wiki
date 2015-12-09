@@ -1,10 +1,11 @@
 # dRonin wiki
+![dRonin Logo](https://github.com/d-ronin/dRonin/blob/next/branding/gcs_logo_256.png?raw=true)
 
 Ported from Tau Labs wiki.  Updates/cleanup to come.
 
 ## Targets that run dRonin
 
-This is a partial list of targets(flight controller) that run the Tau Labs software stack.
+This is a partial list of targets(flight controller) that run the dRonin software stack.
 
 * [[Flying F3|Creating-a-FlyingF3-from-scratch]] - cheap (<15$) commercially available STM32F3 based platform system.  Typically requires a shield to break out the connectors or some manual wiring. Capable of RTH and PH.
 * [[Sparky]] - small single sided STM32F3 flight controller. Capable of altitude hold, RTH and PH. [more information here](http://buildandcrash.blogspot.com/2013/05/sparky-testing-and-building-no-crashing.html)

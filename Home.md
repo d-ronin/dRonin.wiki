@@ -1,12 +1,12 @@
 ![dRonin Logo](https://github.com/d-ronin/dRonin/blob/next/branding/gcs_logo_256.png?raw=true)
-dRonin is an autopilot/flight controller firmware for flight controllers in the Tau Labs/OpenPilot family. It's aimed at a variety of use cases: acro/racing, autonomous flight and vehicle research. dRonin is production ready and released under the GPL.
+dRonin is an autopilot/flight controller firmware for flight controllers in the OpenPilot/Tau Labs family. It's aimed at a variety of use cases: acro/racing, autonomous flight and vehicle research.
 
 ## Getting started
  * **Download the latest preview release of dRonin [here](https://github.com/d-ronin/dronin/releases)**
  * The best place to to ask questions is on IRC [#dronin on freenode.net](https://webchat.freenode.net/?channels=#dronin).
  * A guide for getting started flying can be found [[here|Configuring-your-new-board-for-basic-flight]].
  * A great "getting started" video can be found [[here|http://vimeo.com/86279413]]
- * To follow the cutting edge, build from the "next" branch. Do not use these unless you know what you are doing. Builds will soon be available.
+ * To follow the cutting edge, build from the "next" branch. Do not use these unless you know what you are doing.
  * For instructions on using the [Tau Labs Android GCS](https://play.google.com/store/apps/details?id=org.taulabs.androidgcs&hl=en) please see the [[Android Users Guide]].
  * Having problems with the GCS on Windows with Intel graphics? Look [here](https://github.com/d-ronin/dronin/wiki/Running-the-GCS-on-non-OpenGL-2.1-capable-systems)
  * [[FAQs]]

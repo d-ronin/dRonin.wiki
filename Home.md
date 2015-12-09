@@ -1,19 +1,21 @@
 ![dRonin Logo](https://github.com/d-ronin/dRonin/blob/next/branding/gcs_logo_256.png?raw=true)
 # dRonin wiki
-Ported from Tau Labs wiki.  Updates/cleanup to come.
+Ported from Tau Labs wiki.
 
 ## Targets that run dRonin
 
 This is a partial list of targets (flight controllers) that run the dRonin software stack.
 
-### Full support
-* [BrainFPV](http://brainfpv.com/) Small and light STM32F4 with integrated OSD
-* [AeroQuad32](http://aeroquad.com/showwiki.php?title=AeroQuad32-Flight-Control-Board-v2) STM32F4 flight controller
-* [[Sparky]] - small single sided STM32F3 flight controller. Capable of altitude hold, RTH and PH. [more information here](http://buildandcrash.blogspot.com/2013/05/sparky-testing-and-building-no-crashing.html)
+### Full support STM32F4 boards
+* [BrainFPV](http://brainfpv.com/) Small and light with integrated OSD
+* [AeroQuad32](http://aeroquad.com/showwiki.php?title=AeroQuad32-Flight-Control-Board-v2)
 * [[Sparky2]] - more powerful STM32F4 version of Sparky with integrated radio. Capable of altitude hold, RTH and PH and navigation. [more information here](http://buildandcrash.blogspot.com/2014/08/sparky-20-and-taulink.html)
-* [[RevoMini|RevoMini]] - OpenPilot STM32F4 based board.
-* [Quanton](http://www.quantec-networks.de/shop/en/quanton/1/quanton-flight-control-rev.-1) - powerful STM32F4 based platform with large amounts of connectivity including 8 PWM in and 8 PWM out, and four serial ports.  Fully navigation capable.
-* [Gemini](http://www.team-blacksheep.com/products/prod:gemini) - mini FPV hex racer from Team Black Sheep that uses Colibri flight controller (derivative of Quanton).
+* [[RevoMini|RevoMini]] - OpenPilot board.
+* [Quanton](http://www.quantec-networks.de/shop/en/quanton/1/quanton-flight-control-rev.-1) - powerful platform with large amounts of connectivity including 8 PWM in and 8 PWM out, and four serial ports. Fully navigation capable.
+* [Gemini](http://www.team-blacksheep.com/products/prod:gemini) - mini FPV hex racer from Team Black Sheep that uses the Colibri flight controller, a derivative of the Quanton
+
+### Full support STM32F3 boards
+* [[Sparky]] - small single sided flight controller. Capable of altitude hold, RTH and PH. [more information here](http://buildandcrash.blogspot.com/2013/05/sparky-testing-and-building-no-crashing.html)
 
 ### Limited support
 * [[Discovery F3 (Flying F3)|Creating-a-FlyingF3-from-scratch]] - cheap (<15$) commercially available STM32F3 based platform system.  Typically requires a shield to break out the connectors or some manual wiring. Capable of RTH and PH.
@@ -24,14 +26,15 @@ Schematics and board layouts for open source hardware designs are available in [
 
 ## Getting started
 
- * **Download software [here](https://github.com/d-ronin/dronin/releases)**
- * Having problems with the GCS on windows on an intel graphics based PC? Look [here](https://github.com/d-ronin/dronin/wiki/Running-the-GCS-on-non-OpenGL-2.1-capable-systems)
- * A guide for getting started flying can be found [[here|Configuring-your-new-board-for-basic-flight]].
- * A great movie can be found [[here|http://vimeo.com/86279413]]
+ * **Download the latest preview release of dRonin [here](https://github.com/d-ronin/dronin/releases)**
  * The best place to to ask questions is on IRC(freenode.net #dronin).
- * For instructions on using the [Tau Labs Android GCS](https://play.google.com/store/apps/details?id=org.taulabs.androidgcs&hl=en)  please see the [[Android Users Guide]].
- * To follow the cutting edge development here are the builds from next.  Do not use these unless you know what you are doing.  [Next builds](#soon)
+ * A guide for getting started flying can be found [[here|Configuring-your-new-board-for-basic-flight]].
+ * A great "getting started" video can be found [[here|http://vimeo.com/86279413]]
+ * To follow the cutting edge, build from the "next" branch. Do not use these unless you know what you are doing. Builds will soon be available.
+ * For instructions on using the [Tau Labs Android GCS](https://play.google.com/store/apps/details?id=org.taulabs.androidgcs&hl=en) please see the [[Android Users Guide]].
+ * Having problems with the GCS on windows on an intel graphics based PC? Look [here](https://github.com/d-ronin/dronin/wiki/Running-the-GCS-on-non-OpenGL-2.1-capable-systems)
  * [[FAQs]]
+
 
 ## Developer Documentation ##
 * [[Developer Documentation|Development-Developer-Documentation]]

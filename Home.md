@@ -2,7 +2,7 @@
 
 ## Getting started
  * **Download the latest preview release of dRonin [here](https://github.com/d-ronin/dronin/releases)**
- * The best place to to ask questions is on IRC(freenode.net #dronin).
+ * The best place to to ask questions is on IRC [#dronin on freenode.net](https://webchat.freenode.net/?channels=#dronin).
  * A guide for getting started flying can be found [[here|Configuring-your-new-board-for-basic-flight]].
  * A great "getting started" video can be found [[here|http://vimeo.com/86279413]]
  * To follow the cutting edge, build from the "next" branch. Do not use these unless you know what you are doing. Builds will soon be available.
@@ -10,15 +10,14 @@
  * Having problems with the GCS on windows on an intel graphics based PC? Look [here](https://github.com/d-ronin/dronin/wiki/Running-the-GCS-on-non-OpenGL-2.1-capable-systems)
  * [[FAQs]]
 
-## Targets that run dRonin
-This is a partial list of targets (flight controllers) that run the dRonin software stack.
+## Flight Controllers that can run dRonin
 
 ### Fully supported STM32F4 boards
 * [BrainFPV](http://brainfpv.com/) Small and light with integrated OSD
 * [AeroQuad32](http://aeroquad.com/showwiki.php?title=AeroQuad32-Flight-Control-Board-v2)
-* [[Sparky2]] - more powerful version of Sparky1 with integrated radio. Capable of altitude hold, RTH and PH and navigation.
+* [[Sparky2]] - more powerful version of Sparky1 with integrated radio.
 * [[RevoMini|RevoMini]] - OpenPilot board.
-* [Quanton](http://www.quantec-networks.de/shop/en/quanton/1/quanton-flight-control-rev.-1) - Powerful platform with large amounts of connectivity including 8 PWM in and 8 PWM out, and four serial ports. Fully navigation capable.
+* [Quanton](http://www.quantec-networks.de/shop/en/quanton/1/quanton-flight-control-rev.-1) - Powerful platform with large amounts of connectivity including 8 PWM in and 8 PWM out, and four serial ports.
 * [Gemini](http://www.team-blacksheep.com/products/prod:gemini) - Mini FPV hex racer from Team Black Sheep that uses the Colibri flight controller, a derivative of the Quanton
 
 ### Fully supported STM32F3 boards

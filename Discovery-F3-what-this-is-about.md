@@ -6,8 +6,7 @@ Its features are:
 * L3GD20 gyro
 * LSM303 accelerometer and magnetometer
 * Optional SPI MS5611 when using the appropriate shield
-* FreeRTOS based flight control software
-* compatible to Tau Labs
+* ChibiOS based flight control software
 * 10 PWM inputs, 10 PWM outputs
 * 2 general purpose UARTs each with selectable 3V or 5V power supply (3 additional unused)
 * 1 I2C for adding external sensors (unused)

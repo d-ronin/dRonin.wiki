@@ -5,14 +5,14 @@ If you haven't done so already, head over to the [Development Environments](deve
 ## Not a coder? ##
 
 That's not a problem.  There are several ways you can help still
-* Get an account on the forums and in [[IRC|irc]] and help out other users
+* Join the google group and [[IRC|irc]] to help out other users
 * Contribute to the documentation on the wiki
 * [[Help test new code|Reviews-needing-flight-testing]]
 
 ## Contacting the developers? ##
 
 The developers can be found in two main places:
-* The [dRonin google group](https://groups.google.com/forum/#!forum/dronin)
+* The [dRonin](https://groups.google.com/forum/#!forum/dronin) google group
 * The [#dronin channel](irc://chat.freenode.net/dronin) on freenode.net
 
 ## Looking for something to work on? ##
@@ -23,7 +23,7 @@ If you have your own idea that you want to explore, great! But if you'd like to 
 
 First, check if the issue you've found has already been reported:
 * Search the [list of open issues](https://github.com/d-ronin/dronin/issues?sort=created&state=open).
-* Search the [dRonin forum](http://forums.dronin.org) for any open discussion on the issue.
+* Search the [dRonin](https://groups.google.com/forum/#!forum/dronin) google group for any open discussion on the issue.
 
 If you don't see the issue in any of those places, head over the the [issue tracker](https://github.com/d-ronin/dronin/issues?sort=created&state=open) and write up your bug report.
 
@@ -37,9 +37,9 @@ If you have your own idea that you want to explore, great!
 
 Before you get started, you'll want to find out if anyone else is already working on something similar (or identical!).  If this feature has been requested already, there might also be some good discussion about how to get it done.
 * Search the [list of open issues](https://github.com/d-ronin/dronin/issues?sort=created&state=open).
-* Search the [dRonin forum](http://forums.dronin.org) for any open discussion on the feature.
+* Search the [dRonin](https://groups.google.com/forum/#!forum/dronin) google group for any open discussion on the feature.
 
-If you don't see any sign of the feature you want to add in any of those places, you should start a discussion thread in the [dRonin forum](http://forums.dronin.org) describing your feature as clearly as possible.  This thread will be the place where other users and developers can help you work out some of the details about how best to implement the feature.  Once some of the details have been worked out, you can get started with the code.
+If you don't see any sign of the feature you want to add in any of those places, you should start a discussion thread in the [dRonin](https://groups.google.com/forum/#!forum/dronin) google group describing your feature as clearly as possible.  This thread will be the place where other users and developers can help you work out some of the details about how best to implement the feature.  Once some of the details have been worked out, you can get started with the code.
 
 When adding your first feature to the code base, you might want to ask if one of the developers is available to mentor you through the process.  It's not that difficult but you might find it easier with a guide for the first time.
 

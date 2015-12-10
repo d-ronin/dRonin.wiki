@@ -1,7 +1,5 @@
 This is a port of the [Tau Labs](http://taulabs.org) software to the [STM32F3 Discovery](http://www.st.com/internet/evalboard/product/254044.jsp) board.<br>
-Its name is 'FlyingF3'.<br> 
-
-There is also a target 'DiscoveryF3' that is the minimal code to run but does not use the built in sensors.
+Its name is 'FlyingF3'.
 
 Its features are:
 * STM32F303 72MHz 32bit ARM cortex-m4 power with hardware fpu

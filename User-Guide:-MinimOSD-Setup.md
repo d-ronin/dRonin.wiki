@@ -1,6 +1,6 @@
 Project Homepage: https://code.google.com/p/minimosd-extra/
 
-If you are looking for an OSD to use with TauLabs, MinimOSD is the only option that I am aware of at the moment.
+__Note__: The MSP telemetry protocol is now supported so [MWOSD](https://github.com/ShikOfTheRa/scarab-osd/releases) can be used, it offers a richer feature set than minimosd-extra and is actively developed.
 
 MinimOSD works by taking a Mavlink data-stream via serial and then displaying that data on the OSD (based on how you configure MinimOSD). Tau Labs uses UAVTalk and therefore is not natively able to communicate with the MinimOSD. Luckily Tau Labs has a UAVTalk to Mavlink Module.
 

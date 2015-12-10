@@ -18,6 +18,7 @@ The following has been validated as providing a working build environment on Win
 2. Install Python 2.7.4. Python is used when building firmware.
 4. Install Qt SDK. Qt provides much of the GUI framework behind GCS.  Also, the compiler and some necessary Unix command line tools are provided.
 6. Install JDK if you want to compile AndroidGCS
+7. Install NSIS Unicode if you want to build installer packages.
 
 ## Setup to build
 
@@ -27,7 +28,7 @@ Clone the repository to your computer by typing `git clone https://github.com/d-
 
 Type this command to install a bash_profile suitable for developing the project: `cp dronin/make/winx86/bash_profile ~/.bash_profile`.   Next, ensure that the bash_profile is executable by typing `chmod 755 ~/.bash_profile` .  You may have to edit bash_profile if you have changed any installation paths from the default. Then exit from the terminal and start a new "Git bash" instance.
 
-Next, change into the dRonin source directory with `cd dronin` and type `make arm_sdk_install` to install the ARM SDK tools.  Next run `make openssl_install` to install openssl and associated utilities.
+Next, change into the dRonin source directory with `cd dronin` and type `make arm_sdk_install` to install the ARM SDK tools.  Next run `make openssl_install` to install openssl and associated utilities.  Finally, run `make zip_install` to install zip compression tools used in packaging.
 
 After this you can type `make all` and compile everything!
 

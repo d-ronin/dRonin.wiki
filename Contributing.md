@@ -12,7 +12,7 @@ That's not a problem.  There are several ways you can help still
 ## Contacting the developers? ##
 
 The developers can be found in two main places:
-* The [dRonin forum](http://forums.dronin.org) _COMING SOON_
+* The [dRonin google group](https://groups.google.com/forum/#!forum/dronin)
 * The [#dronin channel](irc://chat.freenode.net/dronin) on freenode.net
 
 ## Looking for something to work on? ##

@@ -1,4 +1,4 @@
-This is a port of the [Tau Labs](http://taulabs.org) software to the [STM32F3 Discovery](http://www.st.com/internet/evalboard/product/254044.jsp) board.<br>
+This is a port of the dRonin software to the [STM32F3 Discovery](http://www.st.com/internet/evalboard/product/254044.jsp) board.
 Its name is 'FlyingF3'.
 
 Its features are:

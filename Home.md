@@ -27,9 +27,9 @@ As of December 2015, dRonin is in being actively developed.
 * [[Sparky]] - Small single sided flight controller. Fully supported.
 * [[Discovery F3 (Flying F3)|Creating-a-FlyingF3-from-scratch]] - cheap (<15$) commercially available STM32F3 based platform system.  Typically requires a shield to break out the connectors or some manual wiring. Capable of RTH and PH. Informally supported.
 
-### STM32F1 boards, limited support, navigation features unavailable
+### STM32F1 boards, limited support, some features like navigation are unavailable
 * [[OpenNaze/Naze32|OpenNaze Naze32]] - Popular platform, basic support, can't yet be flashed from GCS. dRonin also works on Naze32-based brushed flight controllers such as the Quanum Pico/Micro Scisky32.
-* [CC3D](http://www.openpilot.org/products/openpilot-coptercontrol-platform/) - Older platform. Legacy support and not recommended for new designs.
+* [CC3D](http://www.openpilot.org/products/openpilot-coptercontrol-platform/) - Popular older platform.
 
 Schematics and board layouts for open source hardware designs are available in [/flight/targets/](https://github.com/d-ronin/dronin/tree/next/flight/targets).
 

@@ -1,4 +1,4 @@
-There are two techniques, both of which finish up the same way, but the **Halt** method is more user-friendly whereas the **Rescue** method will work with bricked boards
+There are two techniques, both of which finish up the same way, but the **Halt** method is more user-friendly whereas the **Rescue** method will even work with boards stuck in a reboot loop due to invalid settings.
 
 #Halt method
 * Start the GCS

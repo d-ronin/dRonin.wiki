@@ -6,7 +6,7 @@ Git 2.6.3 or later - http://git-scm.com/downloads (older versions of git_bash ha
 
 Python 2.7.x - get the latest Python 2.7.x release from http://www.python.org/download/releases
 
-Qt 5.5.1 - http://download.qt.io/archive/qt/5.5/5.5.1/qt-opensource-windows-x86-mingw492-5.5.1.exe (use version with MinGW included, and make sure you check it on installation)
+Qt 5.5.0 - http://download.qt.io/archive/qt/5.5/5.5.0/qt-opensource-windows-x86-mingw492-5.5.0.exe (use version with MinGW included, and make sure you check it on installation). Stick with 5.5.0, don't try to get a more recent release yet.
 
 JDK (only required for compiling Android GCS) - http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
 
@@ -32,4 +32,4 @@ Next, change into the dRonin source directory with `cd dronin` and type `make ar
 
 After this you can type `make all` and compile everything!
 
-You will need to add "C:\Qt\Qt5.5.1\5.5\mingw492_32\bin" and "C:\Qt\Qt5.5.1\Tools\mingw492_32\bin" (for Qt version 5.5.1) to your system PATH to run regular GCS builds from the build directory. Skipping this step will lead to errors about missing DLLs such as `Qt5Cored.dll`.
+You will need to add "C:\Qt\Qt5.5.0\5.5\mingw492_32\bin" (for Qt version 5.5.0) to your system PATH to run regular GCS builds from the build directory. Skipping this step will lead to errors about missing DLLs such as `Qt5Cored.dll`.

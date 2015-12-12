@@ -3,7 +3,7 @@
 3. [[Flash the bootloader|User Guide: Updating The Bootloader]]
 4. [[Flash the firmware|Flashing-firmware]]
 
-Attention: The Discover F3 board needs to be set up properly for the HSE clock to work:
+Attention: The Discovery F3 board needs to be set up properly for the HSE clock to work:
 – SB12 closed, SB17 open, R33 removed
 – SB18, R32, C22, C23, X2 = don't care
 (thx ala42 for pointing this out)

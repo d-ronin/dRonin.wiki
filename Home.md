@@ -12,6 +12,7 @@ As of December 2015, dRonin is in being actively developed. dRonin seeks to impr
  * For instructions on using the [Tau Labs Android GCS](https://play.google.com/store/apps/details?id=org.taulabs.androidgcs&hl=en) please see the [[Android Users Guide]].
  * Having problems with the GCS on Windows with Intel graphics? Look [here](https://github.com/d-ronin/dronin/wiki/Running-the-GCS-on-non-OpenGL-2.1-capable-systems)
  * [[FAQs]]
+ * If you'd like to help us build a web site, please visit the [dRonin Web Site planning wiki](https://github.com/d-ronin/d-ronin.github.io/wiki)
 
 ## Flight Controllers that can run dRonin
 

@@ -12,7 +12,7 @@ Make sure your package manager is up to date
 
 You'll need a host compiler (gcc/g++), build-related tools (make, patch, gdb) and wget for retrieving files from the Internet.
 
-	sudo apt-get install build-essential gdb wget debhelper
+	sudo apt-get install build-essential gdb wget debhelper ccache
 
 If you are running a 64-bit version of Ubuntu, you'll also need to install 32-bit compatibility libraries. You can tell if you have a 64-bit version by running this:
 

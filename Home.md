@@ -15,7 +15,8 @@ As of December 2015, dRonin is in being actively developed. dRonin seeks to impr
 
 ## Flight Controllers that can run dRonin
 
-### STM32F4 boards, fully supported
+### STM32F4 Controllers
+These boards support all features (subject to hardware limitations).
 * [BrainFPV](http://brainfpv.com/) Small and light with integrated OSD
 * [AeroQuad32](http://aeroquad.com/showwiki.php?title=AeroQuad32-Flight-Control-Board-v2)
 * [[Sparky2]] - more powerful version of Sparky1 with integrated radio.
@@ -23,16 +24,17 @@ As of December 2015, dRonin is in being actively developed. dRonin seeks to impr
 * [Quanton](http://www.quantec-networks.de/shop/en/quanton/1/quanton-flight-control-rev.-1) - Powerful platform with large amounts of connectivity including 8 PWM in and 8 PWM out, and four serial ports.
 * [Gemini](http://www.team-blacksheep.com/products/prod:gemini) - Mini FPV hex racer from Team Black Sheep that uses the Colibri flight controller, a derivative of the Quanton
 
-### STM32F3 boards
+### STM32F3 Controllers
+These boards support all features except PicoC scripting (subject to hardware limitations).
 * [[Sparky]] - Small single sided flight controller. Fully supported.
 * [[Discovery F3 (Flying F3)|Creating-a-FlyingF3-from-scratch]] - cheap (<15$) commercially available STM32F3 based platform system.  Typically requires a shield to break out the connectors or some manual wiring. Capable of RTH and PH. Informally supported.
 
-### STM32F1 boards, limited support, some features like navigation are unavailable
+### STM32F1 Controllers
+These boards support only a limited feature set. Navigation is not supported.
 * [[OpenNaze/Naze32|OpenNaze Naze32]] - Popular platform, basic support, can't yet be flashed from GCS. dRonin also works on Naze32-based brushed flight controllers such as the Quanum Pico/Micro Scisky32.
 * [CC3D](http://www.openpilot.org/products/openpilot-coptercontrol-platform/) - Popular older platform.
 
-Schematics and board layouts for open source hardware designs are available in [/flight/targets/](https://github.com/d-ronin/dronin/tree/next/flight/targets).
-
 ## Developer Documentation ##
+* Schematics and board layouts for open source hardware designs are available in [/flight/targets/](https://github.com/d-ronin/dronin/tree/next/flight/targets)
 * [[Developer Documentation|Development-Developer-Documentation]]
 * [[Creating a bug report]]

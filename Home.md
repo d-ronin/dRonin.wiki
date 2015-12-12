@@ -19,7 +19,7 @@ As of December 2015, dRonin is in being actively developed. dRonin seeks to impr
 * [BrainFPV](http://brainfpv.com/) Small and light with integrated OSD
 * [AeroQuad32](http://aeroquad.com/showwiki.php?title=AeroQuad32-Flight-Control-Board-v2)
 * [[Sparky2]] - more powerful version of Sparky1 with integrated radio.
-* [[OP Revolution|RevoMini]] - OpenPilot Revolution board.
+* [[Revolution|RevoMini]] - OpenPilot Revolution board.
 * [Quanton](http://www.quantec-networks.de/shop/en/quanton/1/quanton-flight-control-rev.-1) - Powerful platform with large amounts of connectivity including 8 PWM in and 8 PWM out, and four serial ports.
 * [Gemini](http://www.team-blacksheep.com/products/prod:gemini) - Mini FPV hex racer from Team Black Sheep that uses the Colibri flight controller, a derivative of the Quanton
 

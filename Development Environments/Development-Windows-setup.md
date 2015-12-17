@@ -2,7 +2,7 @@ This page describes the procedures for setting up a Windows machine to compile d
 
 ## Download Required Programs ##
 
-Git 2.6.3 or later - http://git-scm.com/downloads (older versions of git_bash have problems with the Makefiles so be sure you're on a recent build.  Version 2.6.3 has been confirmed working.) (Try the 32-bit version if the 64-bit version is causing problems.)
+Git 2.6.4 or later - http://git-scm.com/downloads - Older versions of git_bash have problems with the Makefiles so be sure you're on a recent build. Version 2.6.4 has been confirmed working. Try the 32-bit version if the 64-bit version is causing problems. On Windows 10 build 1511, you MUST the use the 32-bit version of git 2.6.4 or later, otherwise you'll get a fatal error.
 
 Python 2.7.x - get the latest Python 2.7.x release from http://www.python.org/download/releases
 
@@ -19,6 +19,7 @@ The following has been validated as providing a working build environment on Win
 4. Install Qt SDK. Qt provides much of the GUI framework behind GCS.  Also, the compiler and some necessary Unix command line tools are provided.
 6. Install JDK if you want to compile AndroidGCS
 7. Install NSIS Unicode if you want to build installer packages.
+8. Setup your paths. You will need to add "C:\Qt\Qt5.5.0\5.5\mingw492_32\bin" (for Qt version 5.5.0) to your system PATH to run regular GCS builds from the build directory. Skipping this step will lead to errors about missing DLLs such as `Qt5Cored.dll`.
 
 ## Setup to build
 
@@ -31,5 +32,3 @@ Type this command to install a bash_profile suitable for developing the project:
 Next, change into the dRonin source directory with `cd dronin` and type `make arm_sdk_install` to install the ARM SDK tools.  Next run `make openssl_install` to install openssl and associated utilities.  Finally, run `make zip_install` to install zip compression tools used in packaging.
 
 After this you can type `make all` and compile everything!
-
-You will need to add "C:\Qt\Qt5.5.0\5.5\mingw492_32\bin" (for Qt version 5.5.0) to your system PATH to run regular GCS builds from the build directory. Skipping this step will lead to errors about missing DLLs such as `Qt5Cored.dll`.

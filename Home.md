@@ -8,7 +8,7 @@ As of December 2015, dRonin is in being actively developed. dRonin seeks to impr
  * The best place to to ask questions and engage with the community is on IRC [#dronin on freenode.net](https://webchat.freenode.net/?channels=#dronin).
  * A guide for getting started flying can be found [[here|Configuring-your-new-board-for-basic-flight]].
  * A great "getting started" video can be found [[here|http://vimeo.com/86279413]]
- * To follow the cutting edge, build from the "next" branch. Do not use these unless you know what you are doing.
+ * To follow the cutting edge, [[set up a development environment|Development Environments]] and build from the "next" branch. Do not walk on the cutting edge unless you know what you are doing.
  * For instructions on using the [Tau Labs Android GCS](https://play.google.com/store/apps/details?id=org.taulabs.androidgcs&hl=en) please see the [[Android Users Guide]].
  * Having problems with the GCS on Windows with Intel graphics? Look [here](https://github.com/d-ronin/dronin/wiki/Running-the-GCS-on-non-OpenGL-2.1-capable-systems)
  * [[FAQs]]

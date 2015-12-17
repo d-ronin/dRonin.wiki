@@ -32,15 +32,35 @@ Code submissions are made easy by github's interface. Github encourages forks, s
 
 You may also want to take a look at some of the other articles in the [BootCamp series](https://help.github.com/categories/54/articles) at github.
 
-## If you have direct commit access to the dRonin project ##
+### Adding git remote for the dRonin project ###
 
-**NOTE**: This section only applies to a few people who are admins of the project.  If you aren't an admin for dRonin, you should skip this section.
+After you create and clone your own fork, it is helpful to be able to access the primary project repository as well.  To do this, execute the following commands:
 
-If you have direct commit to the dRonin repo, you can clone like this to get a read-write copy:
+```
+git remote add upstream https://github.com/d-ronin/dronin.git
+git fetch upstream
+```
 
-	git clone git@github.com:d-ronin/dRonin.git
+After this, you can fetch recent changes with `git fetch upstream` and e.g. `git checkout upstream/next` to get a copy of the most recent project `next` branch.
 
-# Adding git remotes for other developers #
+It is also helpful to be able to retrieve and test other peoples' pull requests.  There is a neat trick to make retrieving PRs easier from github.  First, from your dronin repository edit `.git/config`.  In the `[remote "upstream"]` section, add a new line that says:
+
+```
+        fetch = +refs/pull/*/head:refs/remotes/pr/*
+```
+
+After this, you can run a series of commands like:
+
+```
+git fetch upstream
+git checkout upstream/next
+git merge pr/1000
+git merge pr/1100
+```
+
+to get source code of next with PR's 1000 and 1100 applied for testing.
+
+### Adding git remotes for other developers ###
 
 The github workflow for contributing means that most developers will work primarily in their own fork of the source tree.  To see their feature branches, you'll need to add their fork as a "remote" in your git clone.
 

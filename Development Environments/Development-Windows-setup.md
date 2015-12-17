@@ -20,7 +20,8 @@ The following has been validated as providing a working build environment on Win
 6. Install JDK if you want to compile AndroidGCS
 7. Install NSIS Unicode if you want to build installer packages.
 8. Setup your paths. You will need to add "C:\Qt\Qt5.5.0\5.5\mingw492_32\bin" (for Qt version 5.5.0) to your system PATH to run regular GCS builds from the build directory. Skipping this step will lead to errors about missing DLLs such as `Qt5Cored.dll`.
-     a. For Windows 10: Proceed to Control Panel\System and Security\System.  Click on "Advanced System Settings", then click on "Environment Variables..." towards the bottom right of the popup window.  Select the "Path" row in the top selection box and click "Edit".  Finally click "New" and paste "C:\Qt\Qt5.5.0\5.5\mingw492_32\bin" into the new line.  Click "OK" to close out of the popup windows, and close the Control Panel.
+<br>
+_a)_ For Windows 10: Proceed to Control Panel\System and Security\System.  Click on "Advanced System Settings", then click on "Environment Variables..." towards the bottom right of the popup window.  Select the "Path" row in the top selection box and click "Edit".  Finally click "New" and paste "C:\Qt\Qt5.5.0\5.5\mingw492_32\bin" into the new line.  Click "OK" to close out of the popup windows, and close the Control Panel.
 
 ## Setup to build
 

@@ -32,7 +32,7 @@ Code submissions are made easy by github's interface. Github encourages forks, s
 
 You may also want to take a look at some of the other articles in the [BootCamp series](https://help.github.com/categories/54/articles) at github.
 
-## If you have direct commit access to the TauLabs project ##
+## If you have direct commit access to the dRonin project ##
 
 **NOTE**: This section only applies to a few people who are admins of the project.  If you aren't an admin for dRonin, you should skip this section.
 

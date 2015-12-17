@@ -1,0 +1,1 @@
+```dfu-util -d0483:df11 -R -a 0 -s 0x08000000 -D build/ef_lux/ef_lux.bin```

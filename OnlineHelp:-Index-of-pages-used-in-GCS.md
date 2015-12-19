@@ -17,8 +17,6 @@ These are the OnlineHelp: pages that are being used in the GCS code.
 
 ``config/configvehicletypewidget.cpp:    QDesktopServices::openUrl( QUrl("https://github.com/d-ronin/dRonin/wiki/OnlineHelp:-Vehicle-configuration", QUrl::StrictMode) );``
 
-``grep: config/images: Is a directory``
-
 ``config/stabilization.ui:         <string>url:https://github.com/TauLabs/TauLabs/wiki/OnlineHelp:-Stabilization-Panel</string>``
 
 ``config/txpid.ui:         <string>url:https://github.com/d-ronin/dRonin/wiki/OnlineHelp:-TxPID-Module</string>``
@@ -28,10 +26,4 @@ These are the OnlineHelp: pages that are being used in the GCS code.
 ``uavsettingsimportexport/importsummary.cpp:    QDesktopServices::openUrl( QUrl("https://github.com/d-ronin/dRonin/wiki/OnlineHelp:-UAV-Settings-import-export", QUrl::StrictMode) );``
 
 ``uploader/uploadergadgetwidget.cpp:    QDesktopServices::openUrl( QUrl("https://github.com/d-ronin/dRonin/wiki/OnlineHelp:-Uploader-Plugin", QUrl::StrictMode) );``
-
-
-
-
-
-
 

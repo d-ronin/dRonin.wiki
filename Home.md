@@ -15,6 +15,7 @@ As of December 2015, dRonin is in being actively developed. dRonin seeks to impr
  * If you'd like to help us build a web site, please visit the [dRonin Web Site planning wiki](https://github.com/d-ronin/d-ronin.github.io/wiki)
 
 ## Flight Controllers that can run dRonin
+[[Choosing a flight controller for dRonin]]
 
 ### STM32F4 Controllers
 These boards support all features (subject to hardware limitations).

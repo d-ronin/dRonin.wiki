@@ -14,7 +14,9 @@ Here should be a brushed micro board comparison table.
 
 There are others that should work, like the LulFro and the CJCMU integrated frame.
 
-To build a brushless multicopter
+The very cheapest quadcopter you can build with dRonin is probably one based on the [CJCMU Micro Quadcopter Controller]
+
+#### To build a brushless multicopter
 
 While you can build a larger multicopter with a basic STM32F1 board like the Naze32 or CC3D, it is preferable that you use a STM32F4 or STM32F3 board for better performance and access to the full features of dRonin.
 

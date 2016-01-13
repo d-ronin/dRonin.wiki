@@ -21,7 +21,7 @@ CopterControl/CC3D, PipXtreme/TauLink.
 ## F3/F4 Boards
 You will need dfu-util (cross-platform) or ST DfuSe (Windows only) to flash a new bootloader.
 ### DFU-Util
-You can either install dfu-util using the dRonin toolchain using the command `make dfuutil_install`, or using your package manager (e.g. `apt-get install dfu-util` on Ubuntu or `brew install dfu-util` on Mac). Addtionally you will need a bootloader bin for your flight controller. This will be named `bl_<target>.bin` and should be included in Tau Labs official releases.
+You can either install dfu-util using the dRonin toolchain with the command `make dfuutil_install`, or using your package manager (e.g. `apt-get install dfu-util` on Ubuntu or `brew install dfu-util` on Mac). Addtionally you will need a bootloader bin for your flight controller. This will be named `bl_<target>.bin` and should be included in Tau Labs official releases.
 
 The command to flash the bootloader is:
 ```

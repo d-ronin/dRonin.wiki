@@ -28,6 +28,8 @@
     git push upstream HEAD:master
 ```
 
+* Instruct Jenkins to preserve the build forever.
+
 # The background-- jenkins installation, what's involved..
 
 * An appropriate `.bash_profile` -- executable (sigh), empty on linux/mac, built from Windows build procedure on Windows

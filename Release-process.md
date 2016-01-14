@@ -1,3 +1,5 @@
+# The process
+
 * Prepare the tag
 ```
     git fetch upstream
@@ -17,9 +19,255 @@
 
 * Download and upload the artifacts (yuck)
 
+* Use package/release-asset-info.py to tag the artifacts with pretty names.  It takes --help.  Need a appropriate github token.
+
 * Confirm artifacts, etc.
 
 * Push the tag to master
 ```
     git push upstream HEAD:master
+```
+
+# The background-- jenkins installation, what's involved..
+
+* An appropriate `.bash_profile` -- executable (sigh), empty on linux/mac, built from Windows build procedure on Windows
+* A checked-out repo with appropriate tools somewhere.  Symlinked from its tool directory, `/dronin-tools`   ... Use appropriate magic on windows with mklink (something like `cmd //c mklink //j /dronin-tools tools` )
+* A configuration
+
+```
+<?xml version='1.0' encoding='UTF-8'?>
+<matrix-project plugin="matrix-project@1.6">
+  <actions/>
+  <description>dRonin Branch Builds</description>
+  <keepDependencies>false</keepDependencies>
+  <properties>
+    <jenkins.model.BuildDiscarderProperty>
+      <strategy class="hudson.tasks.LogRotator">
+        <daysToKeep>120</daysToKeep>
+        <numToKeep>-1</numToKeep>
+        <artifactDaysToKeep>30</artifactDaysToKeep>
+        <artifactNumToKeep>-1</artifactNumToKeep>
+      </strategy>
+    </jenkins.model.BuildDiscarderProperty>
+    <com.coravy.hudson.plugins.github.GithubProjectProperty plugin="github@1.14.2">
+      <projectUrl>http://github.com/d-ronin/dronin/</projectUrl>
+      <displayName></displayName>
+    </com.coravy.hudson.plugins.github.GithubProjectProperty>
+    <hudson.model.ParametersDefinitionProperty>
+      <parameterDefinitions>
+        <hudson.model.StringParameterDefinition>
+          <name>sha1</name>
+          <description>Branch name or SHA to build on.</description>
+          <defaultValue>next</defaultValue>
+        </hudson.model.StringParameterDefinition>
+      </parameterDefinitions>
+    </hudson.model.ParametersDefinitionProperty>
+  </properties>
+  <scm class="hudson.plugins.git.GitSCM" plugin="git@2.4.0">
+    <configVersion>2</configVersion>
+    <userRemoteConfigs>
+      <hudson.plugins.git.UserRemoteConfig>
+        <name>origin</name>
+        <refspec>+refs/pull/*:refs/remotes/origin/pr/* +refs/heads/*:refs/remotes/origin/*</refspec>
+        <url>http://github.com/d-ronin/dronin/</url>
+      </hudson.plugins.git.UserRemoteConfig>
+    </userRemoteConfigs>
+    <branches>
+      <hudson.plugins.git.BranchSpec>
+        <name>${sha1}</name>
+      </hudson.plugins.git.BranchSpec>
+    </branches>
+    <doGenerateSubmoduleConfigurations>false</doGenerateSubmoduleConfigurations>
+    <submoduleCfg class="list"/>
+    <extensions/>
+  </scm>
+  <canRoam>true</canRoam>
+  <disabled>false</disabled>
+  <blockBuildWhenDownstreamBuilding>false</blockBuildWhenDownstreamBuilding>
+  <blockBuildWhenUpstreamBuilding>false</blockBuildWhenUpstreamBuilding>
+  <triggers>
+    <hudson.triggers.TimerTrigger>
+      <spec># 5:03 every day
+3 5 * * *</spec>
+    </hudson.triggers.TimerTrigger>
+    <com.cloudbees.jenkins.GitHubPushTrigger plugin="github@1.14.2">
+      <spec></spec>
+    </com.cloudbees.jenkins.GitHubPushTrigger>
+    <org.jenkinsci.plugins.ghprb.GhprbTrigger plugin="ghprb@1.29.7">
+      <spec>H/5 * * * *</spec>
+      <latestVersion>3</latestVersion>
+      <triggerPhrase>.*build\W+artifacts\W+please.*</triggerPhrase>
+      <configVersion>3</configVersion>
+      <adminlist>mlyle tracernz pug398</adminlist>
+      <allowMembersOfWhitelistedOrgsAsAdmin>false</allowMembersOfWhitelistedOrgsAsAdmin>
+      <orgslist>d-ronin</orgslist>
+      <cron>H/5 * * * *</cron>
+      <buildDescTemplate></buildDescTemplate>
+      <onlyTriggerPhrase>true</onlyTriggerPhrase>
+      <useGitHubHooks>true</useGitHubHooks>
+      <permitAll>false</permitAll>
+      <whitelist></whitelist>
+      <autoCloseFailedPullRequests>false</autoCloseFailedPullRequests>
+      <displayBuildErrorsOnDownstreamBuilds>false</displayBuildErrorsOnDownstreamBuilds>
+      <whiteListTargetBranches>
+        <org.jenkinsci.plugins.ghprb.GhprbBranch>
+          <branch></branch>
+        </org.jenkinsci.plugins.ghprb.GhprbBranch>
+      </whiteListTargetBranches>
+      <project>dronin</project>
+      <__project class="matrix-project" reference="../../.."/>
+      <gitHubAuthId>*****REDACTED*****</gitHubAuthId>
+      <extensions>
+        <org.jenkinsci.plugins.ghprb.extensions.status.GhprbSimpleStatus>
+          <commitStatusContext>artifacts</commitStatusContext>
+          <triggeredStatus>triggered building artifacts</triggeredStatus>
+          <startedStatus>artifacts building</startedStatus>
+          <statusUrl></statusUrl>
+          <completedStatus>
+            <org.jenkinsci.plugins.ghprb.extensions.comments.GhprbBuildResultMessage>
+              <message>artifacts built</message>
+              <result>SUCCESS</result>
+            </org.jenkinsci.plugins.ghprb.extensions.comments.GhprbBuildResultMessage>
+          </completedStatus>
+        </org.jenkinsci.plugins.ghprb.extensions.status.GhprbSimpleStatus>
+      </extensions>
+    </org.jenkinsci.plugins.ghprb.GhprbTrigger>
+  </triggers>
+  <concurrentBuild>true</concurrentBuild>
+  <axes>
+    <hudson.matrix.LabelAxis>
+      <name>Nodes</name>
+      <values>
+        <string>master</string>
+        <string>osx</string>
+        <string>winx86</string>
+      </values>
+    </hudson.matrix.LabelAxis>
+  </axes>
+  <builders>
+    <hudson.tasks.Shell>
+      <command>. ~/.bash_profile
+
+git clean -f -d -x -e tools</command>
+    </hudson.tasks.Shell>
+    <hudson.tasks.Shell>
+      <command>. ~/.bash_profile
+
+rm -f tools
+
+if [ &quot;$NODE_NAME&quot; = &quot;winx86&quot; ] ; then
+cmd //c mklink //j tools /dronin-tools
+else 
+ln -s /dronin-tools tools
+fi</command>
+    </hudson.tasks.Shell>
+    <hudson.tasks.Shell>
+      <command>. ~/.bash_profile
+
+git reset --hard</command>
+    </hudson.tasks.Shell>
+    <hudson.tasks.Shell>
+      <command>. ~/.bash_profile
+
+GCS_BUILD_CONF=release FLIGHT_BUILD_CONF=release make -j2 all package_flight</command>
+    </hudson.tasks.Shell>
+    <hudson.tasks.Shell>
+      <command>. ~/.bash_profile
+
+if [ &quot;$NODE_NAME&quot; = &quot;master&quot; ] ; then
+  make all_ut_run
+fi</command>
+    </hudson.tasks.Shell>
+    <hudson.tasks.Shell>
+      <command>. ~/.bash_profile
+
+make package_all_compress</command>
+    </hudson.tasks.Shell>
+    <hudson.tasks.Shell>
+      <command>. ~/.bash_profile
+
+make package_installer</command>
+    </hudson.tasks.Shell>
+    <hudson.tasks.Shell>
+      <command>. ~/.bash_profile
+
+mkdir -p build/artifacts
+mv build/dronin*.zip build/dronin*.xz build/dRonin*.exe build/*.dmg build/dronin*.deb build/artifacts || true
+mv build/package-*/dronin*.deb build/package-*/dRonin*.exe build/package-*/d*.dmg build/artifacts || true</command>
+    </hudson.tasks.Shell>
+  </builders>
+  <publishers>
+    <hudson.tasks.ArtifactArchiver>
+      <artifacts>build/artifacts/*</artifacts>
+      <allowEmptyArchive>false</allowEmptyArchive>
+      <onlyIfSuccessful>true</onlyIfSuccessful>
+      <fingerprint>true</fingerprint>
+      <defaultExcludes>true</defaultExcludes>
+      <caseSensitive>true</caseSensitive>
+    </hudson.tasks.ArtifactArchiver>
+    <org.jenkinsci.plugins.postbuildscript.PostBuildScript plugin="postbuildscript@0.17">
+      <buildSteps>
+        <hudson.tasks.Shell>
+          <command>if [ &quot;x$ghprbPullId&quot; != &quot;x&quot; ] ; then
+    /home/mlyle/mkcomment.py
+fi</command>
+        </hudson.tasks.Shell>
+      </buildSteps>
+      <scriptOnlyIfSuccess>true</scriptOnlyIfSuccess>
+      <scriptOnlyIfFailure>false</scriptOnlyIfFailure>
+      <markBuildUnstable>false</markBuildUnstable>
+      <executeOn>MATRIX</executeOn>
+    </org.jenkinsci.plugins.postbuildscript.PostBuildScript>
+    <hudson.plugins.ircbot.IrcPublisher plugin="ircbot@2.26">
+      <targets class="empty-list"/>
+      <strategy>NEW_FAILURE_AND_FIXED</strategy>
+      <notifyOnBuildStart>false</notifyOnBuildStart>
+      <notifySuspects>false</notifySuspects>
+      <notifyCulprits>false</notifyCulprits>
+      <notifyFixers>false</notifyFixers>
+      <notifyUpstreamCommitters>false</notifyUpstreamCommitters>
+      <buildToChatNotifier class="hudson.plugins.im.build_notify.DefaultBuildToChatNotifier" plugin="instant-messaging@1.35"/>
+      <matrixMultiplier>ONLY_CONFIGURATIONS</matrixMultiplier>
+      <channels/>
+    </hudson.plugins.ircbot.IrcPublisher>
+  </publishers>
+  <buildWrappers/>
+  <executionStrategy class="hudson.matrix.DefaultMatrixExecutionStrategyImpl">
+    <runSequentially>false</runSequentially>
+  </executionStrategy>
+</matrix-project>
+```
+
+* mkcomment.py:
+
+```
+#!/usr/bin/python
+
+import json
+import requests
+
+from os import environ
+
+owner = 'd-ronin'
+repo = 'dRonin'
+issue = 356
+
+token = '*****REDACTED*****'
+
+url = 'https://api.github.com/repos/%s/%s/issues/%s/comments'%(owner, repo, environ['ghprbPullId'])
+
+buildUrl = environ['BUILD_URL'] + 'Nodes=%s/artifact/build/artifacts/'
+
+builders = { "windows" : "winx86", "linux-x86_64" : "master", "macosx" : "osx" }
+
+body = "Artifacts built, by request of %s\n\n" % (environ['ghprbTriggerAuthorLoginMention'])
+
+for b in builders.keys():
+    body += "* [%s](%s)\n"%(b, buildUrl%(builders[b]))
+
+auth = requests.auth.HTTPBasicAuth('dronin-ci', token)
+
+payload = { 'body' : body }
+
+r = requests.post(url, data=json.dumps(payload), auth=auth)
 ```

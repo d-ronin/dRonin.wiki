@@ -16,3 +16,5 @@
 >     https://github.com/d-ronin/dRonin/releases
 
 * Download and upload the artifacts (yuck)
+
+* Confirm artifacts, etc.

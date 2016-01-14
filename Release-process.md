@@ -20,3 +20,6 @@
 * Confirm artifacts, etc.
 
 * Push the tag to master
+```
+    git push upstream HEAD:master
+```

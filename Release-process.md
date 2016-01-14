@@ -18,3 +18,5 @@
 * Download and upload the artifacts (yuck)
 
 * Confirm artifacts, etc.
+
+* Push the tag to master

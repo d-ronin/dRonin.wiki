@@ -21,6 +21,10 @@ GCS can be connected using the USB port. The Naze uses an SILabs CP2102 USB->UAR
 usermod -a -G dialout user
 ```
 
+## Recommended Settings
+### Battery Module
+The onboard battery voltage divider (connected to the pins marked "Batt") should be selected as the voltage pin, this is ADC0. The calibration factor should be set to 90.9091 mv/V (1/11 ratio voltage divider).
+
 ##Flashing
 ###Entering Bootloader Mode
 ####Tau Labs Already On Board

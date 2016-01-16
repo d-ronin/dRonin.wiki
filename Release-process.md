@@ -30,6 +30,8 @@
 
 * Instruct Jenkins to preserve the build forever.
 
+* Update the topic on IRC
+
 # The background-- jenkins installation, what's involved..
 
 * An appropriate `.bash_profile` -- executable (sigh), empty on linux/mac, built from Windows build procedure on Windows

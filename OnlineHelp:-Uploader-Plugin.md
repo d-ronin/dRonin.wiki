@@ -10,15 +10,18 @@ The basic process is:
 * Click Open File, select the new firmware (.tlfw file)
 * Click Flash, wait for the process to complete
 * Click Boot
+
 ## Non-booting Board
 * Unplug board
 * Start GCS
 * Switch to Firmware tab
 * Click Rescue
 * Plug the board into USB
+
 To erase board settings:
 * Under Partition Browser right click settings, choose Erase
 * Click Boot
+
 To flash new firmware:
 * Click Open File, select the new firmware (.tlfw file)
 * Click Flash, wait for the process to complete

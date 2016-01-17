@@ -8,7 +8,7 @@ Once your have a dRonin compatible board, it is time to get it configured and re
 
 **Please remove all propellers from the airframe before beginning this portion.**
 
-Here is a video showing demonstrating how to get started (and once again: remove the propeller!):
+Here is a video showing demonstrating how to get started (unlike thae author, remove the propeller!):
 [![Setup wizard demonstration](http://b.vimeocdn.com/ts/463/902/463902305_640.jpg)](https://vimeo.com/86279413)
 
 ### Update your controler with dRonin

@@ -15,7 +15,7 @@ Here is a video showing demonstrating how to get started:
 
 #### Update the bootloader (optional)
 
-CC3D : For this operation you will need to serial port (RS232C), if your computer is not provided with such a port, just buy a cheap USB to Serial adapter. From then on, Follow the [Tutorial by SouthQuay](http://www.southquay3d.com/index.php?route=news/article&news_id=9)(http://www.southquay3d.com/index.php?route=news/article&news_id=9
+CC3D : For this operation you will need to serial port (RS232C), if your computer is not provided with such a port, just buy a cheap USB to Serial adapter. From then on, Follow the [Tutorial by SouthQuay](http://www.southquay3d.com/index.php?route=news/article&news_id=9)
 
 Instead of using the suggested _CC3D bootloader HEX_, just grab the bootloader provided in the package _bl_coptercontrol.bin_. If you're working in windows, in the installation folder of Ronin, you'll find a subdirectory called firmware_XXXXXX, with the above mentioned file.
 
@@ -23,9 +23,9 @@ Instead of using the suggested _CC3D bootloader HEX_, just grab the bootloader p
 
 If you have note upgraded the bootloader, and are still with the original bootloader, you will have to upgrade the firmware from the original groundstation software. In other words, if openpilot was previously installed and the bootloader is still the openpilot one, you will have to upgrade the firmware from openpilot! This being said, the dRonin ground station manages sometimes to flash the firmware even if the bootloader is not updated.
 
-Assuming the bootloader is updated, flashing the firmware is easy: open dRonin GCS, connect the drone and the desktop computer through usb (CC3D), go to firmware, click on **openFile**, select the firmware file (_fw_coptercontrol.tlfw_ for CC3D), click on flash. The firmware file is located together with the bootloader file. 
+Assuming the bootloader is updated, flashing the firmware is easy: open dRonin GCS, connect the drone and the desktop computer through usb (CC3D), go to firmware, click on **openFile** , select the firmware file (_fw_coptercontrol.tlfw_ for CC3D), click on flash. The firmware file is located together with the bootloader file. 
 
-If you have powered the drone from the battery, chances are that it is already booted, you would then have to click on "halt" in order to release the **openFile ** button
+If you have powered the drone from the battery, chances are that it is already booted, you would then have to click on **halt** in order to release the **openFile ** button
 
 ### Setup Wizard
 
@@ -52,10 +52,10 @@ Go to the FlightData tab, move the drone and check that the display updates corr
 ### Attitude setup
 
 Go to the Configuration tab.
-Start the 6 point calibration that will help the control board to understand "noose down", "noose up", "bank left", etc...
-Finally, Perform the automatic level detection and automatic yaw detection.
-Click on save.
-Go back to the Flight tab and check that display updates correctly
+* Start the 6 point calibration that will help the control board to understand "noose down", "noose up", "bank left", (etc)
+* Finally, Perform the automatic level detection and automatic yaw detection.
+* Click on save.
+* Go back to the Flight tab and check that display updates correctly
 
 ### First flight
 

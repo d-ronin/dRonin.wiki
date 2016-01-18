@@ -8,9 +8,13 @@ When this module is complete you will be able to drastically reconfigure your ai
 	
 This is an experimental plugin for the GCS that is going to make your aircraft shake, etc, so test with lots of space and be very very wary for it creating bad tuning values.  
 
-Basically there is no reason to think this will work at all. Currently this feature is intended for Multirotor Aircraft ONLY!
+Currently this feature is intended for Multirotor Aircraft ONLY!
+
+This plugin uses lots of resources. On CC3D boards, you should disable other modules (such as TxPID) before activating autotune.
 
 Perform this operation in an open and safe environment, the aircraft is likely to gain altitude when the test starts and shed altitude when it ends.
+
+If your original PIDs are totally wrong, the aircraft is likely to shake a lot during the process. The better the aircraft flies before autotune, the less it will shake during the autotune process.
 
 # Setup
 To use autotuning, here are the steps:
@@ -45,8 +49,8 @@ Change flight modes, land and verify your settings again.
 * Look at the “Computed Values” and compare them to your previous PID settings.
 ** Autotune tends to compute higher values for the Integral part of the PID controller which is normal.
 * If the computed values are vastly different than the settings you were previously using, only use these new settings with caution.
-* If you want to save the settings generated with Autotune to the board, click the “Apply Computed Values” button.
-* Click the “Save” button.
+* If you want to save the settings generated with Autotune to the board, click the “Apply Computed Values” button. This will apply the computed values in the [stabilization] tab. Note: your settings are not already saved on the flight controller yet. 
+* Move to [stabilization], check the values again and click the “Save” button.
 
 ## Disable Autotune
 * Disable Autotune by selecting the Pre-Autotune tab and unchecking the “Enable Autotune Module” box.

@@ -10,17 +10,21 @@ Make sure your package manager is up to date
 
 	sudo apt-get update
 
-You'll need a host compiler (gcc/g++), build-related tools (make, patch, gdb) and wget for retrieving files from the Internet.
+You'll need a host compiler (gcc/g++), build-related tools (make, patch, gdb) and wget & git for retrieving files from the Internet.  Also, ccache makes builds considerably faster.
 
-	sudo apt-get install build-essential gdb wget debhelper ccache
+	sudo apt-get install build-essential gdb wget debhelper ccache git
 
 If you are running a 64-bit version of Ubuntu, you'll also need to install 32-bit compatibility libraries. You can tell if you have a 64-bit version by running this:
 
 	uname -m
 
-If it says 'x86_64' then you have a 64-bit install and you need to run this:
+If it says 'x86_64' then you have a 64-bit install and you need to run this to get 32 bit libraries, which are necessary to run the gnu-arm-eclipse tools.
 
 	sudo apt-get install gcc-multilib
+
+Finally, install libraries that are necessary to compile GCS:
+
+        sudo apt-get install zlib1g-dev libusb-1.0-0-dev libudev-dev libgl1-mesa-dev
 
 ### Fedora ###
 
@@ -31,8 +35,6 @@ You may need to replace "dnf" by "yum" if you're using an older or newer version
 Other packages needed to build "make standalone" on Fedora:
 
         sudo dnf install libusb-devel qt5-qtdeclarative-devel qt5-qtimageformats qt5-qtserialport-devel qt5-qtsvg-devel qt5-qtxmlpatterns-devel SDL-devel systemd-devel zlib-devel
-
-Currently "make package" always tries to build a Debian package under Linux. I hope I can further investigate the make scripts to provide a solution for other distributions and ban the deb packing to deb based distributions.
 
 ## Creating a workspace directory ##
 
@@ -52,8 +54,6 @@ From here this tutorial assume that your current working directory is `~/code`.
 
 Learn more about git on its [official website](http://git-scm.com/), the [Git Community Online Book](http://git-scm.com/book), and in the [Git Internals book](https://peepcode.com/products/git-internals-pdf), which best explains how git works.
 
-	sudo apt-get install git-core git-doc gitk
-
 Initial clone:
 
 	git clone https://github.com/d-ronin/dRonin/
@@ -72,10 +72,6 @@ To pull the latest changes:
 Display information about your current workspace:
 
 	git status --short
-
-or for a graphical history view:
-
-	gitk
 	
 ## Installing Build/Debug tools ##
 
@@ -91,7 +87,7 @@ Installing these tools only within your workspace (rather than for the entire sy
 * The tools in your workspace can evolve separately from the versions required by your distribution.
 * Installing tools for dRonin does not destabilize any of the other tools already installed on your PC.
 
-### Installing the QT build tools ###
+### Installing the build tools ###
 
 The QT tools are a required component for compiling and running the dRonin software.  The Makefile will automatically download and install the required version by running this command from the top of your workspace:
 
@@ -101,31 +97,9 @@ This will download the large QT installer, and will run it with all of the right
 
 **Note:** You must accept all defaults to get the right things installed in the right place, except for the installation directory - **enter the path as prompted by the install script**. You don't have to let it run QT Creator at the end.
 
-### Installing Extra Dependencies Required by the GCS ###
+Install ARM tools, needed to build flight firmware:
 
-#### Ubuntu 12.04 (Lucid) (and also Mint 12) Installation ####
-
-Install development libraries and tools:
-
-	sudo apt-get install libglib2.0-dev libSM-dev libxrender-dev libfontconfig1-dev libxext-dev libusb-dev libphonon-dev
-
-This may give a warning that there is no phonon backend, which can be ignored.
-
-Mint needs libusb 1.0.0 instead of libusb 0.1
-
-	sudo apt-get install libusb-1.0-0-dev
-
-The GCS software also depends on the Simple DirectMedia Layer (SDL) so you'll need to install the development versions of that set of libraries in order to build the GCS.
-
-	sudo apt-get install libsdl1.2-dev
-	
-The GCS also depends on JPEG libraries to render the tiles in the map widget.
-
-	sudo apt-get install libjpeg8 libjpeg62
-
-The GCS software depends on libudev so you'll need to install the development version of this library to pick up the header files.
-
-	sudo apt-get install libudev-dev
+	make arm_sdk_install
 
 ## Installing udev rules ##
 
@@ -145,30 +119,20 @@ If groud does not exist create it and try again the above step
 
 Disconnect all flight controller boards from your PC and run these commands:
 
-	sudo cp package/linux/deb_common/taulabs.udev /etc/udev/rules.d/45-taulabs-permissions.rules
+	sudo cp package/linux/deb/_package.udev /etc/udev/rules.d/45-dronin-permissions.rules
 	sudo udevadm control --reload-rules
 
-## Building GCS ##
+## Building dRonin ##
 
-Build the GCS by invoking the top level makefile like this:
+Build the GCS and firmware by invoking the top level makefile like this:
 
-	make gcs
+	make all
 
 To run the GCS after building it:
 
 	./build/ground/gcs/bin/drgcs
 
 **Note:** You should never need to run the GCS as root.
-
-## ARM Cross-Compiler Toolchain ##
-
-**This step is only required if you plan to build new firmware for one of the flight controllers or modems**. It might also come in handy if you want to test any modifications made to code shared between the GCS and the boards.
-
-In order to produce binaries for the embedded ARM core in the STM32 SoC that is on the flight controller boards, you'll need a cross-compiler. We'll download and install a prebuilt cross-compiler into the "tools" directory of our development workspace.
-
-Install ARM tools:
-
-	make arm_sdk_install
 
 ## Android GCS Tools ##
 

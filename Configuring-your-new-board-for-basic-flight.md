@@ -16,7 +16,9 @@ Here is a video showing demonstrating how to get started (unlike the author, rem
 
 ## Update the bootloader (optional)
 
-CC3D : For this operation you will need to serial port (RS232C), if your computer is not provided with such a port, just buy a cheap USB to Serial adapter. From then on, Follow the [Tutorial by SouthQuay](http://www.southquay3d.com/index.php?route=news/article&news_id=9)
+CC3D : For this operation you will need to serial port (RS232C), if your computer is not provided with such a port, just buy a cheap USB to Serial adapter (a.k.a FTDI adapter). From then on, Follow the [Tutorial by SouthQuay](http://www.southquay3d.com/index.php?route=news/article&news_id=9)
+
+The tutorial does not clearly explain how to connect the FlightController "Main Port" to the USB to serial adapter. On the [Eachine Racer Discussion](http://www.rcgroups.com/forums/showpost.php?p=33501323&postcount=4655), you'll find more details, including a photo that pictures the MainPort with the connector details.
 
 Instead of using the suggested _CC3D bootloader HEX_, just grab the bootloader provided in the package _bl_coptercontrol.bin_. If you're working in windows, in the installation folder of Ronin, you'll find a subdirectory called firmware_XXXXXX, with the above mentioned file.
 
@@ -24,9 +26,11 @@ Instead of using the suggested _CC3D bootloader HEX_, just grab the bootloader p
 
 If you have note upgraded the bootloader, and are still with the original bootloader, you will have to upgrade the firmware from the original groundstation software. In other words, if openpilot was previously installed and the bootloader is still the openpilot one, you will have to upgrade the firmware from openpilot ground-station! This being said, the dRonin ground-station manages sometimes to flash the firmware even if the bootloader is not updated.
 
-Assuming the bootloader is updated, flashing the firmware is easy: open dRonin ground-station, connect the FlightController and the computer through usb (applicable to CC3D, other FlightController may differ), go to firmware, click on **openFile** , select the firmware file (_fw_coptercontrol.tlfw_ for CC3D), click on flash. The firmware file is located together with the bootloader file. 
+Assuming the bootloader is updated, flashing the firmware is easy: open dRonin ground-station, connect the FlightController and the computer through usb (applicable to CC3D, other FlightController may differ), go to [firmware] tab, click on **openFile** , select the firmware file (_fw_coptercontrol.tlfw_ for CC3D), click on flash. The firmware file is located together with the bootloader file. 
 
 If you have powered the flightcontroller from the aircraft battery, chances are that it is already booted, you would then have to click on **halt** in order to release the **openFile ** button
+
+If the bootloader cannot be detected, disconnect and reconnect the usb cable while the process is waiting for the bootloader (unplug also the aircraft battery if need be)
 
 # Setup Wizard
 
@@ -48,19 +52,21 @@ First apply external power to the flight controller.  Then, select "Radio Setup 
 
 If the flight controller hangs during radio calibration and disconnects from the groundstation, chances are that your bootloader needs to be updated. Alternatively you may try to only use 5 input channels (PWM or PPM).
 
-Go to the FlightData tab, move the drone and check that the display updates correctly. If not proceed to attitude setup
+Go to the FlightData tab, move the aircraft and check that the display updates correctly. If not proceed to attitude setup
 
-In the flight mode tab:
+Get back to [Configuration] > [input]
+
+In the [flight mode switch settings] tab:
 If you have only 4 channels activated you will not be in a position to select flight modes "on the fly", hence only one flight mode will be available.
 If you have a 5 channels setup you will normally have a switch that will allow to toggle between flight modes.
 
-* One single available flight mode : select "attitude", onc the aircraft will be setup you may switch to "horizon"
+* One single available flight mode : select "attitude", once the aircraft is setup you may switch to "horizon" which is a nice genreal purpose flightmode.
 * Two position switch (i.e 2 available flight modes) : select "level" and "attitude"
 * Three available flight modes : select "level", "attitude", "acro"
 
 These flight modes will get you started.
 
-in the arming tab:
+in the [arming settings] tab:
 In the drop down list define how the engine are armed. For instance if you select "roll-left". The engine will not spin unless, you put throttle at zero and move the roll stick to the left. 
 On the same scren, there is a delay option: the engines will be automatically disarmed if the throttle is cut for this specified duration.
 
@@ -73,6 +79,8 @@ Go to the Configuration tab.
 * Finally, Perform the automatic level detection and automatic yaw detection.
 * Click on save.
 * Go back to the Flight tab and check that display updates correctly
+
+more details in [[Level Triming|Level-Triming]]
 
 # First flight
 
@@ -101,4 +109,4 @@ For more info : [[GCS User Guides]]
 **TODO**
 
 * [[Plane-Tips-and-Tricks]]
-* [[Level Triming|Level-Triming]]
+

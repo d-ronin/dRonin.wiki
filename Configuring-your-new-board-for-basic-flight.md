@@ -71,7 +71,7 @@ Once you have verified everything seems sensible, you are ready to install prope
 
 After your first flight, you can get serious about the calibration. This is more important if you intend to try navigation. For simpler applications, simply using the leveling procedure described in the video above is sufficient.
 
-Autotune is the best way the get started, it will provide you with acurate PIDs **TODO**.
+[[Autotune]] is the best way the get you started, it will provide you with acurate PIDs.
 
 Once your PIDs are correct, adjust:
 - Full stick rate. this determines in acro mode the rotation speed, for instance a Roll Full stick rate of 360 means that the drone will perform a full roll within in a second when full stick is applied. This setting can be found under [Configuration Tab] / [stabilization] / [Basic] screen

@@ -3,8 +3,13 @@
 ##### I would like to connect a satellite receiver directly to my controller. Do I need to use a specific port?
 You can use either the receiver port or flexi port. Note that most receivers need to be powered from 3.3V rather than 5V. In older software version only the flexi port supported satellite receiver binding, but recent versions can bind the receiver from either port.
 
+This nice tutorial from [infinity hobby](http://www.infinity-hobby-jp.com/article_info.php?articles_id=323&language=en) explains how to physically connect the satellite to the flexiport.
+
 ##### I can't get the satellite receiver into bind mode - how is this process supposed to work?
-After connecting the receiver, start GCS with your controller connected. On the board tab, set the appropriate port (e.g. receiver) to DSM2. Save the settings and power cycle your controller. Reconnect in the right pane go to Browser > Hardware settings and set the DSM bind value to a non-zero value (e.g. 3). Save your settings with the button at the top.
+
+** ToDo binding from dRonin is not so easy, better to bind the satellite with a regular receiver! The following procedure is outdated, use as a guideline**
+
+After connecting the receiver, start GCS with your controller connected. On the board tab, set the appropriate port (e.g. receiver) to DSM. Save the settings and power cycle your controller. Reconnect in the right pane go to Browser > Hardware settings and set the DSM bind value to a non-zero value (e.g. 3). Save your settings with the button at the top.
 
 Disconnect your USB cable and connect your 5V batteries to your ESCs, and ensure that the ESCs are connected to your board. On power up the LED on your satellite receiver should start blinking rapidly, indicating that it is in bind mode. The DSM bind value and prototype (e.g. DSM2 or DSMX 10-bit) are not critical for this step - any combination of settings should be capable of getting your satellite receiver into bind mode.
 

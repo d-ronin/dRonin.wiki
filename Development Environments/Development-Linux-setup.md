@@ -97,7 +97,7 @@ This will download the large QT installer, and will run it with all of the right
 
 **Note:** You must accept all defaults to get the right things installed in the right place, except for the installation directory - **enter the path as prompted by the install script**. You don't have to let it run QT Creator at the end.
 
-Install ARM tools, needed to build flight firmware:
+Next, install ARM tools, needed to build flight firmware:
 
 	make arm_sdk_install
 

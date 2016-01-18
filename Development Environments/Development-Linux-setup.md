@@ -20,7 +20,7 @@ If you are running a 64-bit version of Ubuntu, you'll also need to install 32-bi
 
 If it says 'x86_64' then you have a 64-bit install and you need to run this:
 
-	sudo apt-get install ia32-libs
+	sudo apt-get install gcc-multilib
 
 ### Fedora ###
 

@@ -18,8 +18,9 @@ As of December 2015, dRonin is in being actively developed. dRonin seeks to impr
 
 * STM32F4 Controllers : [BrainFPV], [AeroQuad32], [[Sparky2]], [[Revolution|RevoMini]], [Quanton], [Gemini]
 * STM32F3 Controllers : [Lumenier LUX], [[Sparky]],[[Discovery F3 (Flying F3)|Creating-a-FlyingF3-from-scratch]]
-* STM32F1 Controllers : [[OpenNaze/Naze32|OpenNaze Naze32]], Quanum Pico/Micro Scisky32, [CC3D](http://www.openpilot.org/products/openpilot-coptercontrol-platform/)
-Further infor : [[Choosing a flight controller for dRonin]]
+* STM32F1 Controllers : [[OpenNaze/Naze32|OpenNaze Naze32]], Quanum Pico/Micro Scisky32, [CC3D](http://www.openpilot.org/products/openpilot-coptercontrol-platform/)  
+
+Further information : [[Choosing a flight controller for dRonin]]
 
 ## Developer Documentation ##
 * Schematics and board layouts for open source hardware designs are available in [/flight/targets/](https://github.com/d-ronin/dronin/tree/next/flight/targets)

@@ -1,5 +1,8 @@
 ## Initial setup
 
+#####  Having problems with the GCS on Windows with Intel graphics?  
+Look [here](https://github.com/d-ronin/dronin/wiki/Running-the-GCS-on-non-OpenGL-2.1-capable-systems)
+
 ##### I would like to connect a satellite receiver directly to my controller. Do I need to use a specific port?
 You can use either the receiver port or flexi port. Note that most receivers need to be powered from 3.3V rather than 5V. In older software version only the flexi port supported satellite receiver binding, but recent versions can bind the receiver from either port.
 
@@ -32,3 +35,7 @@ Check that the board is mounted in the correct orientation. If it is reversed th
 First ensure that in GCS you ran Attitude > Automatic level detection on a flat surface. Second, ensure that in Input > Flight Mode Switch Settings that you are flying in a mode with attitude control for roll and pitch. In the absence of input from your TX, the controller will aim to maintain this level orientation. If it fails, check that the trim settings on your TX are zeroed out. Also check the settings in Stablization > Basic. If the integral gains for rate stabilization are zeroed out then it can lead to non-level flight.
 
 A small amount of pitch/roll is normal (less than 1 degree) and can be trimmed out by using the trim switches on your TX followed by selecting Vehicle > Airframe trimming > Set level angle. See the [[2nd getting started video|http://vimeo.com/87430180]] for more details. If you need more than 5 degrees of trim and you ensured that your copter was level during automatic level detection then it indicates that there is another problem.
+
+##  For instructions on using the [Tau Labs Android GCS](https://play.google.com/store/apps/details?id=org.taulabs.androidgcs&hl=en)  
+please see the [[Android Users Guide]].
+

@@ -5,18 +5,23 @@ You can use either the receiver port or flexi port. Note that most receivers nee
 
 This nice tutorial from [infinity hobby](http://www.infinity-hobby-jp.com/article_info.php?articles_id=323&language=en) explains how to physically connect the satellite to the flexiport.
 
+Once the wiring is sorted out, start GCS with your controller connected. On the board tab, set the appropriate port (e.g. Flexi) to DSM. Save the settings and power cycle your controller. Go to the input tab, and select "DSM" and an appropriate "channel number" for each input.
+
+If you've not previously bound the satellite to your radio it's time to do so (see below)
+
 ##### I can't get the satellite receiver into bind mode - how is this process supposed to work?
 
 ** ToDo binding from dRonin is not so easy, better to bind the satellite with a regular receiver! The following procedure is outdated, use as a guideline**
 
-After connecting the receiver, start GCS with your controller connected. On the board tab, set the appropriate port (e.g. receiver) to DSM. Save the settings and power cycle your controller. Reconnect in the right pane go to Browser > Hardware settings and set the DSM bind value to a non-zero value (e.g. 3). Save your settings with the button at the top.
+Start GCS with your controller connected. Go to [System tab], in the left pane go to [Browser] > [Hardware settings] and set the DSM bind value to a non-zero value (e.g. 3). Save your settings.
 
-Disconnect your USB cable and connect your 5V batteries to your ESCs, and ensure that the ESCs are connected to your board. On power up the LED on your satellite receiver should start blinking rapidly, indicating that it is in bind mode. The DSM bind value and prototype (e.g. DSM2 or DSMX 10-bit) are not critical for this step - any combination of settings should be capable of getting your satellite receiver into bind mode.
+Note: The DSM bind value and prototype (e.g. DSM2 or DSMX 10-bit) are not critical for this step - any combination of settings should be capable of getting your satellite receiver into bind mode.
 
-If your satellite receiver LED does not start blinking, then it did not enter bind mode. One potential cause of this problem is bootloader latency. To enter bind mode, the satellite receiver needs to receive a series of pulses within approximately 100 ms of receiving 3.3V. Most boards can not separately control the VDD provided to the satellite receiver, and so it is important that the delay introduced by the bootloader and firmware loading is on the order of 100 ms or less. See the forums for more details and potential solutions.
+Disconnect your USB cable. Connect battery to your ESCs to power the FlightController (ensure that the ESCs are connected to your board). On power up the LED on your satellite receiver should start blinking rapidly, indicating that it is in bind mode. 
+
+Note : After connecting the receiver, If your satellite receiver LED does not start blinking, then it did not enter bind mode. One potential cause of this problem is bootloader latency. To enter bind mode, the satellite receiver needs to receive a series of pulses within approximately 100 ms of receiving 3.3V. Most boards can not separately control the VDD provided to the satellite receiver, and so it is important that the delay introduced by the bootloader and firmware loading is on the order of 100 ms or less  - see [[User-Guide:-Spectrum-Binding]].
 
 If you successfully entered bind mode on the satellite receiver, power on your TX in bind mode and wait for the blinking LED to turn solid. Turn everything off, reconnect the USB and set the DSM bind value back to zero. Power cycle the controller and then turn on your TX. The satellite receiver LED should be solid. If it blinks then it indicates that your TX was turned on before your controller - retry with the TX initially turned off. Enter the input configuration wizard and check if GCS responds to your TX controls. If not, then it indicates you need to experiment with port settings for the receiver - see [[User-Guide:-Spectrum-Binding]].
-
 
 ## First flights
 

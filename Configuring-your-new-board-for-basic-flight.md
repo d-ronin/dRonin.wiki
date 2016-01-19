@@ -84,7 +84,7 @@ more details in [[Level Triming|Level-Triming]]
 
 # First flight
 
-Before installing propellers, please test that everything appears to be working correctly. At this point, when looking at the System Health Gadget on the main display, everything should be green.
+Before installing propellers, please test that everything appears to be working correctly. At this point, when looking at the [[System Health Gadget]] (** Todo : screen capture **) on the main display, everything should be green.
 
 The default arming position from the setup wizard is roll left and low throttle for one second. This should cause the status LED on the flight controller to begin blinking twice per second. As you apply throttle, the motors should all come on and respond as you expect when tilting the frame or pushing on the sticks.
 
@@ -97,8 +97,8 @@ After your first flight, you can get serious about the calibration. This is more
 [[Autotune]] is the best way the get you started, it will provide you with acurate PIDs.
 
 Once your PIDs are correct, adjust:
-- Full stick rate : this determines in acro mode the rotation speed, for instance a Roll Full stick rate of 360 means that the drone will perform a full roll within in a second when full stick is applied. This setting can be found under [Configuration Tab] / [stabilization] / [Basic] screen
-- Full stick angle : this determines in attitude mode the maximum angle allowed in all three axis. The default setting of 35° is for sedate flying. This setting can be found under [Configuration Tab] / [stabilization] / [advanced] screen
+- Full stick rate : this determines in acro mode the rotation speed, for instance a Roll Full stick rate of 360° means that the aircraft will perform a full roll within in a second when full stick is applied. This setting can be found under [Configuration Tab] / [stabilization] / [Basic] screen
+- Full stick angle : this determines in attitude mode the maximum angle allowed for all three axis. The default setting of 35° is for sedate flying. This setting can be found under [Configuration Tab] / [stabilization] / [advanced] screen
 
 Here is a video showing demonstrating how to get started:
 [![Calibration demonstration](http://b.vimeocdn.com/ts/465/487/465487122_640.jpg)](https://vimeo.com/87430180)

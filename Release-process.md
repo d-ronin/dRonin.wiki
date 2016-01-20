@@ -35,6 +35,8 @@
 
 * Update the topic on IRC
 
+* Close or move remaining bugs into next release, as appropriate.
+
 # The background-- jenkins installation, what's involved..
 
 * An appropriate `.bash_profile` -- executable (sigh), empty on linux/mac, built from Windows build procedure on Windows

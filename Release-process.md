@@ -8,7 +8,7 @@
     git push upstream Release-YYYYDDMM
 ```
 > // The git tag format used for releases is Release-yyyymmdd, optionally with a suffix
-> // .[0-9] to allow multiple tags on the same day e.g. if a bug is discovered immediately
+> .[0-9] to allow multiple tags on the same day e.g. if a bug is discovered immediately
 
 * Trigger the build
 

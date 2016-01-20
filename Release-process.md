@@ -4,9 +4,12 @@
 ```
     git fetch upstream
     git checkout upstream/next
-    git tag -a release-YYYYDDMM       [date in UTC, give an appropriate descriptive message]
-    git push upstream release-YYYYDDMM
+    git tag -a Release-YYYYDDMM       [date in UTC, give an appropriate descriptive message]
+    git push upstream Release-YYYYDDMM
 ```
+> // The git tag format used for releases is Release-yyyymmdd, optionally with a suffix
+> // .[0-9] to allow multiple tags on the same day e.g. if a bug is discovered immediately
+
 * Trigger the build
 
 >    http://jar.lyle.org:8080/job/dronin/build?delay=0sec

@@ -5,7 +5,7 @@ If you haven't done so already, head over to the [Development Environments](deve
 ## Not a coder? ##
 
 That's not a problem.  There are several ways you can help still
-* Join the google group and [[IRC|irc]] to help out other users
+* Join the google group and [IRC](http://kiwiirc.com/client/irc.kiwiirc.com/dronin/) to help out other users
 * Contribute to the documentation on the wiki
 * [[Help test new code|Reviews-needing-flight-testing]]
 

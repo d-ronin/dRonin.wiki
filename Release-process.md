@@ -37,7 +37,7 @@
 
 * Close or move remaining bugs into next release, as appropriate.
 
-* Update the [Releases] page.
+* Update the [Releases](Releases) page.
 
 # The background-- jenkins installation, what's involved..
 

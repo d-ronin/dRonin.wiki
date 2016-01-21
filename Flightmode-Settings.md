@@ -16,7 +16,7 @@ This is a self leveling mode. The roll and pitch axes are set to Atittude (see b
 
 ### VirtualBar
 
-This is an advanced variant of rate that has a lot more flexibility to change the feel. The roll and pitch axis are both set to Virtual Bar (see below for details and tuning) and the yaw axis is assigned to Axis Lock.
+**Helicopter only!** This is an advanced variant of rate that has a lot more throw on the output. This is required to properly actuate the cyclic. The roll and pitch axis are both set to Virtual Bar (see below for details and tuning) and the yaw axis is assigned to Axis Lock.
 
 ### Stabilized{1,2,3}
 These modes are for customizing what each axis does. So, for example, Stabilized1 in the photo above will use Attitude for Roll and Pitch and AxisLock for Yaw. To understand what these individual axis selections do, please read below.
@@ -67,7 +67,7 @@ This feels similar to rate mode but can provide a more locked in feeling.
 Weak leveling is basically rate mode with a slow component to make the attitude go towards zero. In weak leveling your aircraft slowly drifts back to level - sort of rate mode with an assist. Note that it's not recommended for yaw because it basically will turn your nose facing forward again.
 
 ### VirtualBar: 
-This mode is released in the upcoming firmware, for helis it can be compared to a standard flybarless controller and for multi rotors a much more aggressive roll and flip rate can be achieved. More information can be found here.
+This mode is released in the upcoming firmware, for helis it can be compared to a standard flybarless controller and for multi rotors a much more aggressive roll and flip rate "could" be achieved. Please note as of pre-release 3, this flight mode was tested with mixed-success on multi-copter, better to keep it for a traditional flybarless heli.
 
 ### Horizon:
 
@@ -75,7 +75,7 @@ Horizon is based on MultiiWii Horizon mode. It smoothly transitions from attitud
 
 ### RateMW:
 
-RateMW is based on MultiiWii Acro mode. This mode has is own PID settings. Please see Stabilization / MultiWiiRate
+RateMW is based on MultiiWii Acro mode. This mode has its own PID settings. Please see Stabilization / MultiWiiRate. NOTE: As of January 2016, there are some ongoing discussion regarding the future of this flight mode. Judging from the current enhancement requests, supressing it would free some memory and make the ground station more homogeneous...
 
 ### SystemIdent:
 

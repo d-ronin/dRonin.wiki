@@ -16,7 +16,11 @@ This is a self leveling mode. The roll and pitch axes are set to Atittude (see b
 
 ### VirtualBar
 
-**Helicopter only!** This is an advanced variant of rate that has a lot more throw on the output. This is required to properly actuate the cyclic. The roll and pitch axis are both set to Virtual Bar (see below for details and tuning) and the yaw axis is assigned to Axis Lock.
+**Helicopter only!** This is an advanced variant of rate that has its own PID and the ability to disable gyro and put a lot more throw on the output. This is required to properly actuate the cyclic. The roll and pitch axis are both set to Virtual Bar (see below for details and tuning) and the yaw axis is assigned to Axis Lock.
+
+In other words, this flight mode switches from acro with custom PID to manual.
+
+Do not use this flightmode unless you've properly set the PID in the system setting (see below)!
 
 ### Stabilized{1,2,3}
 These modes are for customizing what each axis does. So, for example, Stabilized1 in the photo above will use Attitude for Roll and Pitch and AxisLock for Yaw. To understand what these individual axis selections do, please read below.
@@ -67,11 +71,26 @@ This feels similar to rate mode but can provide a more locked in feeling.
 Weak leveling is basically rate mode with a slow component to make the attitude go towards zero. In weak leveling your aircraft slowly drifts back to level - sort of rate mode with an assist. Note that it's not recommended for yaw because it basically will turn your nose facing forward again.
 
 ### VirtualBar: 
-This mode is released in the upcoming firmware, for helis it can be compared to a standard flybarless controller and for multi rotors a much more aggressive roll and flip rate "could" be achieved. Please note as of pre-release 3, this flight mode was tested with mixed-success on multi-copter, better to keep it for a traditional flybarless heli.
+This mode can be compared to a standard flybarless controller. It i meant for heli, but for multi rotors a much more aggressive roll and flip rate "could" be achieved, as it deactivates the gyro, allowing for full motor output on aggressive manoeuvres. Please note, this flight mode was tested with mixed-success on multi-copter, better to keep it for a traditional flybarless heli. As a starting point one is advised to define a high level of stick input before deactivating gyro.
 
 At present (January 20th, 2016 "renata" release)
+
 * tuning is done through uavobjects in the object browser ([system] tab), there's no direct GCS interface.
 * vBar was left untouched since forking, in other words it's the same as it was in TauLabs. Unfortunately documentation on Taulabs forum is just as scarce as it is in dRonin with respect to vBar!
+* last but not least autotune does not set vBar PIDs (leaves them untouched)
+
+Remember this mode as its own PID! As a starting point one should copy the standard PID settings to the vBar settings and define a proper stick position for Gyro deactivation.
+
+[Settings] > [StabilizationSettings]
+* [vBarSensitivity] : as a starting point copy [iLimit] values from [PitchRatePID] [RollRatePID] [YawRatePID]
+* [vBarRollPID] : as a starting point copy [Kp],[Ki],[Kd] values from [RollRatePID]
+* [vBarPitchPID] : as a starting point copy [Kp],[Ki],[Kd] values from [PitchRatePID]
+* [vBarYawPID] : as a starting point copy [Kp],[Ki],[Kd] values from [YawRatePID]
+* [VbarTau] Default value is 0.5. ** TODO **
+* [VbarGyroSuppress] : Use 50% as a starting point, the default value of 30% is really aggressive.
+* [VbarPiroComp] Default value is false. ** TODO ; to be tested on a heli! **
+* [VBarMaxAngle] Default value is 10°. ** TODO **
+
 
 ### Horizon:
 

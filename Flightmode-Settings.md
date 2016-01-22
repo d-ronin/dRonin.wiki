@@ -69,6 +69,10 @@ Weak leveling is basically rate mode with a slow component to make the attitude 
 ### VirtualBar: 
 This mode is released in the upcoming firmware, for helis it can be compared to a standard flybarless controller and for multi rotors a much more aggressive roll and flip rate "could" be achieved. Please note as of pre-release 3, this flight mode was tested with mixed-success on multi-copter, better to keep it for a traditional flybarless heli.
 
+At present (January 20th, 2016 "renata" release)
+* tuning is done through uavobjects in the object browser ([system] tab), there's no direct GCS interface.
+* vBar was left untouched since forking, in other words it's the same as it was in TauLabs. Unfortunately documentation on Taulabs forum is just as scarce as it is in dRonin with respect to vBar!
+
 ### Horizon:
 
 Horizon is based on MultiiWii Horizon mode. It smoothly transitions from attitude mode in the middle to rate mode on the stick extremes. It uses the tuning from the separate modes so once they are both well tuned it should work well. This is useful for FPV where you might want tight self leveling and control plus rate mode.

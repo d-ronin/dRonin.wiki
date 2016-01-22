@@ -16,11 +16,11 @@ Here is a video showing demonstrating how to get started (unlike the author, rem
 
 ## Update the bootloader (optional)
 
-CC3D : For this operation you will need to serial port (RS232C), if your computer is not provided with such a port, just buy a cheap USB to Serial adapter (a.k.a FTDI adapter). From then on, Follow the [Tutorial by SouthQuay](http://www.southquay3d.com/index.php?route=news/article&news_id=9)
+CC3D : For this operation you will need a serial port (a.k.a RS232C), if your computer is not provided with such a port, just buy a cheap _USB to Serial adapter_ (a.k.a FTDI adapter). From then on, Follow the [Tutorial by SouthQuay](http://www.southquay3d.com/index.php?route=news/article&news_id=9)
 
-The tutorial does not clearly explain how to connect the FlightController "Main Port" to the USB to serial adapter. On the [Eachine Racer Discussion](http://www.rcgroups.com/forums/showpost.php?p=33501323&postcount=4655), you'll find more details, including a photo that pictures the MainPort with the connector details.
+The tutorial does not clearly explain how to connect the FlightController "Main Port" to the _USB to serial adapter_. On the [Eachine Racer Discussion](http://www.rcgroups.com/forums/showpost.php?p=33501323&postcount=4655), you'll find more details, including a photo that pictures the MainPort with the connector details.
 
-Instead of using the suggested _CC3D bootloader HEX_, just grab the bootloader provided in the package _bl_coptercontrol.bin_. If you're working in windows, in the installation folder of Ronin, you'll find a subdirectory called firmware_XXXXXX, with the above mentioned file.
+Instead of using the suggested _CC3D bootloader HEX_, just grab the bootloader provided in the package _bl_coptercontrol.bin_. If you're working in windows, in the installation folder of dRonin, you'll find a subdirectory called firmware_XXXXXX, with the above mentioned file.
 
 ## Update the firmware
 
@@ -28,7 +28,7 @@ If you have note upgraded the bootloader, and are still with the original bootlo
 
 Assuming the bootloader is updated, flashing the firmware is easy: open dRonin ground-station, connect the FlightController and the computer through usb (applicable to CC3D, other FlightController may differ), go to [firmware] tab, click on **openFile** , select the firmware file (_fw_coptercontrol.tlfw_ for CC3D), click on flash. The firmware file is located together with the bootloader file. 
 
-If you have powered the flightcontroller from the aircraft battery, chances are that it is already booted, you would then have to click on **halt** in order to release the **openFile ** button
+If you have powered the flightcontroller from the aircraft battery, chances are that it is already booted, you would then have to click on **halt** in order to release the **openFile ** button.
 
 If the bootloader cannot be detected, disconnect and reconnect the usb cable while the process is waiting for the bootloader (unplug also the aircraft battery if need be)
 
@@ -50,9 +50,9 @@ If your vehicle type isn't listed, you'll need to use a [[Custom Frame Type]].
 
 First apply external power to the flight controller.  Then, select "Radio Setup Wizard" from the "Tools" menu, which will guide you through detecting the sticks and calibrating your inputs.
 
-If the flight controller hangs during radio calibration and disconnects from the groundstation, chances are that your bootloader needs to be updated. Alternatively you may try to only use 5 input channels (PWM or PPM).
+If the flight controller hangs during radio calibration and disconnects from the ground-station, chances are that your bootloader needs to be updated. Alternatively you may try to only use 5 input channels (PWM or PPM).
 
-Go to the FlightData tab, move the aircraft and check that the display updates correctly. If not proceed to attitude setup
+Go to the [FlightData) tab, move the aircraft and check that the display updates correctly. If not proceed to attitude setup
 
 Get back to [Configuration] > [input]
 
@@ -60,25 +60,23 @@ In the [flight mode switch settings] tab:
 If you have only 4 channels activated you will not be in a position to select flight modes "on the fly", hence only one flight mode will be available.
 If you have a 5 channels setup you will normally have a switch that will allow to toggle between flight modes.
 
-* One single available flight mode : select "attitude", once the aircraft is setup you may switch to "horizon" which is a nice genreal purpose flightmode.
-* Two position switch (i.e 2 available flight modes) : select "level" and "attitude"
+* No switch (i.e One single available flight mode) : select "attitude", once the aircraft is setup you may switch to "horizon" which is a nice general purpose flight-mode.
+* Two position switch (i.e 2 available flight-modes) : select "level" and "attitude"
 * Three available flight modes : select "level", "attitude", "acro"
 
 These flight modes will get you started.
 
 in the [arming settings] tab:
-In the drop down list define how the engine are armed. For instance if you select "roll-left". The engine will not spin unless, you put throttle at zero and move the roll stick to the left. 
-On the same scren, there is a delay option: the engines will be automatically disarmed if the throttle is cut for this specified duration.
-
-**TODO: Add notes on the default flight mode configuration and the flight position stick, and the arming procedure**
+In the drop down list define how the engines are armed. For instance if you select "roll-left". The engine will not respond to throttle inputs (i.e will not spin) unless you put throttle at zero and move the roll stick to the left for one second. 
+On the same screen, there is a delay option: the engines will be automatically disarmed if the throttle is cut for this specified duration.
 
 # Attitude setup
 
-Go to the Configuration tab.
+Go to the [Configuration] tab.
 * Start the 6 point calibration that will help the flight controller to understand "noose down", "noose up", "bank left", (etc)
 * Finally, Perform the automatic level detection and automatic yaw detection.
 * Click on save.
-* Go back to the Flight tab and check that display updates correctly
+* Go back to the [Flight Data] tab and check that display updates correctly. (** Todo : screen capture **)
 
 more details in [[Level Triming|Level-Triming]]
 
@@ -92,11 +90,11 @@ Once you have verified everything seems sensible, you are ready to install prope
 
 # Calibration
 
-After your first flight, you can get serious about the calibration. This is more important if you intend to try navigation. For simpler applications, simply using the leveling procedure described in the video above is sufficient.
+After your first flight, you can get serious about the calibration. This is more important if you intend to try navigation. For simpler applications, simply using the levelling procedures previously described is sufficient.
 
-[[Autotune]] is the best way the get you started, it will provide you with acurate PIDs.
+[[Autotune]] is the best way the get you started, it will provide you with accurate PIDs.
 
-Once your PIDs are correct, adjust:
+Once your PIDs are tuned, adjust:
 - Full stick rate : this determines in acro mode the rotation speed, for instance a Roll Full stick rate of 360° means that the aircraft will perform a full roll within in a second when full stick is applied. This setting can be found under [Configuration Tab] / [stabilization] / [Basic] screen
 - Full stick angle : this determines in attitude mode the maximum angle allowed for all three axis. The default setting of 35° is for sedate flying. This setting can be found under [Configuration Tab] / [stabilization] / [advanced] screen
 

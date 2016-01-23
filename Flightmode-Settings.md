@@ -65,7 +65,7 @@ E.g. on a multirotor, in "rate mode", the angle of the elevation/aileron sticks 
 Stabilization mode based on Rate inner loop featuring stick and multiplier based Gyro Suppression such as, but not limited to:
 - OpenPilot Rate with AcroPlus/~~PiroComp/CruiseControl~~ etc.
 - CleanFlight MultiWii Rewrite
-- TauLabs MWRate / MultiWii Rate
+- dRonin MWRate / MultiWii Rate
 
 The default Gyro Suppression is 40%, configured with the `StabilizationSettings.AcroInsanityFactor` UAVO or BrainFPV OSD Menu under Stick Scaling / Expo "Acro Insanity Factor". The name of the configuration UAVO was preserved to pay homage to the OpenPilot project's implementation.
 

@@ -10,6 +10,10 @@ You can select which behavior the different flight mode switches trigger, and us
 
 This means the fairly typical thing for what Acro mode is called. The roll and pitch axes are assigned to rate mode (see below for details and tuning) and the yaw axis is assigned to Axis Lock (slightly better tracking than rate).
 
+### AcroPlus (Acro+)
+
+AcroPlus on both Roll and Pitch with Rate on Yaw. See [below](#acroplus) for details on AcroPlus.
+
 ### Leveling
 
 This is a self leveling mode. The roll and pitch axes are set to Atittude (see below for details and tuning) and the yaw axis is assigned to Axis Lock.
@@ -56,6 +60,14 @@ No stabilization on this axis. Inputs are directly passed to outputs.
 ### Rate: 
 dRonin will aim for a target rate of turn around the axis. This target is defined by the manual control. When the manual control is neutral, dRonin will try to maintain zero rotation.
 E.g. on a multirotor, in "rate mode", the angle of the elevation/aileron sticks determines the rate of change of the pitch and roll axis. If you let go and return to a neutral position, the airframe will keep going in that (possibly inverted) direction. It's up to the pilot to return the craft to level, so it behaves like a "real" aircraft.
+
+### AcroPlus:
+Stabilization mode based on Rate inner loop featuring stick and multiplier based Gyro Suppression such as, but not limited to:
+- OpenPilot Rate with AcroPlus/~~PiroComp/CruiseControl~~ etc.
+- CleanFlight MultiWii Rewrite
+- TauLabs MWRate / MultiWii Rate
+
+The default Gyro Suppression is 40%, configured with the `StabilizationSettings.AcroInsanityFactor` UAVO or BrainFPV OSD Menu under Stick Scaling / Expo "Acro Insanity Factor". The name of the configuration UAVO was preserved to pay homage to the OpenPilot project's implementation.
 
 ### Attitude: 
 dRonin will aim for a target attitude. This target is defined by the manual control. When the manual control is neutral, dRonin will steer towards level flight. This applies an offset (from TrimAnglesSettings) to the requested attitude. For details on how to trim this go [[here|Level-triming]]

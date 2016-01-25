@@ -4,7 +4,7 @@ This page describes the procedures for setting up a Windows machine to compile d
 
 [Git 2.6.4 or later](https://github.com/git-for-windows/git/releases) - You __must__ use a __32-bit__ version. Older versions are known to fail. The latest release should be fine.
 
-Python 2.7.x - get the latest Python 2.7.x release from https://www.python.org/downloads/
+Python 2.7.x - get the latest Python **2.7.x** release from https://www.python.org/downloads/
 
 Qt 5.5.0 - http://download.qt.io/archive/qt/5.5/5.5.0/qt-opensource-windows-x86-mingw492-5.5.0.exe (use version with MinGW included, and make sure you check it on installation). Please __do not__ install a newer release as you will likely run into regressions.
 

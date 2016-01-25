@@ -2,11 +2,11 @@ This page describes the procedures for setting up a Windows machine to compile d
 
 ## Download Required Programs ##
 
-Git 2.6.4 or later - http://git-scm.com/downloads - Older versions of git_bash have problems with the Makefiles so be sure you're on a recent build. Version 2.6.4 has been confirmed working. Try the 32-bit version if the 64-bit version is causing problems. On Windows 10 build 1511, you MUST the use the 32-bit version of git 2.6.4 or later, otherwise you'll get a fatal error.
+[Git 2.6.4 or later](https://github.com/git-for-windows/git/releases) - You __must__ use a __32-bit__ version. Older versions are known to fail.
 
 Python 2.7.x - get the latest Python 2.7.x release from http://www.python.org/download/releases
 
-Qt 5.5.0 - http://download.qt.io/archive/qt/5.5/5.5.0/qt-opensource-windows-x86-mingw492-5.5.0.exe (use version with MinGW included, and make sure you check it on installation). Stick with 5.5.0, don't try to get a more recent release yet.
+Qt 5.5.0 - http://download.qt.io/archive/qt/5.5/5.5.0/qt-opensource-windows-x86-mingw492-5.5.0.exe (use version with MinGW included, and make sure you check it on installation). Please __do not__ install a newer release as you will likely run into regressions.
 
 JDK (only required for compiling Android GCS) - http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
 

@@ -1,4 +1,4 @@
-# Using Autotuning
+# Introduction to Autotune
 
 Autotune is an exciting feature originaly developed on TauLabs and thouroughly improved in dRonin. The concept is to let the aircraft perform a calibration routine and try to come up with sane stability values without any user configuration.
 
@@ -13,8 +13,9 @@ With this module one can reconfigure his airframe in the field and perform an au
 * Perform this operation in an open and safe environment, the aircraft is likely to gain altitude when the test starts and shed altitude when it ends.
 * If your original PIDs are totally wrong, the aircraft is likely to shake a lot during the process. The better the aircraft flies before autotune, the less it will shake during the autotune process.
 
-# Setup
-To use autotuning, here are the steps:
+# Autotune Process
+
+To use autotune, here are the steps:
 
 ## Enable Autotune
 * On the GCS Configuration page, select the Autotune section.
@@ -28,7 +29,7 @@ To use autotuning, here are the steps:
 * Set one of the Flight Mode Switch Positions settings to Autotune in the pull-down menu.
 * Click “Save”
 
-## Autotune
+## Autotune the flight controller
 * Before you start Autotune, make a note of your current PID settings, you'll need these settings to compare them with the calculated values.
 Note that you need the advanced settings of the Stabilization to compare them with the Autotune computed values.
 * Take off normally and hover
@@ -62,4 +63,6 @@ Note that unlike Taulabs and early pre-release, if you disarm while in autotune 
 * Remove Autotune from your Flight Mode switch.
 
 
-The settings can be verified in the UAVObject browser under RelayTuningSettings
+The settings can be verified in the UAVObject browser under RelayTuningSettings (TODO : outdated keys?)
+
+Further readings : [PIDs Tuning by R. James Cotton](https://github.com/d-ronin/dRonin/raw/next/flight/Doc/Autotuning%20Derivation.pdf)

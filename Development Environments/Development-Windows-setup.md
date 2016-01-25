@@ -2,7 +2,7 @@ This page describes the procedures for setting up a Windows machine to compile d
 
 ## Download Required Programs ##
 
-[Git 2.6.4 or later](https://github.com/git-for-windows/git/releases) - You __must__ use a __32-bit__ version. Older versions are known to fail.
+[Git 2.6.4 or later](https://github.com/git-for-windows/git/releases) - You __must__ use a __32-bit__ version. Older versions are known to fail. The latest release should be fine.
 
 Python 2.7.x - get the latest Python 2.7.x release from http://www.python.org/download/releases
 

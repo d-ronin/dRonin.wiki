@@ -1,19 +1,19 @@
 ## Initial setup
 
-##### New to dRonin
+##### New to dRonin?
 Please, give a look at [[Configuring your new board for basic flight]]. You'll get step by step instructions on how to upgrade dRonin.
 
 #####  Having problems with the GCS on Windows with Intel graphics?  
 Look [here](https://github.com/d-ronin/dronin/wiki/Running-the-GCS-on-non-OpenGL-2.1-capable-systems)
 
-##### My FlightController continuously disconnect from the GroundStation
+##### My FlightController continuously disconnect from the GroundStation!
 If your controller is of the early generation (F1, CC3D), bear in mind that the resources are limited. Too many channel inputs are likely to overflow the system. It is advised to use a PPM receiver (one single wire sends all channel data to the controller, controller consequently has one single input to analyse), and in case of a PWM receiver (i.e standard receiver with one servo cable per channel), do not use more than 5 channels. This is all the more true when using autotune.
 As a last resort, if you have a **good failsafe with zero throtle preset**, you may switch of the radio of when the controler is connected to the groundstation, at least this will reduce the amount of data the flight controler memory has to cope with.
 
-##### PPM, PWM, sBus, DSM
+##### PPM, PWM, sBus, DSM?
 See [[User Guide: Connect Receiver]]
 
-##### I would like to connect a satellite receiver directly to my controller. Do I need to use a specific port?
+##### I would like to connect a satellite receiver directly to my controller!
 You can use either the receiver port or flexi port. Note that most receivers need to be powered from 3.3V rather than 5V. In older software version only the flexi port supported satellite receiver binding, but recent versions can bind the receiver from either port.
 
 This nice tutorial from [infinity hobby](http://www.infinity-hobby-jp.com/article_info.php?articles_id=323&language=en) explains how to physically connect the satellite to the flexiport.

@@ -1,5 +1,6 @@
-* [Development Environments](Development-Environments)
-* [[Linux|Development Linux setup]]
-* [[Mac OSX|Development OSX setup]]
-* [[Windows|Development Windows setup]]
-
+ * [[Home]]
+ * [Latest Release](https://github.com/d-ronin/dronin/releases)
+ * [#dronin IRC](https://webchat.freenode.net/?channels=#dronin)
+ * [Forum](https://groups.google.com/forum/#!forum/dronin)
+ * [[FAQs]]
+ 

@@ -1,6 +1,5 @@
 ###Input Configuration
-
-Tau Labs supports a number of different protocols, some of which are bidirectional:
+dRonin supports a number of different protocols, some of which are bidirectional:
  * PWM - most traditional, one wire for each channel
  * PPM - single wire format for multiple channels. also quite common.
  * DSM - JR/Spektrum one wire serial protocol. Has a number of variants including DSMX and 10/11 bit distinctions. 

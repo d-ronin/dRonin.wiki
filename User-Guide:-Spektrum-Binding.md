@@ -21,8 +21,8 @@ This is a list of known good combinations, originally sourced from [[the OpenPil
 <th>Result</th>
 </tr>
 
+<tr> <td>DX10</td> <td></td> <td>Lemon Satellite</td> <td>DSM2</td> <td></td> <td>9 channels</td> </tr>
 <tr> <td>DX8</td> <td>Frame rate DSMx</td> <td>Spektrum DSMX</td> <td>DSMX (11-bit)</td> <td>9</td> <td>8 channels</td> </tr>
-<tr> <td>DX10</td> <td></td> <td>Lemon Satellite</td> <td>DSM2</td> <td>2</td> <td>9 channels</td> </tr>
 <tr> <td>DX8</td> <td>Frame rate DSMx</td> <td>OrangeRX</td> <td>DSMX (11-bit)</td> <td>5</td> <td>8 channels</td></tr>
 <tr> <td>DX7</td> <td></td> <td>OrangeRX</td> <td>DSM2</td> <td>5</td> <td>7 channels</td> </tr>
 <tr> <td>DX7</td> <td></td> <td>Lemon</td> <td>DSM2</td> <td>2</td> <td>7 channels</td> </tr>

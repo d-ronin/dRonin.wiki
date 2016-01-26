@@ -106,7 +106,8 @@ Here is a video showing demonstrating how to get started:
 For more info : [[GCS User Guides]]
 
 
-**TODO**
+**TODO **
 
+Support for other type of aircraft not documented yet, as a starting point try these...
 * [[Plane-Tips-and-Tricks]]
-
+* [[User Guide: Configuring fixed wing autonomous flight]]

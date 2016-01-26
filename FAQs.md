@@ -1,7 +1,7 @@
 ## Initial setup
 
 ##### New to dRonin
-Give a look at [[Configuring your new board for basic flight]].
+Please, give a look at [[Configuring your new board for basic flight]]. You'll get step by step instructions on how to upgrade dRonin.
 
 #####  Having problems with the GCS on Windows with Intel graphics?  
 Look [here](https://github.com/d-ronin/dronin/wiki/Running-the-GCS-on-non-OpenGL-2.1-capable-systems)
@@ -50,8 +50,13 @@ First ensure that in GCS you ran Attitude > Automatic level detection on a flat 
 A small amount of pitch/roll is normal (less than 1 degree) and can be trimmed out by using the trim switches on your TX followed by selecting Vehicle > Airframe trimming > Set level angle. See the [[2nd getting started video|http://vimeo.com/87430180]] for more details. If you need more than 5 degrees of trim and you ensured that your copter was level during automatic level detection then it indicates that there is another problem.
 
 
+##  Advanced features
 
-##  Android support
+##### I've seen temperature compensation on video Tutorial, how to use it?
 
-For instructions on using the [Tau Labs Android GCS](https://play.google.com/store/apps/details?id=org.taulabs.androidgcs&hl=en), please see the [[Android Users Guide]].
+Short answer: don't use it. The bias cancellation we have on arm and from integrating the accelerometers does fairly well.  The main use of temp cal is for advanced navigation, and even then most of navigation users don't use it.
+
+##### Android support?
+
+For instructions on using the original [Tau Labs Android GCS](https://play.google.com/store/apps/details?id=org.taulabs.androidgcs&hl=en), please see the [[Android Users Guide]]. Please note that its developments is not synced to dRonin releases (compatibility is not guaranteed).
 

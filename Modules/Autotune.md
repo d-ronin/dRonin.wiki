@@ -9,19 +9,13 @@ With this module one can reconfigure his airframe in the field and perform an au
 * Only Roll and Pitch are automatically tuned, for yaw tuning you will have to post/share your tunes (see below).
 * Currently this feature is intended for Multirotor Aircraft ONLY!
 * This plugin uses lots of resources. On CC3D boards, you should disable other modules (such as TxPID) before activating autotune, and use less than 5 inputs, preferably in PPM mode, as PWM and DSM do use more resources.
-* This plugin is going to make your aircraft shake, etc, so test with lots of space and be very very wary for it creating bad tuning values.  
-* Perform this operation in an open and safe environment, the aircraft is likely to gain altitude when the test starts and shed altitude when it ends.
+* This plugin is going to make your aircraft shake, etc, so test with lots of space.  
+* Once again: perform this operation in an open and safe environment, the aircraft is likely to gain altitude when the test starts and shed altitude when it ends.
 * If your original PIDs are totally wrong, the aircraft is likely to shake a lot during the process. The better the aircraft flies before autotune, the less it will shake during the autotune process.
 
 # Autotune Process
 
 To use autotune, here are the steps:
-
-## Enable Autotune
-* On the GCS Configuration page, select the Autotune section.
-* In the Autotune section, select the Pre-Autotune tab and check the “Enable Autotune Module” box.
-* Click “Save”.
-* Power cycle your board, disconnect both battery & USB! 
 
 ## Add Autotune to the Flight Mode switch
 * On the GCS Configuration page, select the Input section.
@@ -29,17 +23,25 @@ To use autotune, here are the steps:
 * Set one of the Flight Mode Switch Positions settings to Autotune in the pull-down menu.
 * Click “Save”
 
+## Enable Autotune
+* On the GCS Configuration page, select the Autotune section.
+* In the Autotune section, select the Pre-Autotune tab and check the “Enable Autotune Module” box.
+* Click “Save”.
+* Power cycle your board, disconnect both battery & USB! 
+
 ## Autotune the flight controller
 * Before you start Autotune, make a note of your current PID settings, you'll need these settings to compare them with the calculated values.
-Note that you need the advanced settings of the Stabilization to compare them with the Autotune computed values.
 * Take off normally and hover
 * Activate Autotune by moving Flight Mode switch into the selected position.
-* The craft will gain altitude and begin to oscillate.  Each axis takes approximately 30 seconds to calibrate, so expect this oscillation behavior to last around 60 seconds.
-* Use your normal control inputs to maintain a hover in the general area, but try to minimize control inputs to the degree this is practical.. The craft will stop oscillating and descend when Autotune cycle is complete.
-** If you have no control of the multirotor with your transmitter during the Autotune process, that means Autotune is not properly enabled in the GCS.  
-* With the craft still in Autotune mode, land the aircraft normally and disarm the OP board. 
+* The aircraft will gain altitude and begin to oscillate.  Each axis takes approximately 30 seconds to calibrate, so expect this oscillation behaviour to last around 60 seconds.
+* Use your normal control inputs to maintain a hover in the general area, but try to minimize control inputs to the degree this is practical. The aircraft will stop oscillating and descend when Autotune cycle is complete.
+** If you have no control of the aircraft with your transmitter during the Autotune process, that means Autotune is not properly enabled in the GCS.  
+* With the craft still in Autotune mode, land the aircraft normally and disarm the flight-controller (this saves the calculation).
+* Check the controller is properly DISARMED, and shut-off the aircraft
 
-Note that unlike Taulabs and early pre-release, if you disarm while in autotune mode, your autotune calculations are Saved! For the record in Taulabs or early pre-release one had to leave the aircraft powered and maintain the flightmode to autotune otherwise Autotune calculations would have been lost.
+Note that unlike Taulabs and early pre-release, your autotune calculations are Saved! To do so, disarm while in autotune mode. On the contrary, if you change flightmode without disarming, autotune values will be discarded. 
+
+For the record in Taulabs or early pre-release one had to leave the aircraft powered and maintain the flightmode to autotune otherwise Autotune calculations would have been lost. Older Taulab/OpenPilot documentation do reflect this and are crowded with complex procedures and safety measures aimed at not deleting the autotune data. dRonin autotune is much more simple in every way.
 
 ## Verify and store the settings
 * Connect the OP board to the GCS
@@ -58,10 +60,9 @@ Note that unlike Taulabs and early pre-release, if you disarm while in autotune 
 * Once everything is satisfactory, just share your autotune results! As a bonus you'll get a guideline for Yaw fine tuning!
 
 ## Disable Autotune
+* Remove Autotune from your Flight Mode switch.
 * Disable Autotune by selecting the Pre-Autotune tab and unchecking the “Enable Autotune Module” box.
 * Click the “Save” button.
-* Remove Autotune from your Flight Mode switch.
-
 
 The settings can be verified in the UAVObject browser under RelayTuningSettings (TODO : outdated keys?)
 

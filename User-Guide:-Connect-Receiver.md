@@ -24,7 +24,7 @@ Make|Type|Mode
 Jeti | Rsat/Rsat2  |  PPM, first input, switch to PPM9 please, PPM16 doesn't work!
 Jeti |R4/5/6/7/8/9 | PWM, inputs 1 to 8, be aware, some another functions are disabled!
 Graupner |HoTT    |  PWM, inputs 1 to x, PPM (SUMO) to the last channel ( GR12 - Ch6, GR16 - CH8, .. ), SUMD to the last channel like PPM.   
-Spectrum| Satelite  |[[Spectrum howto|User Guide: Spectrum Binding]]
+Spectrum| Satelite  |[[Spectrum howto|User Guide: Spektrum Binding]]
 FrSky    | D4R-II     |    PWM, PPM (8 ch)
 FrSky    | D8R-XP     |    PWM, PPM (8 ch)
 FrSky    | X6R     |    PWM, S.Bus (16 ch)*

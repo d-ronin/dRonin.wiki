@@ -32,6 +32,8 @@ If you have powered the flightcontroller from the aircraft battery, chances are 
 
 If the bootloader cannot be detected, disconnect and reconnect the usb cable while the process is waiting for the bootloader (unplug also the aircraft battery if need be)
 
+For more details see [[Flashing firmware]]
+
 # Setup Wizard
 
 For setting up a multirotor there is a setup wizard that will help with many of the steps. This can be activated by selecting "Vehicle Setup Wizard" from the "Tools" menu. This wizard should walk you through the following steps:

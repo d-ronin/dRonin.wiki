@@ -80,7 +80,7 @@ Go to the [Configuration] tab.
 * Click on save.
 * Go back to the [Flight Data] tab and check that display updates correctly. (** Todo : screen capture **)
 
-more details in [[Level Triming|Level-Triming]]
+more details in [[Level Triming|Level-Triming]] and [[OnlineHelp: Attitude]]
 
 # First flight
 

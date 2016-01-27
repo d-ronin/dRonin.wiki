@@ -45,7 +45,7 @@ Here is a rough outline of what you'll need to do to create a new module and add
 * Create one or more .c files that implement the code for your module
   * `./flight/Modules/<module-name>/*.c`
   * Find another module that you can use as a basis for your new module
-* Add the new module to `./flight/targets/<board>/Makefile`
+* Add the new module to `./flight/targets/<board>/fw/Makefile`
   * Add your new module to the `MODULES` or `OPTMODULES` list
 * Add an entry for your module to the `ModuleSettings` UAVO
   * see `./shared/uavobjectdefinition/modulesettings.xml`

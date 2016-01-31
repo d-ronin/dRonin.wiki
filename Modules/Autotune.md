@@ -1,6 +1,6 @@
 # Introduction to Autotune
 
-Autotune is an exciting feature originaly developed on TauLabs and thouroughly improved in dRonin. The concept is to let the aircraft perform a calibration routine and try to come up with sane stability values without any user configuration.
+Autotune is an exciting feature originally developed on TauLabs and thoroughly improved in dRonin. The concept is to let the aircraft perform a calibration routine and try to come up with sane stability values without any user configuration.
 
 With this module one can reconfigure his airframe in the field and perform an autotune on the spot to give a solid flying platform without manually trying to retune values for optimal performance.
 
@@ -45,12 +45,12 @@ Note that unlike Taulabs and early pre-release, your autotune calculations are S
 For the record in Taulabs or early pre-release one had to leave the aircraft powered and maintain the flightmode to autotune otherwise Autotune calculations would have been lost. Older Taulab/OpenPilot documentation do reflect this and are crowded with complex procedures and safety measures aimed at not deleting the autotune data. dRonin autotune is much more simple in every way.
 
 ## Verify and apply the settings
-* Connect the OP board to the GCS
+* Connect the flight controller to the GCS
 * On the Configuration page, select the Autotune section.
 * Look at the “Computed Values” and compare them to your previous PID settings.
-* move the damping and sensitivity slider so as to adjust the computed values to your flying style.
+* Move the damping and sensitivity slider so as to adjust the computed values to your flying style.
 * If the computed values are vastly different than the settings you were previously using, only use these new settings with caution.
-* If the Tau values are reported to big, just try another autotune without any outside wind turbulence to see if the Tau gets better. If the Tau still remains high (> 0,05), you will probably have to reduce the damping value.
+* If the Tau values are reported to big, just try another autotune without any outside wind turbulence to see if the Tau gets better. If the Tau still remains high (> 0.05), you will probably have to reduce the damping value.
 * If you want to save the settings generated with Autotune to the board, click the “Apply Computed Values” button. This will apply the computed values in the [stabilization] tab. Note: your settings are not already saved on the flight controller yet. 
 * Move to [stabilization], check the values again and click the “Save” button.
 

@@ -141,6 +141,7 @@ There are virtual header files in PicoC. They create functions for calculation a
 |void sync(int)|like delay, but synchronized with last call. 0 resets interval. [ms]
 |unsigned long time()|get current time count after boot up in ms
 |int armed()|true when FlightStatusArmed=Armed, otherwise false
+|int batAlarm()|returns 0 when no Alarm is given, 1 if the voltage warning is reached and 2 for the voltage alarm
 |void AccessLevelSet(int)|set UAVO access level. Used to secure some functions
 |void ChangeBaud(unsigned long)|changes the PicoC USART rate
 |int TestValGet()|PicoCStatusTestValue

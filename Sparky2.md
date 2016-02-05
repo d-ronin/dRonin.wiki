@@ -9,19 +9,19 @@ He also resells through these distributors:
 <img src="images/sparky2-inarray.jpg" height=400 />
 
 ## Features
-* Runs Tau Labs (of course ;-). Same great flight performance you've come to expect and standard features.
-Open source hardware! (also of course) 
-* More powerful processor. Uses an STM32F4 running at 168 Mhz with increased memory and flash. This is useful for storing and flying longer waypoint sequences and running more complicated code like picoC scripting.
+* Perfect controller for dRonin!
+* Open source hardware designed by Peabody124, a renown Taulab developper.
+* Powerful processor. Uses an STM32F4 running at 168 Mhz with increased memory and flash. This is useful for storing and flying longer waypoint sequences and running more complicated code like picoC scripting.
 * More connectivity. (RCVR, Flexi, Main, I2C Aux). This is really useful if you want to have an external mag, gps, and spektrum receiver or other things like OSD.
-* Flash chip which can be used to store flight plans, picoC code, or logging
-* RFM22b radio can be used for telemetry or with openLSRng. The receiver antenna uses the same * U.Fl. connector that Freedom has. I really like this because it is very small and you can easily add an SMA break out cable or a whip antenna. It also has just the right amount of tension - strong enough to hold together in flight but in a crash it will disconnect and not damage the board. There is a small hole at the front to provide strain release for a whip antenna that you can just pass through and solder straight to the RFM22b for minimal configurations.
+* Flash chip which can be used to store flight plans, picoC code, or logging.
+* RFM22b radio can be used for telemetry or with openLSRng. The receiver antenna uses standard * U.Fl. connector.
 * [OpenLRS support](https://vimeo.com/124850842): directly control from your OpenLRSng radio if you don't want a TauLink.  **Requires OpenLRS 3.8**. Also [OpenLRS beacon](https://instagram.com/p/1l6EGUFqjq) for finding lost frames.
 * FrSky Telemetry support for either [Sensor Hub](https://vimeo.com/124118272) or [S.Port](https://vimeo.com/124182780) style receivers.
-* Four buffered outputs to drive either LEDs (indicate flight status) or brushed motors. I'm really excited to have different colored LED strips turn on to indicate the direction it is facing relative to home.
-* DAC output for VTX audio telemetry. I'd like to be able to add some prerecorded audio sounds so the headphones can provide useful information for FPV.
+* Four buffered outputs to drive either LEDs (indicate flight status) or brushed motors.
+* DAC output for VTX audio telemetry. Project is to add prerecorded audio sounds so the headphones can provide useful information for FPV.
 * Dual analog input for voltage and current monitoring. The DAC output can also be used as an analog input.
-* CAN Bus which is very useful for talking to external devices like the brushless gimbal to coordinate POI tracking or control the gimbal pitch from transmitter. Also CAN enabled ESCs are coming out which will allow serious improvements in flight quality (**no support currently implemented**).
-* Full sensor suite of course. MS5611 baro and MPU-9250 combined gyro/accel/mag. I was really conflicted on switching from the MPU-9150 to the MPU-9250. However, being able to utilize an SPI bus which is much better handled on the processor side made it worthwhile.
+* CAN Bus which is very useful for talking to external devices like the brushless gimbal to coordinate POI tracking or control the gimbal pitch from transmitter. 
+* Full sensor suite : MS5611 baro and MPU-9250 combined gyro/accel/mag.
 * Optional single sided assembly - the necessary things to fly are all on the top of the board. The bottom has the CAN bus connector, RFM22b, antenna, external LED drivers. So if you just want a more powerful flight controller with more memory and CPU over Sparky it's still single sided.
 
 ## Images of top and bottom

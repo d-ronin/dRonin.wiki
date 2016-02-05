@@ -17,11 +17,11 @@ Here is a video showing demonstrating how to get started (unlike the author, rem
 
 ## Update the bootloader (optional)
 
-CC3D : For this operation you will need a serial port (a.k.a RS232C), if your computer is not provided with such a port, just buy a cheap _USB to Serial adapter_ (a.k.a FTDI adapter). From then on, Follow the [Tutorial by SouthQuay](http://www.southquay3d.com/index.php?route=news/article&news_id=9)
+The bootloader is what usually manages the hardware, hence without a bootloader the usb port is usually not working, uploading the bootloader consequently requires a direct access to the controller chip, usually through a serial connection. Fortunately, most board do already have a bootloader installed and you can either try to make dRonin software work with it as it is (if so skip this paragraph and proceed directly to [update the firmware]), or even ask dRonin to use this bootloader so as to load a firmware that will overwrite the bootloader.
 
-The tutorial does not clearly explain how to connect the FlightController "Main Port" to the _USB to serial adapter_. On the [Eachine Racer Discussion](http://www.rcgroups.com/forums/showpost.php?p=33501323&postcount=4655), you'll find more details, including a photo that pictures the MainPort with the connector details.
+dRonin is shiped with "Bootloader-Uploader" firmwares.  You can simply flash these using the GCS. follow the firmware update procedure (see below) and instead of uploading a regular firmware just upload "bu_whatever.tlfw" (i.e bu_coptercontro.tlfw for a CC3D) and boot.  This firmware will flash the bootloader (don't disconnect power while this is happens) and then turn off the LED.  After this, you can rescue and install normal firmware.
 
-Instead of using the suggested _CC3D bootloader HEX_, just grab the bootloader provided in the package _bl_coptercontrol.bin_. If you're working in windows, in the installation folder of dRonin, you'll find a subdirectory called firmware_XXXXXX, with the above mentioned file.
+That's obviously the most convenient and easy way to modify the bootloader... If you've broken the bootloader or if you want to revert back to the original bootloader, here is how to do-it. [[Restore original bootloader]]
 
 ## Update the firmware
 

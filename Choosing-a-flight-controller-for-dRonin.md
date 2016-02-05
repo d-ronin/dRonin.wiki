@@ -32,7 +32,7 @@ For the easiest build, you'll want a board with at least four integrated brushed
 
 Here should be a brushed micro board comparison table.
 * The [[Brushed Sparky2]] has an integrated OpenLRS 433MHz transceiver and STM32F4, as well as powerful FETs.
-* The [[Quanum Pico/Micro Scisky32]] has an integrated DSM2 receiver and is very affordable.
+* The [[Quanum Pico/Micro Scisky 32]] has an integrated DSM2 receiver and is very affordable.
 * The [[BBB32]]
 * The [[NANO-B-FC]]
 

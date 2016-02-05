@@ -10,7 +10,7 @@ He also resells through these distributors:
 
 ## Features
 * Perfect controller for dRonin!
-* Open source hardware designed by Peabody124, a renown Taulab developper.
+* Open source hardware designed by Peabody124.
 * Powerful processor. Uses an STM32F4 running at 168 Mhz with increased memory and flash. This is useful for storing and flying longer waypoint sequences and running more complicated code like picoC scripting.
 * More connectivity. (RCVR, Flexi, Main, I2C Aux). This is really useful if you want to have an external mag, gps, and spektrum receiver or other things like OSD.
 * Flash chip which can be used to store flight plans, picoC code, or logging.

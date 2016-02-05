@@ -101,6 +101,8 @@ Once your PIDs are tuned, adjust:
 - Full stick rate : this determines in acro mode the rotation speed, for instance a Roll Full stick rate of 360° means that the aircraft will perform a full roll within in a second when full stick is applied. This setting can be found under [Configuration Tab] / [stabilization] / [Basic] screen
 - Full stick angle : this determines in attitude mode the maximum angle allowed for all three axis. The default setting of 35° is for sedate flying. This setting can be found under [Configuration Tab] / [stabilization] / [advanced] screen
 
+You may see on videos that temperature calibration is often performed. Please note that this calibration is not recommended as the algorithm does now already include some automatic compensation. There is no benefit for a newcomer to venture into this calibration that provides more trouble than benefits when not performed "by the book".
+
 Here is a video showing demonstrating how to get started:
 [![Calibration demonstration](http://b.vimeocdn.com/ts/465/487/465487122_640.jpg)](https://vimeo.com/87430180)
 

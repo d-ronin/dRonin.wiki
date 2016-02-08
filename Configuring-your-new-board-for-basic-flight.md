@@ -76,7 +76,7 @@ On the same screen, there is a delay option: the engines will be automatically d
 # Attitude setup
 
 Go to the [Configuration] tab.
-* Start the 6 point calibration that will help the flight controller to understand "noose down", "noose up", "bank left", (etc)
+* Start the 6 point calibration that will help the flight controller to understand "nose down", "nose up", "bank left", (etc)
 * Finally, Perform the automatic level detection and automatic yaw detection.
 * Click on save.
 * Go back to the [Flight Data] tab and check that display updates correctly. (** Todo : screen capture **)

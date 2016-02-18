@@ -167,4 +167,4 @@ Download, build and install the openocd tools:
 
 	make openocd_install
 
-The openocd tools will be installed into ./tools/openocd within your Tau Labs work space.
+The openocd tools will be installed into ./tools/openocd within your dRonin work space.

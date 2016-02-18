@@ -89,6 +89,10 @@ Installing these tools only within your workspace (rather than for the entire sy
 
 ### Installing the build tools ###
 
+Install ARM tools, needed to build flight firmware:
+
+	make arm_sdk_install
+
 The QT tools are a required component for compiling and running the dRonin software.  The Makefile will automatically download and install the required version by running this command from the top of your workspace:
 
 	make qt_sdk_install
@@ -96,10 +100,6 @@ The QT tools are a required component for compiling and running the dRonin softw
 This will download the large QT installer, and will run it with all of the right defaults to install it into the "tools" directory within your workspace.
 
 **Note:** You must accept all defaults to get the right things installed in the right place, except for the installation directory - **enter the path as prompted by the install script**. You don't have to let it run QT Creator at the end.
-
-Next, install ARM tools, needed to build flight firmware:
-
-	make arm_sdk_install
 
 ## Installing udev rules ##
 
@@ -109,11 +109,11 @@ Check if your user is in the group "plugdev"
 
 	groups
 
-If you don't see plugdev as root add the group to your user (chage user with your pc's username)
+If you don't see plugdev as root add the group to your user (change user with your pc's username)
 
 	usermod -a -G plugdev user
 
-If groud does not exist create it and try again the above step
+If group does not exist create it and try again the above step
 
 	groupadd plugdev
 

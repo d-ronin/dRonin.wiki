@@ -6,9 +6,9 @@ Please, give a look at [[Configuring your new board for basic flight]]. You'll g
 #####  Having problems with the GCS on Windows with Intel graphics?  
 Look [here](https://github.com/d-ronin/dronin/wiki/Running-the-GCS-on-non-OpenGL-2.1-capable-systems)
 
-##### My FlightController continuously disconnect from the GroundStation!
-If your controller is of the early generation (F1, CC3D), bear in mind that the resources are limited. Too many channel inputs are likely to overflow the system. It is advised to use a PPM receiver (one single wire sends all channel data to the controller, controller consequently has one single input to analyse), and in case of a PWM receiver (i.e standard receiver with one servo cable per channel), do not use more than 5 channels. This is all the more true when using autotune.
-As a last resort, if you have a **good failsafe with zero throtle preset**, you may switch off the radio when the controller is connected to the groundstation, at least this will reduce the amount of data the flight controller memory has to cope with.
+##### My Flight Controller continuously disconnect from the GroundStation!
+If your controller is of the early generation (F1, CC3D), bear in mind that the resources are limited. Too many channel inputs are likely to overflow the system. It is advised to use a PPM receiver (one single wire sends all channel data to the controller, controller consequently has one single input to analyze), and in case of a PWM receiver (i.e standard receiver with one servo cable per channel), do not use more than 5 channels. This is all the more true when using autotune.
+As a last resort, if you have a **good failsafe with zero throttle preset**, you may switch off the radio when the controller is connected to the groundstation, at least this will reduce the amount of data the flight controller memory has to cope with.
 
 ##### PPM, PWM, sBus, DSM?
 See [[User Guide: Connect Receiver]]
@@ -28,17 +28,17 @@ If you've not previously bound the satellite to your radio it's time to do so (s
 
 [[User Guide: Spektrum Binding]]
 
-##### I've changed my propelers, what next?
+##### I've changed my propellers, what next?
 Just [[Autotune]] the flight controler.
 
 ##### I've changed my batteries for bigger/lighter ones, what next?
-[[Autotune]] the flight controler.
+[[Autotune]] the flight controller.
 
 ##### I've fited a Gopro on the aircraft, what next?
-[[Autotune]] the flight controler
+[[Autotune]] the flight controller
 
 ##### I've changed something else on the aircraft, what next?
-Once again: [[Autotune]] the flight controler! It is much more simple and easy than what it used to be in OpenPilot and Taulab.
+Once again: [[Autotune]] the flight controller! It is much more simple and easy than what it used to be in OpenPilot and Taulab.
 
 
 
@@ -48,13 +48,13 @@ Once again: [[Autotune]] the flight controler! It is much more simple and easy t
 First check that the propeller are not inverted, second check that the board is mounted in the correct orientation. If it is reversed then the feedback loops switch from negative (stable) to positive (unstable) and your copter flips over. 
 
 ##### My copter does not fly straight/level - it wants to pitch or roll continuously. What can cause this?
-First ensure that in GCS you ran Attitude > Automatic level detection on a flat surface. Second, ensure that in [Input] > [Flight Mode Switch Settings] that you are flying in a mode with attitude control for roll and pitch, such as "leve" or "horizon". In the absence of input from your TX, the controller will aim to maintain this level orientation. If it fails, check that the trim settings on your TX are zeroed out. Also check the settings in Stablization > Basic. If the integral gains for rate stabilization are zeroed out then it can lead to non-level flight.
+First ensure that in GCS you ran Attitude > Automatic level detection on a flat surface. Second, ensure that in [Input] > [Flight Mode Switch Settings] that you are flying in a mode with attitude control for roll and pitch, such as "leve" or "horizon". In the absence of input from your TX, the controller will aim to maintain this level orientation. If it fails, check that the trim settings on your TX are zeroed out. Also check the settings in Stabilization > Basic. If the integral gains for rate stabilization are zeroed out then it can lead to non-level flight.
 
 A small amount of pitch/roll is normal (less than 1 degree) and can be trimmed out by using the trim switches on your TX followed by selecting Vehicle > Airframe trimming > Set level angle. See the [[2nd getting started video|http://vimeo.com/87430180]] for more details. If you need more than 5 degrees of trim and you ensured that your copter was level during automatic level detection then it indicates that there is another problem.
 
 ##### Autotrim?
 
-See [[Level triming]]
+See [[Level trimming]]
 
 ##### How is a backup of settings created?
 Option1: in GCS, do File>Export UAV settings

@@ -63,5 +63,6 @@ For the record in Taulabs or early pre-release one had to leave the aircraft pow
 * Remove Autotune from your Flight Mode switch.
 * Disable Autotune by selecting the Pre-Autotune tab and unchecking the “Enable Autotune Module” box.
 * Click the “Save” button.
+* Reboot the flight controller.
 
 Further readings : [PIDs Tuning by R. James Cotton](https://github.com/d-ronin/dRonin/raw/next/flight/Doc/Autotuning%20Derivation.pdf)

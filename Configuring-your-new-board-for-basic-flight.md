@@ -17,21 +17,21 @@ Here is a video showing demonstrating how to get started (unlike the author, rem
 
 ## Update the bootloader (optional)
 
-The bootloader is what manages the hardware, hence without a bootloader the usb port is usually not working, uploading the bootloader consequently requires a direct access to the controller chip, usually through a serial connection. Fortunately, most board do already have a bootloader installed and you can either try to make dRonin software work with it as it is (if so skip this paragraph and proceed directly to [update the firmware]), or even ask dRonin to use this bootloader so as to load a firmware that will overwrite the bootloader.
+The bootloader is what manages the hardware, hence without a bootloader the USB port is usually not working, uploading the bootloader consequently requires a direct access to the controller chip, usually through a serial connection. Fortunately, most boards do already have a bootloader installed and you can either try to make dRonin software work with it as it is (if so skip this paragraph and proceed directly to [update the firmware]), or even ask dRonin to use this bootloader so as to load a firmware that will overwrite the bootloader.
 
-dRonin is shiped with "Bootloader-Uploader" firmwares.  You can simply flash these using the GCS. follow the firmware update procedure (see below) and instead of uploading a regular firmware just upload "bu_whatever.tlfw" (i.e bu_coptercontro.tlfw for a CC3D) and boot.  This firmware will flash the bootloader (don't disconnect power while this is happens) and then turn off the LED.  After this, you can rescue and install normal firmware.
+dRonin is shiped with "Bootloader-Uploader" firmwares.  You can simply flash these using the GCS. Follow the firmware update procedure (see below) and instead of uploading a regular firmware just upload "bu_whatever.tlfw" (i.e bu_coptercontro.tlfw for a CC3D) and boot.  This firmware will flash the bootloader (don't disconnect power while this is happening) and then turn off the LED.  After this, you can rescue and install normal firmware.
 
 That's obviously the most convenient and easy way to modify the bootloader... If you've broken the bootloader or if you want to revert back to the original bootloader, or if the Bootloader-uploader method failed, here is how to do-it. [[Restore original bootloader]]
 
 ## Update the firmware
 
-If you have note upgraded the bootloader, and are still with the original bootloader, you will have to upgrade the firmware from the original groundstation software. In other words, if openpilot was previously installed and the bootloader is still the openpilot one, you will have to upgrade the firmware from openpilot ground-station! This being said, the dRonin ground-station manages sometimes to flash the firmware even if the bootloader is not updated.
+If you have not upgraded the bootloader, and are still with the original bootloader, you will have to upgrade the firmware from the original groundstation software. In other words, if openpilot was previously installed and the bootloader is still the openpilot one, you will have to upgrade the firmware from openpilot ground-station! This being said, the dRonin ground-station sometimes manages to flash the firmware even if the bootloader is not updated.
 
 Assuming the bootloader is updated, flashing the firmware is easy: open dRonin ground-station, connect the FlightController and the computer through usb (applicable to CC3D, other FlightController may differ), go to [firmware] tab, click on **openFile** , select the firmware file (_fw_coptercontrol.tlfw_ for CC3D), click on flash. The firmware file is located together with the bootloader file. 
 
 If you have powered the flightcontroller from the aircraft battery, chances are that it is already booted, you would then have to click on **halt** in order to release the **openFile ** button.
 
-If the bootloader cannot be detected, disconnect and reconnect the usb cable while the process is waiting for the bootloader (unplug also the aircraft battery if need be)
+If the bootloader cannot be detected, disconnect and reconnect the usb cable while the process is waiting for the bootloader (also unplug the aircraft battery if need be)
 
 For more details see [[Flashing firmware]]
 
@@ -61,7 +61,7 @@ Get back to [Configuration] > [input]
 
 In the [flight mode switch settings] tab:
 If you have only 4 channels activated you will not be in a position to select flight modes "on the fly", hence only one flight mode will be available.
-If you have a 5 channels setup you will normally have a switch that will allow to toggle between flight modes.
+If you have a 5 channel setup you will normally have a switch that will allow you to toggle between flight modes.
 
 * No switch (i.e One single available flight mode) : select "attitude", once the aircraft is setup you may switch to "horizon" which is a nice general purpose flight-mode.
 * Two position switch (i.e 2 available flight-modes) : select "level" and "attitude"
@@ -69,8 +69,8 @@ If you have a 5 channels setup you will normally have a switch that will allow t
 
 These flight modes will get you started.
 
-in the [arming settings] tab:
-In the drop down list define how the engines are armed. For instance if you select "roll-left". The engine will not respond to throttle inputs (i.e will not spin) unless you put throttle at zero and move the roll stick to the left for one second. 
+In the [arming settings] tab:
+The selections in the drop down list define how the engines are armed. For instance if you select "roll-left", the engine will not respond to throttle inputs (i.e will not ARM/will not spin) unless you put throttle at zero and move the roll stick to the left for one second. 
 On the same screen, there is a delay option: the engines will be automatically disarmed if the throttle is cut for this specified duration.
 
 # Attitude setup
@@ -93,13 +93,13 @@ Once you have verified everything seems sensible, you are ready to install prope
 
 # Calibration
 
-After your first flight, you can get serious about the calibration. This is more important if you intend to try navigation. For simpler applications, simply using the levelling procedures previously described is sufficient.
+After your first flight, you can get serious about the calibration. This is more important if you intend to try navigation. For simpler applications, simply using the leveling procedures previously described is sufficient.
 
 [[Autotune]] is the best way the get you started, it will provide you with accurate PIDs.
 
 Once your PIDs are tuned, adjust:
-- Full stick rate : this determines in acro mode the rotation speed, for instance a Roll Full stick rate of 360° means that the aircraft will perform a full roll within in a second when full stick is applied. This setting can be found under [Configuration Tab] / [stabilization] / [Basic] screen
-- Full stick angle : this determines in attitude mode the maximum angle allowed for all three axis. The default setting of 35° is for sedate flying. This setting can be found under [Configuration Tab] / [stabilization] / [advanced] screen
+- Full stick rate : this determines the rotation speed in acro mode.  For instance a Roll Full stick rate of 360° means that the aircraft will perform a full roll within in a second when full stick is applied. This setting can be found under [Configuration Tab] / [stabilization] / [Basic] screen
+- Full stick angle : this determines the maximum angle allowed for all three axis in attitude mode. The default setting of 35° is for sedate flying. This setting can be found under [Configuration Tab] / [stabilization] / [advanced] screen
 
 You may see on videos that temperature calibration is often performed. Please note that this calibration is not recommended as the algorithm does now already include some automatic compensation. There is no benefit for a newcomer to venture into this calibration that provides more trouble than benefits when not performed "by the book".
 

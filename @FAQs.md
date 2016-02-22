@@ -8,7 +8,7 @@ Look [here](https://github.com/d-ronin/dronin/wiki/Running-the-GCS-on-non-OpenGL
 
 ##### My FlightController continuously disconnect from the GroundStation!
 If your controller is of the early generation (F1, CC3D), bear in mind that the resources are limited. Too many channel inputs are likely to overflow the system. It is advised to use a PPM receiver (one single wire sends all channel data to the controller, controller consequently has one single input to analyse), and in case of a PWM receiver (i.e standard receiver with one servo cable per channel), do not use more than 5 channels. This is all the more true when using autotune.
-As a last resort, if you have a **good failsafe with zero throtle preset**, you may switch of the radio of when the controler is connected to the groundstation, at least this will reduce the amount of data the flight controler memory has to cope with.
+As a last resort, if you have a **good failsafe with zero throtle preset**, you may switch off the radio when the controller is connected to the groundstation, at least this will reduce the amount of data the flight controller memory has to cope with.
 
 ##### PPM, PWM, sBus, DSM?
 See [[User Guide: Connect Receiver]]

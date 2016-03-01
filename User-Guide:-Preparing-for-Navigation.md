@@ -1,5 +1,3 @@
-**THESE ARE NOTES IN PREPARATION. THEY EXPECT YOU TO USE INS14 WHICH IS NOT RELEASED YET**
-
 Navigation is still a feature in development and is not "plug and play". Make sure you know what you are doing, pay attention to the wiki and details in your setup, and be careful. Ask questions about anything you are unsure of.
 
 # Background information
@@ -25,16 +23,11 @@ What GPS should you use? We are having good success with UBlox8 and it is quite 
   * Run that log through ```mag_calibration.py```
 
 ## Configuration
-1. Set ```StateFilter.AttitudeFilter``` to Complementary and ```StateFilter.AttitudeFilter``` to INS
-1. Enable the GPS module and assign a serial port for your particular board to GPS. _Note: in order for the GPS to autoconfigure correctly, you must apply power to the flight controller first instead of USB first
+1. In the attitude filter pane, set Attitude Filter to Complementary and Navigation Filter to INS
+1. Enable the GPS module and assign a serial port for your particular board to GPS.
 1. Enable the _VtolPathFollower_ under the Modules page in Configuration.
 1. You no longer have to change any settings in ```INSSettings``` or ```VtolPathFollower``` to tune it - the defaults should work well. Make sure to erase these objects and use fresh values.
 1. Set one of your flight modes to _PositionHold_ (and/or _ReturnToHome_).
-
-## Configuring Geofenec
-* It is **STRONGLY** recommended to enable the GeoFence module before testing this to avoid any potential for flyaway. This will cut motors at 250 m from home in the current defaults.
-* To do this, in the modules configuration page enable this module
-* If you want to change the radius, do so in the Geofence tab.
 
 # Flying
 
@@ -56,5 +49,5 @@ Depending on balance of baro and GPS altitude home may not be at altitude zero s
 
 ## Enabling RTH
 * Set one of your flight mode positions to_PositionHold_
-* Make sure these modules are running: VtolPathFollower, Geofence, GPS
-* Fly, get the system hovering nicely, and enable RTH mode. Expect it to hover in place for 10 seconds, climb to 15 m (if below that), and then proceed to fly home. Once over home it will hover for 10 seconds, and then descend at 0.5 m/s.
+* Make sure these modules are running: VtolPathFollower, GPS
+* Fly, get the system hovering nicely, and enable RTH mode. Expect it to slowly climb to 15 m, hold position for a short time, (if below that), and then proceed to fly home. Once over home it will hover for 10 seconds, and then descend at 0.5 m/s.

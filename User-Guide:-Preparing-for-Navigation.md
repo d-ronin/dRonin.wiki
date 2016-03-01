@@ -16,7 +16,7 @@ What GPS should you use? We are having good success with UBlox8 and it is quite 
 # Setup
 
 ## Calibration
-1. Make sure your frame is flying well to start with. Using [Autotune](https://github.com/TauLabs/TauLabs/wiki/Autotune) is a great way to do this.
+1. Make sure your frame is flying well to start with. Using [Autotune](https://github.com/d-ronin/dRonin/wiki/Autotune) is a great way to do this.
 1. In the attitude page, perform a 6 point calibration and save the results.  Then level your quad.
 1. **This section must be expanded** Performing mag calibration from data while in flight greatly improves the accuracy
   * Acquire a log while flying and yawing a lot in order to calibrate your magnetometer.

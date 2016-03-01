@@ -32,14 +32,10 @@ What GPS should you use? We are having good success with UBlox8 and it is quite 
 # Flying
 
 ## Important checks, preflights, gotchas:
-* Always keep throttle above minimum level while autonomous or it will automatically disarm
-* Must have solid satellite lock.  Dropping below 6 satellites or PDOP 3.5 will make it go to random places (android will announce a GPS warning and attitude error when this occurs).
-* Absolutely must be in INSOutdoor mode.  You can easily have fly away or really bad flight otherwise and currently no alarms block this.  #453
+* Must have solid satellite lock.  
 * To get a good altitude hold, make sure your accelerometers are well calibrated.  It should be quite close to 9.81 when sitting flat. Using the level and zero button will help with this.
 * It is RTH not RTL so always remember to set HomeLocation where you want to return to.  I recommend not saving the HomeLocation for autonomous testing.  Then it will grab the value when it gets the first good lock.
 Depending on balance of baro and GPS altitude home may not be at altitude zero so when it flies home it might hit the ground!  This needs work.  Use android to see what your home altitude is before taking off - it should be close to 0.  Android will also allow resetting just the altitude if desired.
-* Check your ```VelocityActual.Down``` down before flying.  The z-accel bias seems to cause errors in this which means you won't get a good enough vertical velocity estimate. It should be close to zero. INS14 attempts to correct for this, but only so much.
-* Verify tablet info is updating before using any of those modes #456
 
 ## Enabling position hold:
 * Set one of your flight mode position switches to _PositionHold_

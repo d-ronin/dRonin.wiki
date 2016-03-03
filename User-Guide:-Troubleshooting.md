@@ -3,13 +3,13 @@ If a board fails to boot, it will often flash a panic code on the error LED. The
 
 | __LED Flashes__ | __Error__                             |
 |-----------------|---------------------------------------|
-| 2               | IMU initialisation error              |
-| 3               | Magnetometer initialisation error     |
-| 4               | Barometer initialisation error        |
-| 5               | Flash initialisation error            |
-| 6               | Filesystem initialisation error       |
-| 7               | Internal I2C bus initialisation error |
-| 8               | External I2C bus initialisation error |
-| 9               | SPI bus initialisation error          |
-| 10              | CAN bus initialisation error          |
-| 11              | ADC initialisation error              |
+| 2               | IMU initialization error              |
+| 3               | Magnetometer initialization error     |
+| 4               | Barometer initialization error        |
+| 5               | Flash initialization error            |
+| 6               | Filesystem initialization error       |
+| 7               | Internal I2C bus initialization error |
+| 8               | External I2C bus initialization error |
+| 9               | SPI bus initialization error          |
+| 10              | CAN bus initialization error          |
+| 11              | ADC initialization error              |

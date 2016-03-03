@@ -13,3 +13,5 @@ If a board fails to boot, it will often flash a panic code on the error LED. The
 | 9               | SPI bus initialization error          |
 | 10              | CAN bus initialization error          |
 | 11              | ADC initialization error              |
+
+_Note: This table is only valid for Tanto release and later_

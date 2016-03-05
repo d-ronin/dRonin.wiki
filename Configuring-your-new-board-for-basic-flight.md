@@ -15,7 +15,7 @@ Here is a video showing demonstrating how to get started (unlike the author, rem
 
 # Update your controller with dRonin
 
-Download the the latest dRonin release from [here](https://github.com/d-ronin/dRonin/releases)
+Download the the latest dRonin release from [here](https://github.com/d-ronin/dRonin/releases).
 
 ## Update the bootloader (optional)
 

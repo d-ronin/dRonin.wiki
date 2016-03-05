@@ -99,7 +99,9 @@ more details in [[Level Triming|Level-Triming]] and [[OnlineHelp: Attitude]]
 
 # First flight
 
-Before installing propellers, please test that everything appears to be working correctly. At this point, when looking at the [[System Health Gadget]] (** Todo : screen capture **) on the main display, everything should be green.
+Before installing propellers, please test that everything appears to be working correctly. At this point, when looking at the [[System Health Gadget]] on the main display, everything should be green.
+
+
 
 The default arming position from the setup wizard is roll left and low throttle for one second. This should cause the status LED on the flight controller to begin blinking twice per second. As you apply throttle, the motors should all come on and respond as you expect when tilting the frame or pushing on the sticks.
 

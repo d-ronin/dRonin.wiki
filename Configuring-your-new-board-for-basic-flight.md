@@ -1,4 +1,4 @@
-This is a work in progress and needs help!
+The following page describes how to install the dRonin firmware and how to configure your board (FlightController) for your first flight.
 
 **Vocabulary**
 * FlightController : the electronic device mounted in the aircraft. Such device can be a CC3D, Naze32, etc.. Sometime the flight-controller is called "target".
@@ -6,36 +6,48 @@ This is a work in progress and needs help!
 * Aircraft  : the vehicle (quadcopter, plane, etc.) the flight-controller is installed in.
 * more [[Vocabulary & Concepts]]...
 
-Once your have a dRonin compatible FlightController, it is time to get it configured and ready for flight. Please follow the steps in this section carefully and with attention to detail. The information in this wiki is merely a guideline and may be out of date.
+Once your have a dRonin compatible FlightController, it is time to get it configured and ready for flight. Please follow the steps in this section carefully and with attention to detail. 
 
-**Please remove all propellers from the airframe before beginning this portion.**
+**Please remove all propellers from the Aircraft before beginning this portion.**
 
 Here is a video showing demonstrating how to get started (unlike the author, remove the propeller!):
 [![Setup wizard demonstration](http://b.vimeocdn.com/ts/463/902/463902305_640.jpg)](https://vimeo.com/86279413)
 
-# Update your controller with dRonin
+# Get dRonin for your FlightController
 
-Download the the latest dRonin release from [here](https://github.com/d-ronin/dRonin/releases).
+Download the the latest dRonin release from [here](https://github.com/d-ronin/dRonin/releases). The downloaded release contains the GCS, as well as the firmware and bootloader files for all supported FlightControllers.
 
-## Update the bootloader (optional)
+## Connect to the Bootloader
 
-The bootloader is what manages the hardware, hence without a bootloader the USB port is usually not working, uploading the bootloader consequently requires a direct access to the controller chip, usually through a serial connection. Fortunately, most boards do already have a bootloader installed and you can either try to make dRonin software work with it as it is (if so skip this paragraph and proceed directly to [update the firmware]), or even ask dRonin to use this bootloader so as to load a firmware that will overwrite the bootloader.
+In order to update the firmware or bootloader, it is necessary to connect the GCS to the bootloader. Use the following steps to do so:
 
-dRonin is shiped with "Bootloader-Uploader" firmwares.  You can simply flash these using the GCS. Follow the firmware update procedure (see below) and instead of uploading a regular firmware just upload "bu_whatever.tlfw" (e.g. **bu_coptercontrol.tlfw** for a CC3D) and boot.  This firmware will flash the bootloader (don't disconnect power while this is happening) and then turn off the LED.  After this, you can rescue and install normal firmware.
+1. Disconnect your FlightController from power and USB
+2. In the Firmware tab in the GCS, click to on **Rescue**
+3. Connect your FlightController to USB. The GCS should detect your FlightController allowing you to update the firmware, bootloader, and to erase setting, as described below.
 
-That's obviously the most convenient and easy way to modify the bootloader... If you've broken the bootloader or if you want to revert back to the original bootloader, or if the Bootloader-uploader method failed, here is how to do-it. [[Restore original bootloader]]
+Instead of disconnecting your FlightController, it is also possible to connect to the bootloader from the GCS by clicking on Halt in the Firmware tab. This will only work if the FlightController is currently connected to the GCS.
 
-## Update the firmware
+If the bootloader cannot be detected, disconnect and reconnect the USB cable while the process is waiting for the bootloader (also unplug the aircraft battery if need be).
 
-If you have not upgraded the bootloader, and are still with the original bootloader, you will have to upgrade the firmware from the original groundstation software. In other words, if openpilot was previously installed and the bootloader is still the openpilot one, you will have to upgrade the firmware from openpilot ground-station! This being said, the dRonin ground-station sometimes manages to flash the firmware even if the bootloader is not updated.
+## Update the Firmware
 
-Assuming the bootloader is updated, flashing the firmware is easy: open dRonin ground-station, connect the FlightController and the computer through usb (applicable to CC3D, other FlightController may differ), go to [firmware] tab, click on **openFile** , select the firmware file (e.g. **fw_coptercontrol.tlfw** for CC3D), click on flash. The firmware file is located together with the bootloader file. 
+If you have not upgraded the bootloader, and are still with the original bootloader, you will have to upgrade the firmware from the original groundstation software. In other words, if OpenPilot or Tau Labs was previously installed and the bootloader is still the OpenPilot or Tau Labs one, you will have to upgrade the firmware from OpenPilot or Tau Labs  GCS! This being said, the dRonin GCS sometimes manages to flash the firmware even if the bootloader is not updated. See below for instructions on how to update the bootloader.
 
-If you have powered the flightcontroller from the aircraft battery, chances are that it is already booted, you would then have to click on **halt** in order to release the **openFile ** button.
-
-If the bootloader cannot be detected, disconnect and reconnect the usb cable while the process is waiting for the bootloader (also unplug the aircraft battery if need be)
+Assuming the bootloader is updated, flashing the firmware is easy: open the dRonin GCS and connect to the bootloader (see above). In the Firmware tab, click on **Open File** , select the firmware file (e.g. **fw_**coptercontrol.tlfw for CC3D), click on **Flash**.
 
 For more details see [[Flashing firmware]]
+
+## Optional: Update the Bootloader
+
+The bootloader is what manages the hardware, hence without a bootloader the USB port is usually not working, uploading the bootloader consequently requires a direct access to the controller chip, usually through a serial connection. Fortunately, most boards do already have a bootloader installed and you can either try to make dRonin software work with it as it is or even ask dRonin to use this bootloader so as to load a firmware that will overwrite the bootloader.
+
+dRonin is shiped with "Bootloader-Uploader" firmwares.  You can simply flash these using the GCS. Follow the firmware update procedure (see above) and instead of uploading a regular firmware just upload "bu_whatever.tlfw" (e.g. **bu_**coptercontrol.tlfw for a CC3D) and click on **Boot**. This firmware will flash the bootloader. **Wait until all LEDs of the FlightController turn off. Disconnecting your FlightController during the bootloader update will result in a broken bootloader and your FlightController needs to be restored (see below)**. After this, you can rescue and install normal firmware.
+
+That's obviously the most convenient and easy way to modify the bootloader. If you've broken the bootloader or if you want to revert back to the original bootloader, or if the Bootloader-uploader method failed, here is how to do-it. [[Restore original bootloader]]
+
+## Erase Old Settings (Optional)
+
+In some cases, it can happen that the settings partition becomes full, which results in a FlightController that either doesn't boot or it is not possible to save settings. To fix it, erase the settings partition as follows: Connect to the bootloader from the GCS (see above), and in the **Partition Browser** right-click on the **Settings** partition and select **Erase**. After that, the FlightController should boot normally. If it still doesn't work, you may need to update the bootloader before erasing the Settings partition, see instructions above on how to do so.
 
 # Setup Wizard
 

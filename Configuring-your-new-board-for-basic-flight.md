@@ -21,7 +21,7 @@ Download the the latest dRonin release from [here](https://github.com/d-ronin/dR
 
 The bootloader is what manages the hardware, hence without a bootloader the USB port is usually not working, uploading the bootloader consequently requires a direct access to the controller chip, usually through a serial connection. Fortunately, most boards do already have a bootloader installed and you can either try to make dRonin software work with it as it is (if so skip this paragraph and proceed directly to [update the firmware]), or even ask dRonin to use this bootloader so as to load a firmware that will overwrite the bootloader.
 
-dRonin is shiped with "Bootloader-Uploader" firmwares.  You can simply flash these using the GCS. Follow the firmware update procedure (see below) and instead of uploading a regular firmware just upload "bu_whatever.tlfw" (i.e bu_coptercontrol.tlfw for a CC3D) and boot.  This firmware will flash the bootloader (don't disconnect power while this is happening) and then turn off the LED.  After this, you can rescue and install normal firmware.
+dRonin is shiped with "Bootloader-Uploader" firmwares.  You can simply flash these using the GCS. Follow the firmware update procedure (see below) and instead of uploading a regular firmware just upload "bu_whatever.tlfw" (e.g. **bu_coptercontrol.tlfw** for a CC3D) and boot.  This firmware will flash the bootloader (don't disconnect power while this is happening) and then turn off the LED.  After this, you can rescue and install normal firmware.
 
 That's obviously the most convenient and easy way to modify the bootloader... If you've broken the bootloader or if you want to revert back to the original bootloader, or if the Bootloader-uploader method failed, here is how to do-it. [[Restore original bootloader]]
 
@@ -29,7 +29,7 @@ That's obviously the most convenient and easy way to modify the bootloader... If
 
 If you have not upgraded the bootloader, and are still with the original bootloader, you will have to upgrade the firmware from the original groundstation software. In other words, if openpilot was previously installed and the bootloader is still the openpilot one, you will have to upgrade the firmware from openpilot ground-station! This being said, the dRonin ground-station sometimes manages to flash the firmware even if the bootloader is not updated.
 
-Assuming the bootloader is updated, flashing the firmware is easy: open dRonin ground-station, connect the FlightController and the computer through usb (applicable to CC3D, other FlightController may differ), go to [firmware] tab, click on **openFile** , select the firmware file (_fw_coptercontrol.tlfw_ for CC3D), click on flash. The firmware file is located together with the bootloader file. 
+Assuming the bootloader is updated, flashing the firmware is easy: open dRonin ground-station, connect the FlightController and the computer through usb (applicable to CC3D, other FlightController may differ), go to [firmware] tab, click on **openFile** , select the firmware file (e.g. **fw_coptercontrol.tlfw** for CC3D), click on flash. The firmware file is located together with the bootloader file. 
 
 If you have powered the flightcontroller from the aircraft battery, chances are that it is already booted, you would then have to click on **halt** in order to release the **openFile ** button.
 

@@ -15,11 +15,13 @@ Here is a video showing demonstrating how to get started (unlike the author, rem
 
 # Update your controller with dRonin
 
+Download the the latest dRonin release from [here](https://github.com/d-ronin/dRonin/releases)
+
 ## Update the bootloader (optional)
 
 The bootloader is what manages the hardware, hence without a bootloader the USB port is usually not working, uploading the bootloader consequently requires a direct access to the controller chip, usually through a serial connection. Fortunately, most boards do already have a bootloader installed and you can either try to make dRonin software work with it as it is (if so skip this paragraph and proceed directly to [update the firmware]), or even ask dRonin to use this bootloader so as to load a firmware that will overwrite the bootloader.
 
-dRonin is shiped with "Bootloader-Uploader" firmwares.  You can simply flash these using the GCS. Follow the firmware update procedure (see below) and instead of uploading a regular firmware just upload "bu_whatever.tlfw" (i.e bu_coptercontro.tlfw for a CC3D) and boot.  This firmware will flash the bootloader (don't disconnect power while this is happening) and then turn off the LED.  After this, you can rescue and install normal firmware.
+dRonin is shiped with "Bootloader-Uploader" firmwares.  You can simply flash these using the GCS. Follow the firmware update procedure (see below) and instead of uploading a regular firmware just upload "bu_whatever.tlfw" (i.e bu_coptercontrol.tlfw for a CC3D) and boot.  This firmware will flash the bootloader (don't disconnect power while this is happening) and then turn off the LED.  After this, you can rescue and install normal firmware.
 
 That's obviously the most convenient and easy way to modify the bootloader... If you've broken the bootloader or if you want to revert back to the original bootloader, or if the Bootloader-uploader method failed, here is how to do-it. [[Restore original bootloader]]
 

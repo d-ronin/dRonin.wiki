@@ -26,7 +26,7 @@ Once Xcode is running, go to Xcode > Preferences > Downloads > Components and in
 _SDL is not required unless you want an external joystick input to your computer_
 SDL - http://www.libsdl.org/release/SDL-1.2.15.dmg
 
-# Downloading the TauLabs tools and building the firmware
+# Downloading the dRonin tools and building the firmware
 
 ## Clone the source code repository ##
 `git clone git://github.com/d-ronin/dRonin.git`

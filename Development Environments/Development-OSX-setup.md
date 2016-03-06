@@ -30,6 +30,7 @@ SDL - http://www.libsdl.org/release/SDL-1.2.15.dmg
 
 ## Clone the source code repository ##
 `git clone git://github.com/d-ronin/dRonin.git`
+
 `cd dRonin`
 
 ## Automatic download&install of required programs ##

@@ -31,12 +31,11 @@ The easiest way to build a micro brushed multicopter is with a board that has in
 For the easiest build, you'll want a board with at least four integrated brushed motor drivers, unless you're using an external brushed motor driver. Your choices are many.  You can go with the Brushed Sparky2, which is the only brushed STM32F4 flight controller on the market. It supports all dRonin features including navigation if you add a GPS. If you want a more affordable board, like one of the numerous Naze32-based flight controllers listed below.
 
 Here should be a brushed micro board comparison table.
-* The [[Brushed Sparky2]] has an integrated OpenLRS 433MHz transceiver and STM32F4, as well as powerful FETs.
-* The [[Quanum Pico/Micro Scisky 32]] has an integrated DSM2 receiver and is very affordable.
-* The [[BBB32]]
-* The [[NANO-B-FC]]
+* The [Brushed Sparky2](http://buildandcrash.blogspot.fr/2015/03/brushedsparky-v02.html) has an integrated OpenLRS 433MHz transceiver and STM32F4, as well as powerful FETs.
+* The [Quanum Pico (a.k.a Micro Scisky 32)](http://www.hobbyking.com/hobbyking/store/__86503__Quanum_Pico_32bit_Brushed_Flight_Control_Board.html) has an integrated DSM2 receiver and is very affordable.
+* The [BBB32 (a.k.a Beef's Brushed Board)](http://fisselrc.com/BBB32/rev1/BBB32v1_user_guide.html)
 
-There are others that should work, like the LulFro.
+There are others that should work, like NANO-B-FC and LulFro.
 
 ### To build a brushless multicopter
 

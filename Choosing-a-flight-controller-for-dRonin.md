@@ -20,7 +20,7 @@ These boards support all features except PicoC scripting (subject to hardware li
 ### STM32F1 Controllers
 These boards support only a limited feature set. Navigation is not supported.
 * [[OpenNaze/Naze32|OpenNaze Naze32]] - Popular platform, basic support, can't yet be flashed from GCS. dRonin also works on Naze32-based brushed flight controllers such as the Quanum Pico/Micro Scisky32.
-* [CC3D](http://www.openpilot.org/products/openpilot-coptercontrol-platform/) - Popular older platform.
+* [CC3D](http://www.openpilot.org/products/openpilot-coptercontrol-platform/) - Popular older platform, easy to setup and well documented, see [[Getting started|Configuring-your-new-board-for-basic-flight]]
 
 ## Popular setups
 

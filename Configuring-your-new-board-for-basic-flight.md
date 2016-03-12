@@ -124,6 +124,9 @@ Here is a video showing demonstrating how to get started:
 
 For more info : [[GCS User Guides]]
 
+# Tips for Future Success
+* Mouse over controls in GCS to read tooltips. These contain a lot of extra information explaining what things do and/or how they work!
+
 
 **TODO **
 

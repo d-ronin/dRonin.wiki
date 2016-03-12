@@ -26,6 +26,9 @@ This is a list of known good combinations, originally sourced from [[the OpenPil
 <tr> <td>DX8</td> <td>Frame rate DSMx</td> <td>OrangeRX</td> <td>DSMX (11-bit)</td> <td>5</td> <td>8 channels</td></tr>
 <tr> <td>DX7</td> <td></td> <td>OrangeRX</td> <td>DSM2</td> <td>5</td> <td>7 channels</td> </tr>
 <tr> <td>DX7</td> <td></td> <td>Lemon</td> <td>DSM2</td> <td>2</td> <td>7 channels</td> </tr>
+<tr> <td>DX6</td> <td></td>  <td>Lemon</td> <td>DSM2</td> <td>4</td> <td>6 channels</td> </tr>
+<tr> <td>DX6</td> <td></td>  <td>Lemon</td> <td>DSMX (10-bit)</td> <td>8</td> <td>6 channels</td> </tr>
+<tr> <td>DX6</td> <td></td>  <td>OrangeRX R110XL</td> <td>DSMX (10-bit)</td> <td>8</td> <td>6 channels</td> </tr>
 <tr> <td>DX6i</td> <td></td>  <td>OrangeRX</td> <td>DSMX (10-bit)</td> <td>5</td> <td>6 channels</td> </tr>
 <tr> <td>DX6i</td> <td></td>  <td>OrangeRX R100</td> <td>DSMX (10-bit)</td> <td>3</td> <td>5 channels</td> </tr>
 <tr> <td>DX6i</td> <td></td>  <td>OrangeRX R100</td> <td>DSM2</td> <td>3</td> <td>5 channels</td> </tr>

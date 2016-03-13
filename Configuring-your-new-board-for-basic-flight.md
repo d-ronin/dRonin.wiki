@@ -17,6 +17,8 @@ Here is a video showing demonstrating how to get started (unlike the author, rem
 
 Download the the latest dRonin release from [here](https://github.com/d-ronin/dRonin/releases). The downloaded release contains the GCS, as well as the firmware and bootloader files for all supported FlightControllers.
 
+Here is a small [video](http://raemin.free.fr/dRonin/FlashSparkyControllerWithDRonin.htm) that illustrates how to perform the upgrade on an "out of the box" sparky flightcontroller. As shown in this tutorial, the upgrade is easy, but read the following detailed instructions firts!
+
 ## Connect to the Bootloader
 
 In order to update the firmware or bootloader, it is necessary to connect the GCS to the bootloader. Use the following steps to do so:

@@ -1,27 +1,35 @@
 The bootloader is what allows you to upgrade your firmware at any time. From time to time the bootloader may need to be updated to allow more flash space for firmware etc.
 
 # Updating The Bootloader Using GCS
-*incomplete*
-The basic process is:
-* Flash bu_<target>.tlfw using GCS,
-* boot the board,
-* wait for LED to stop pulsing on board,
-* wait some more,
-* unplug, hit rescue, replug,
-* flash `fw_<target>.tlfw`.
 
-# Rescuing Bricked Boards
-Sometimes bad things happen and the bootloader gets damaged, e.g. you don't wait for the bootloader updater to finish, or the board becomes disconnected while the bootloader updater is running. You can repair the bootloader using the USB or serial interface as described in this section, or using a debugger as described in the OpenOCD section.
+The basic process is:
+* start GCS,
+* connect the flightcontroller through USB,
+* wait for LED to stop pulsing on board, wait some more,
+* unplug, hit rescue, replug,
+* Flash bu_<target>.tlfw using GCS,
+
+# Rescuing Bricked Boards & Restore original bootloader
+
+Sometimes bad things happen and the bootloader gets damaged, e.g. you don't wait for the bootloader updater to finish, or the board becomes disconnected while the bootloader updater is running. You can repair the bootloader using the USB or serial interface as described in this section, or using a debugger as described in the OpenOCD section. The same applies if you want to revert back to the original bootloader.
 
 ## F1 Boards
 CopterControl/CC3D, PipXtreme/TauLink.
 
-*incomplete*
+For this operation you will need a serial port (a.k.a RS232C), if your computer is not provided with such a port, just buy a cheap _USB to Serial adapter_ (a.k.a FTDI adapter). From then on, Follow the [Tutorial by SouthQuay](http://www.southquay3d.com/index.php?route=news/article&news_id=9)
+
+The tutorial does not clearly explain how to connect the FlightController "Main Port" to the _USB to serial adapter_. On the [Eachine Racer Discussion](http://www.rcgroups.com/forums/showpost.php?p=33501323&postcount=4655), you'll find more details, including a photo that pictures the MainPort with the connector details.
+
+* If you plan to revert to the original open-pilot bootloader, use the suggested _CC3D\_bootloader\_HEX_.
+* If you plan to manually instal dRonin bootloader grab the bootloader provided in the package _bl_coptercontrol.bin_. If you're working in windows, in the installation folder of dRonin, you'll find a subdirectory called firmware, with the above mentioned file.
 
 ## F3/F4 Boards
+
+**BE WARNED** this is an old set of instructions, that may be outdated! 
+
 You will need dfu-util (cross-platform) or ST DfuSe (Windows only) to flash a new bootloader.
 ### DFU-Util
-You can either install dfu-util using the dRonin toolchain with the command `make dfuutil_install`, or using your package manager (e.g. `apt-get install dfu-util` on Ubuntu or `brew install dfu-util` on Mac). Addtionally you will need a bootloader bin for your flight controller. This will be named `bl_<target>.bin` and should be included in official releases.
+You can either install dfu-util using the dRonin toolchain with the command `make dfuutil_install`, or using your package manager (e.g. `apt-get install dfu-util` on Ubuntu or `brew install dfu-util` on Mac). Addtionally you will need a bootloader bin for your flight controller. This will be named `bl_<target>.bin` and should be included in the firmware subdirectory.
 
 The command to flash the bootloader is:
 ```
@@ -34,8 +42,6 @@ http://www.st.com/web/en/catalog/tools/FM147/CL1794/SC961/SS1533/PF257916
 ## Using OpenOCD
 Note: the below documentation is old and may need updating.
 
-These steps assume you have already gotten a compiled firmware and GCS for your target board. If you have not, please go to www.taulabs.org and request help, as these wiki instructions will need to be updated.
-
 ### Windows
 
 * Install the ST-Link Utility from here [STM32 ST-LINK utility](http://www.st.com/web/en/catalog/tools/PF258168)
@@ -44,16 +50,16 @@ These steps assume you have already gotten a compiled firmware and GCS for your 
 * Select Target->Connect from the menu
 * Select Target-> Erase Chip from the menu
 * Select File -> Open File... from the menu
-* Choose the appropriate bootloader. Tau Labs bootloaders are prefaced by `bl_`. For instance, if you are flashing the FlyingF3, this will be in builds/bl_flyingf3/bl_flyingf3.bin
+* Choose the appropriate bootloader. Bootloaders are prefaced by `bl_`. For instance, if you are flashing the FlyingF3, this will be in firmware/bl_flyingf3.bin
 * Confirm the dialog box which asks to write the data to the target
 * Close the software
 
 ### Linux and Mac OS X
-cd into \<TauLabs\> directory and run
+cd into \<dRonin\> directory and run
  
 > make openocd_install
 
-That will create a local copy of openocd in your \<TauLabs\>/tools/ directory.
+That will create a local copy of openocd in your \<dRonin\>/tools/ directory.
 
 Make sure udev rules are correctly setup (see [Installing udev rules](https://github.com/TauLabs/TauLabs/wiki/Development-Linux-setup#wiki-installing-udev-rules))
 
@@ -63,4 +69,4 @@ You can then flash the bootloader using the following command:
 
 and you're done :)
 
-You can check that the bootloader was successfully written by unplugging and replugging the USB cable. The blue LED should begin [slowly pulsing](https://vimeo.com/57937558). This means that the bootloader is running, but that there is no valid autopilot firmware. Advance to the next step to [rescue the firmware](Flashing-firmware).
+You can check that the bootloader was successfully written by unplugging and replugging the USB cable. The blue LED should begin [slowly pulsing](https://vimeo.com/57937558). This means that the bootloader is running, but that there is no valid autopilot firmware. Advance to the next step to [[OnlineHelp: Uploader Plugin]].

@@ -9,7 +9,7 @@ Before getting to the steps there are a few points that everyone should know
   * ```VtolPathFollower.ThrottleControl``` defaults to False which means in path planning and position hold **you** have control of throttle. Make sure to test in this mode first and make sure everything else is ok. You can test altitude control with normal _AltitudeHold_ mode.
   * ```ManualControlSettings.ArmTimeoutAutonomous``` defaults to ENABLED. That means if you are flying position hold or navigation with a low throttle for the timeout period (default 30s) your craft will disarm. This is an additional safety feature. Once everything is working and tested, you can set this to DISABLED.
 
-You should have telemetry set up and record logs while testing. Telling us it didn't' work without logs is not helpful, unfortunately (although do please still tell us - we want to know).
+It's often helpful to have telemetry set up and record logs while testing.
 
 What GPS should you use? We are having good success with UBlox8 and it is quite an improvement from previous ones (although perhaps more susceptible to noise in a bad configuration). A $20 GPS like [this](http://www.banggood.com/UBLOX-NEO-M8N-BN-880-Flight-Control-GPS-Module-Dual-Module-Compass-p-971082.html) is more that sufficient.
 

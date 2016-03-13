@@ -37,7 +37,7 @@ If you have not upgraded the bootloader, and are still with the original bootloa
 
 Assuming the bootloader is updated, flashing the firmware is easy: open the dRonin GCS and connect to the bootloader (see above). In the Firmware tab, click on **Open File** , select the firmware file (e.g. **fw_**coptercontrol.tlfw for CC3D), click on **Flash**.
 
-For more details see [[Flashing firmware]]
+For more details see [[OnlineHelp: Uploader Plugin]]
 
 ## Optional: Update the Bootloader
 
@@ -45,7 +45,7 @@ The bootloader is what manages the hardware, hence without a bootloader the USB 
 
 dRonin is shiped with "Bootloader-Uploader" firmwares.  You can simply flash these using the GCS. Follow the firmware update procedure (see above) and instead of uploading a regular firmware just upload "bu_whatever.tlfw" (e.g. **bu_**coptercontrol.tlfw for a CC3D) and click on **Boot**. This firmware will flash the bootloader. **Wait until all LEDs of the FlightController turn off. Disconnecting your FlightController during the bootloader update will result in a broken bootloader and your FlightController needs to be restored (see below)**. After this, you can rescue and install normal firmware.
 
-That's obviously the most convenient and easy way to modify the bootloader. If you've broken the bootloader or if you want to revert back to the original bootloader, or if the Bootloader-uploader method failed, here is how to do-it. [[Restore original bootloader]]
+That's obviously the most convenient and easy way to modify the bootloader. If you've broken the bootloader or if you want to revert back to the original bootloader, or if the Bootloader-uploader method failed, here is how to do-it : [[User Guide: Updating The Bootloader]]
 
 ## Erase Old Settings (Optional)
 

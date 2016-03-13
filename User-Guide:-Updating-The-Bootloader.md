@@ -13,6 +13,7 @@ The basic process is:
 
 Sometimes bad things happen and the bootloader gets damaged, e.g. you don't wait for the bootloader updater to finish, or the board becomes disconnected while the bootloader updater is running. You can repair the bootloader using the USB or serial interface as described in this section, or using a debugger as described in the OpenOCD section. The same applies if you want to revert back to the original bootloader.
 
+
 ## F1 Boards
 CopterControl/CC3D, PipXtreme/TauLink.
 
@@ -23,11 +24,13 @@ The tutorial does not clearly explain how to connect the FlightController "Main 
 * If you plan to revert to the original open-pilot bootloader, use the suggested _CC3D\_bootloader\_HEX_.
 * If you plan to manually instal dRonin bootloader grab the bootloader provided in the package _bl_coptercontrol.bin_. If you're working in windows, in the installation folder of dRonin, you'll find a subdirectory called firmware, with the above mentioned file.
 
+
 ## F3/F4 Boards
 
 **BE WARNED** this is an old set of instructions, that may be outdated! 
 
-You will need dfu-util (cross-platform) or ST DfuSe (Windows only) to flash a new bootloader.
+You will need dfu-util (cross-platform) or ST-Link (Windows only) to flash the bootloader.
+
 ### DFU-Util
 You can either install dfu-util using the dRonin toolchain with the command `make dfuutil_install`, or using your package manager (e.g. `apt-get install dfu-util` on Ubuntu or `brew install dfu-util` on Mac). Addtionally you will need a bootloader bin for your flight controller. This will be named `bl_<target>.bin` and should be included in the firmware subdirectory.
 
@@ -35,14 +38,8 @@ The command to flash the bootloader is:
 ```
 [tools/dfu-util/bin/]dfu-util -R -a 0 -s 0x08000000 -D bl_<target>.bin
 ```
-### DfuSe
-http://www.st.com/web/en/catalog/tools/FM147/CL1794/SC961/SS1533/PF257916
-*needs instructions*
-
-## Using OpenOCD
-Note: the below documentation is old and may need updating.
-
-### Windows
+### Windows using ST-Link Utility
+The procedure is similar to the F1boards so have a look first at this section in order to get used with the STMicroelectronics utility.
 
 * Install the ST-Link Utility from here [STM32 ST-LINK utility](http://www.st.com/web/en/catalog/tools/PF258168)
 * Connect the STM32F3Discovery board using the mini-usb connector marked `USB ST-LINK`
@@ -53,19 +50,6 @@ Note: the below documentation is old and may need updating.
 * Choose the appropriate bootloader. Bootloaders are prefaced by `bl_`. For instance, if you are flashing the FlyingF3, this will be in firmware/bl_flyingf3.bin
 * Confirm the dialog box which asks to write the data to the target
 * Close the software
-
-### Linux and Mac OS X
-cd into \<dRonin\> directory and run
- 
-> make openocd_install
-
-That will create a local copy of openocd in your \<dRonin\>/tools/ directory.
-
-Make sure udev rules are correctly setup (see [Installing udev rules](https://github.com/TauLabs/TauLabs/wiki/Development-Linux-setup#wiki-installing-udev-rules))
-
-You can then flash the bootloader using the following command:
-
-> make bl_flyingf3_program
 
 and you're done :)
 

@@ -28,7 +28,7 @@ The onboard battery voltage divider (connected to the pins marked "Batt") should
 ##Flashing
 ###Entering Bootloader Mode
 ####dRonin Already On Board
-Connect the board to GCS, go to the Firmware tab and click halt. The board will enter bootloader mode (all three LEDs on solid). See the Flashing Firmware instructions below.
+Connect the board to GCS, go to the Firmware tab and click "Enter Bootloader". The board will enter bootloader mode (all three LEDs on solid). See the Flashing Firmware instructions below.
 ####Initial dRonin Flash
 To flash dRonin initially you will need to put it into bootloader mode by another method, either by shorting the "Boot" pads on startup, or sending the character "R" via serial if Baseflight is loaded (on *nix `echo -n "R" > /dev/ttyUSB0`).
 ###Flashing Firmware

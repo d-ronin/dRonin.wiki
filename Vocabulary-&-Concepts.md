@@ -4,3 +4,4 @@
 * Aircraft  : the vehicle (quadcopter, plane, etc.) the flight-controller is installed in.
 * Bootloader : the portion of software that manages the hardware of the flight controller.
 * Firmware : the portion of software that drives the logic of the flight controller.
+* Release : software "released" to the public, i.e that was thouroughly tested and as such can be used by everybody. By contrast a "Preview" is a software that should be used with caution as it has not been fully tested yet.

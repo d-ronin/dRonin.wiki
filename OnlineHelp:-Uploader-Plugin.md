@@ -39,3 +39,5 @@ You're done, GCS should now be showing data from the board.
 
 
 Note: The STM32F3Discovery board has 2 onboard mini-usb connectors. The USB connector marked `USB USER` is used to connect the board to the Ground Control Software (GCS).
+
+Specific instructions for bootloader : [[User Guide: Updating The Bootloader]] 

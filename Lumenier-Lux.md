@@ -6,4 +6,4 @@ If using a downloaded build, run:
 ```dfu-util -d0483:df11 -R -a 0 -s 0x08000000 -D bl_lux.bin```
 
 #Cleanflight Configurator method
-Using the Cleanflight Configurator, flash: ```ef_lux.bin```
+Using the Cleanflight Configurator, flash: ```ef_lux.hex```

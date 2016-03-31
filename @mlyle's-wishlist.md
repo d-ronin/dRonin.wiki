@@ -7,7 +7,7 @@ Stuff that would sure be nice to get done:
   * Actuator feedback
 * :soon: Setup wizard improvements
 * :soon: Unit test/integration test improvement
-* :soon: Telemetry improvements/refactor
+* :soon: ~~Telemetry improvements/refactor~~
 * :soon: Static stack analysis
   * PIOS_COM refactor ?? Other heavy-on-callbacks refactors??
 * :soon: ~~Autotune improvements (droidicus)~~

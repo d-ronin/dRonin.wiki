@@ -7,7 +7,7 @@ A rare issue exists with USB drivers on Windows.  Usually, when one plugs in a f
 * But on the telemetry status at the bottom of GCS, no data is received, only tx data is shown.
  
 ## Possible solution
-Uninstall windows driver and reinstall following these steps:
+Uninstall windows driver and reinstall according to these steps:
 
 1. Enter the control panel, and go to the device manager.
 2. Expand "Universal Serial Bus controllers"  

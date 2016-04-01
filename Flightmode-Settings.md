@@ -83,15 +83,12 @@ This feels similar to rate mode but can provide a more locked in feeling.
 Weak leveling is basically rate mode with a slow component to make the attitude go towards zero. In weak leveling your aircraft slowly drifts back to level - sort of rate mode with an assist. Note that it's not recommended for yaw because it basically will turn your nose facing forward again.
 
 ### VirtualBar: 
-This mode can be compared to a standard flybarless controller. It i meant for heli, but for multi rotors a much more aggressive roll and flip rate "could" be achieved, as it deactivates the gyro, allowing for full motor output on aggressive manoeuvres. Please note, this flight mode was tested with mixed-success on multi-copter, better to keep it for a traditional flybarless heli. As a starting point one is advised to define a high level of stick input before deactivating gyro.
+This mode can be compared to a standard flybarless controller. It is meant for heli, but for multi rotors a much more aggressive roll and flip rate "could" be achieved, as it deactivates the gyro, allowing for full motor output on aggressive maneuvers. Please note, this flight mode was tested with mixed-success on multicopter; fly Acro+ for these characteristics instead. As a starting point one is advised to define a high level of stick input before deactivating gyro.
 
-At present (January 20th, 2016 "renata" release)
+* Tuning is done through uavobjects in the object browser ([system] tab), there's no direct GCS interface.
+* Autotune does not set vBar PIDs (leaves them untouched)
 
-* tuning is done through uavobjects in the object browser ([system] tab), there's no direct GCS interface.
-* vBar was left untouched since forking, in other words it's the same as it was in TauLabs. Unfortunately documentation on Taulabs forum is just as scarce as it is in dRonin with respect to vBar!
-* last but not least autotune does not set vBar PIDs (leaves them untouched)
-
-Remember this mode as its own PID! As a starting point one should copy the standard PID settings to the vBar settings and define a proper stick position for Gyro deactivation.
+Remember this mode has its own PID settings! As a starting point one should copy the standard PID settings to the vBar settings and define a proper stick position for Gyro deactivation.
 
 [Settings] > [StabilizationSettings]
 * [vBarSensitivity] : as a starting point copy [iLimit] values from [PitchRatePID] [RollRatePID] [YawRatePID]

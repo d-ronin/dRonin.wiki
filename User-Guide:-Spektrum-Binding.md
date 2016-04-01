@@ -10,7 +10,7 @@ Note : After connecting the receiver, If your satellite receiver LED does not st
 
 If you successfully entered bind mode on the satellite receiver, power on your TX in bind mode and wait for the blinking LED to turn solid. Turn everything off, reconnect the USB and set the DSM bind value back to zero. Power cycle the controller and then turn on your TX. The satellite receiver LED should be solid. If it blinks then it indicates that your TX was turned on before your controller - retry with the TX initially turned off. Enter the input configuration wizard and check if GCS responds to your TX controls. If not, then it indicates you need to experiment with port settings for the receiver
 
-This is a list of known good combinations, originally sourced from [[the OpenPilot wiki|http://wiki.openpilot.org/display/DocFR/Spektrum+Satellite#SpektrumSatellite-ConnectingandBinding]]
+This is a list of known good combinations:
 <table>
 <tr>
 <th>Transmitter</th>

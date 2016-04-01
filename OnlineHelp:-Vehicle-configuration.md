@@ -6,9 +6,4 @@ At the top of this panel, you select the type of aircraft you are flying, and th
 
 ![Vehicle Configuration](http://www.klick-punkte.info/download/TauLabs/VehicleConfigurationi.png)
 
-Once the proper aircraft type has been chosen, follow the appropriate documentation:
-* [Fixed Wing Mixer](http://wiki.openpilot.org/display/Doc/Fixed+Wing+Mixer)
-* [Multirotor](http://wiki.openpilot.org/display/Doc/Multirotor+Mixer+Settings)
-* [Single rotor or helicopter](http://wiki.openpilot.org/display/Doc/Single+Rotor+Helicoptor+Mixer)
-* [Custom Aircraft Mixer Settings](http://wiki.openpilot.org/display/Doc/Custom+Aircraft+Mixer+Settings)
-* [Advanced Mixer Settings](http://wiki.openpilot.org/display/Doc/Advanced+Mixer+Settings)
+Once the proper aircraft type and subtype has been chosen, select the appropriate motor channels at the bottom of the screen.

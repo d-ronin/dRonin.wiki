@@ -13,12 +13,12 @@ Uninstall windows driver and reinstall following these steps:
 2. Expand "Universal Serial Bus controllers"  
 Most likely you will have one or more "USB Composite Device"  
 Right click -> Properties each "USB Composite Device" listed and note its "Location", each has a unique location.
-3. Plug in CC3D, do not launch GCS.  
+3. Plug in CC3D, but do not launch GCS.  
 You now have one new "USB Composite Device", Identify which one is the new one by right clicking on Properties.  
 Uninstall this new "USB Composite Device" ie your CC3D by Right click -> Uninstall
 4. Unplug CC3D from USB Port  
 Sometimes it is necessary to reboot at this step.  
-5. Plug in CC3D and let windows reinstall driver. You'll hear the Windows Device Discovery tones indicating the device is successfully installed.
+5. Plug in CC3D and let windows reinstall the driver. You'll hear the Windows Device Discovery tones indicating the device is successfully installed.
 6. Launch GCS, all should be good now.
 
 *This documentation is derived from the LibrePilot documentation page at https://librepilot.atlassian.net/wiki/display/LPDOC/Troubleshooting, which is licensed under the CC-BY-SA 3.0 license.*

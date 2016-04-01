@@ -1,6 +1,6 @@
 # dRonin releases
 
-## Release-TBD ("tanto")
+## Release-201604XX ("tanto")
 
 ### Vital statistics
 

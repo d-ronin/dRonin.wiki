@@ -1,4 +1,4 @@
-The GCS can be used to act as a receiver input to your board, either via USB or telemetry.  **Be very aware of latency when using this, it is not a recommended way to fly**. That being said, normal failsafe works and will engage if an update is not receiver from the computer in a few 100 ms.
+The GCS can be used to act as a receiver input to your board, either via USB or telemetry.  **Be very aware of latency when using this, it is not a recommended way to fly**. That being said, normal failsafe works and will engage if an update is not received from the computer in a few 100 ms.
 
 Here is how to engage this
 ###1. Select the GCS receiver as your input device.

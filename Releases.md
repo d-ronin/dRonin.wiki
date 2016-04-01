@@ -1,5 +1,15 @@
 # dRonin releases
 
+## Release-TBD ("tanto")
+
+### Vital statistics
+
+In progress / not yet shipped.
+
+### Postmortem facts and opinions
+
+In progress / not yet shipped.
+
 ## Release-20160120 ("renatus")
 
 ### Vital statistics

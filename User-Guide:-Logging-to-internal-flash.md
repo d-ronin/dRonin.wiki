@@ -1,4 +1,4 @@
-This feature is not available on all boards depending on resources and code support. Currently available for Colibri and Quanton (pending this PR https://github.com/TauLabs/TauLabs/pull/1423)
+This feature is not available on all boards depending on resources and code support. 
 
 # Instructions to use this
  - Enable the "Logging" module in ModuleSettings->AdminState

@@ -4,9 +4,9 @@ When you click Apply or Save, the button show a red cross. This is an bug in the
 The Modules view helps you to enable and configure special features in TauLabs.
 Actual we know 5 tabs:
 - Enable
-- [Misc] (https://github.com/TauLabs/TauLabs/wiki/OnlineHelp:-Modules-Misc)
+- [Misc] (OnlineHelp:-Modules-Misc)
 - [Battery] 
-(https://github.com/TauLabs/TauLabs/wiki/OnlineHelp:-Modules-Battery)
+(OnlineHelp:-Modules-Battery)
 - Airspeed
 - Vibration
 

@@ -47,4 +47,4 @@ A lot of things are done in onOPConnected like it's a constructor because that's
 ## Other links
 * [[Setting up an android development environment|android-development-environment]]
 * [[Building and signing your own APK|android-gcs---signing-the-apk-to-be-able-to-use-google-maps.]]
-* [[Setting up OSG for android|https://github.com/TauLabs/TauLabs/wiki/android-osg]]
+* [[Setting up OSG for android|android-osg]]

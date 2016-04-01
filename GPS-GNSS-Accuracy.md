@@ -1,4 +1,4 @@
-Please read this [page](https://github.com/TauLabs/TauLabs/wiki/Recommendation-for-choosing-the-GPS-GNSS-element), before.
+Please read this [page](Recommendation-for-choosing-the-GPS-GNSS-element), before.
 
 Who more accuracy U-blox 6 generation (GPS) or U-blox 8 generation (GNSS)?
 

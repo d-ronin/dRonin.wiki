@@ -8,11 +8,11 @@ The camera stabilization feature enables you to control and stabilize a camera m
 
 ####Configuration
 #####Inputs
-Prior enabling the module you should verify if the inputs and outputs are set correctly for your gimbal servos. If you want to control your pan and tilt offset of the gimbal you'll need to configure 2 extra input channels in the [Imput Configuration](https://github.com/TauLabs/TauLabs/wiki/OnlineHelp:-Input-Configuration). If you don't want any manual control on the pan and tilt the you don't need any additional input channels.
+Prior enabling the module you should verify if the inputs and outputs are set correctly for your gimbal servos. If you want to control your pan and tilt offset of the gimbal you'll need to configure 2 extra input channels in the [Input Configuration](OnlineHelp:-Input-Configuration). If you don't want any manual control on the pan and tilt the you don't need any additional input channels.
 #####Outputs
 Once the input channels are configured correctly, configure your output channels. If you are using analog servo's then make sure the output update rate is set at 50hz. If you use digital servos then you can increase the update rate to 330hz.
 
-Use the [Output Configuration](https://github.com/TauLabs/TauLabs/wiki/OnlineHelp:-Output-Configuration) gadget to configure your outputs.
+Use the [Output Configuration](OnlineHelp:-Output-Configuration) gadget to configure your outputs.
 
 In below example, a tricopter is configured with 2 analog servos for a stabilized gimbal. The servos will be connected to channel 5 and 6. The update rate is set at 50hz, the min. and max. on 1000µs to 2000µs respectively and the center of the servos is set on 1500µs.
 ![Camera Stabilization](http://www.klick-punkte.info/download/TauLabs/GimbalOutput.jpg)

@@ -1,6 +1,6 @@
 Here are the steps to add a new hardware target. This assumes that the CPU architecture is supported already.
 
-For an overview of the software architecture please [read this](https://github.com/TauLabs/TauLabs/wiki/Development-Firmware-Architecture-Overview)
+For an overview of the software architecture please [read this](Development-Firmware-Architecture-Overview)
 
 # Firmware code changes
 
@@ -29,7 +29,7 @@ Before being able to compile a firmware for this board, you have to configure th
 
 This file defines the actual hardware chip used by the board, memory mapping, CPU frequency and programming methods. It also contains PiOS-related: board model, revision, type.
 
-This contains a lot of the meta information for your target that is packaged into the boot loader and determines details about the memory layout, as well as the unique board ID. For the board id (BOARD_TYPE) make sure you are not conflicting with the [existing targets](https://github.com/TauLabs/TauLabs/wiki/Development-Hardware-IDs).
+This contains a lot of the meta information for your target that is packaged into the boot loader and determines details about the memory layout, as well as the unique board ID. For the board id (BOARD_TYPE) make sure you are not conflicting with the [existing targets](Development-Hardware-IDs).
 
 ## Board hardware description and power initialization code
 
@@ -74,7 +74,7 @@ There are a number of requirements for adding a target to the main repository:
 
 1. clean implementation consistent with the changes above
 1. person willing to maintain that target if there are problems
-1. have your unique board ID added to the [list of targets](https://github.com/TauLabs/TauLabs/wiki/Development-Hardware-IDs)
+1. have your unique board ID added to the [list of targets](Development-Hardware-IDs)
 1. open source hardware with the hardware files included in `flight/target/<board name>/hw`
 
 Once those requirements are met, upload your code to github and [create a pull request](https://help.github.com/articles/creating-a-pull-request). 

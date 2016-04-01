@@ -18,4 +18,4 @@ All this generation have product's line like - NEO, LEA, MAX and else. My recomm
 
 Summary: you must buy **NEO-6M** series or **NEO-M8** series.
 
-If you want know some more about accuracy - you can continue to read [here](https://github.com/TauLabs/TauLabs/wiki/GPS-GNSS-Accuracy).
+If you want know some more about accuracy - you can continue to read [here](GPS-GNSS-Accuracy).

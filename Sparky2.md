@@ -85,7 +85,7 @@ demo video: https://vimeo.com/128400842
 * [Binding TauLink or TauLink module to Sparky2](https://vimeo.com/124224156)
 * [Running System Identification](https://vimeo.com/1048064600)
 * [Configuring a TauLink with a Bluetooth relay](https://vimeo.com/124122989)
-* [Enabling OneShot125 mode](https://github.com/TauLabs/TauLabs/wiki/User-Guide:-OneShot125)
+* [Enabling OneShot125 mode](User-Guide:-OneShot125)
 * [Building a Brushed Quadcopter](https://vimeo.com/128400842)
 
 ## Schematics:

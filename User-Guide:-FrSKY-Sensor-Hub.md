@@ -1,4 +1,4 @@
-**Note: this Sensor Hub module applies to "D8" mode telemetry. If you are using D16 mode (i.e. S.Port then see [this](https://github.com/TauLabs/TauLabs/wiki/User-Guide:-FrSKY-S.PORT-telemetry) article for the SmartPort module. Different receivers either use D8 or D16 mode, so make sure you check what your receiver uses. E.g. D4R-ii uses D8.**
+**Note: this Sensor Hub module applies to "D8" mode telemetry. If you are using D16 mode (i.e. S.Port then see [this](User-Guide:-FrSKY-S.PORT-telemetry) article for the SmartPort module. Different receivers either use D8 or D16 mode, so make sure you check what your receiver uses. E.g. D4R-ii uses D8.**
 
 FrSKY Sensor Hub enables your board to send UAVO data to a FrSKY receiver. This a replacement of real FrSKY Sensor Hub hardware.
 

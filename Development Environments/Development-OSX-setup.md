@@ -36,11 +36,26 @@ SDL - http://www.libsdl.org/release/SDL-1.2.15.dmg
 ## Automatic download&install of required programs ##
 wget must be installed to use the following commands
 
-Qt build tools (Be careful to enter the path prompt by the script)
+### Qt build tools
 
-`make qt_sdk_install`
+If you have brew installed qt previously, unlink it now. If you get link errors building uavobjects, this is probably what is wrong:
 
-Arm cross compilation toolchain
+`brew unlink qt`
+
+NOTE: **Do not install QT to the default location.** When running the qt sdk install command, you'll be told where to install qt, then the GUI installer will open. Here is what it will look like:
+
+```
+*** NOTE NOTE NOTE ***
+*
+*  In the GUI, please use exactly this path as the installation path:
+*        /some/path/src/dRonin/tools/Qt5.5.0
+*
+*** NOTE NOTE NOTE ***
+```
+
+Now that you know what to expect, run `make qt_sdk_install`, copy the path from the output in your terminal and paste it into the installer when prompted.
+
+### Arm cross compilation toolchain
 
 `make arm_sdk_install`
 

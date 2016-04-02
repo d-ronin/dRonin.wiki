@@ -5,7 +5,7 @@ To configure PipXtreme, Oplink Mini, Oplink, TauLinkModule, or other compatible 
 _Note: Flight board will **not** communicate over radio modem when USB is plugged in!_
 
 ## 915 MHz Radio Link
-_Note: custom hardware is required for 915 MHz operation, standard hardware is only capable of 433 MHz operation._
+_Note: custom hardware is required for 915 MHz operation, standard hardware is only capable of 433 MHz operation. (Setting the radio to an unsupported band may cause damage)_
 ### Configure Flight Board
 * Connect the board to GCS via USB.
 * On "Hardware" configuration tab, set "RfBand" to 915 MHz.

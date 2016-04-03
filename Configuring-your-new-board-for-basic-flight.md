@@ -101,7 +101,7 @@ more details in [[Level Triming|Level-Triming]] and [[OnlineHelp: Attitude]]
 
 # First flight
 
-Before installing propellers, please test that everything appears to be working correctly. At this point, when looking at the [[System Health Gadget]] on the main display, everything should be green.
+Before installing propellers, please test that everything appears to be working correctly. At this point, when looking at the [[System Health Gadget]] on the main display, everything should be green. You can click on any errors to see more detail and suggested actions.
 
 [[images/systemhealth.png]]
 

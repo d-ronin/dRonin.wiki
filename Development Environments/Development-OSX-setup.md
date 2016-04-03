@@ -64,4 +64,17 @@ SDL.framework needs to be copied to /Library/Frameworks (probably as root)
 ## Setup to build
 
 You should be ready to go. Type `make all` to compile the entire project. Type `make` to see a list of possible make arguments. Use 'make package' to create a .dmg containing everything, ready to install.
- 
+
+## Flashing
+
+There are make targets for flashing the bootloader, firmware or both:
+
+bootloader: `make bl_<board>_program`
+
+firmware: `make fw_<board>_program`
+
+both bootloader and firmware: `make ef_<board>_program`
+
+## GCS
+
+Launch the gcs with `open build/ground/gcs/bin/dRonin-GCS.app` and connect to your newly flashed board

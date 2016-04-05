@@ -2,7 +2,7 @@ On the input configuration page:
 
 ![Input configuration](images/gcs-control-2.png)
 
-You can select which behavior the different flight mode switches trigger, and use this to change modes while flying.
+You can select which behaviour the different flight mode switches trigger, and use this to change modes while flying.
 
 ## Flight Modes
 
@@ -16,7 +16,7 @@ AcroPlus on both Roll and Pitch with Rate on Yaw. See [below](#acroplus) for det
 
 ### Leveling
 
-This is a self leveling mode. The roll and pitch axes are set to Atittude (see below for details and tuning) and the yaw axis is assigned to Axis Lock.
+This is a self levelling mode. The roll and pitch axes are set to Attitude (see below for details and tuning) and the yaw axis is assigned to Axis Lock.
 
 ### VirtualBar
 
@@ -24,7 +24,7 @@ This is a self leveling mode. The roll and pitch axes are set to Atittude (see b
 
 In other words, this flight mode switches from acro with custom PID to manual.
 
-Do not use this flightmode unless you've properly set the PID in the system setting (see below)!
+Do not use this flight-mode unless you've properly set the PID in the system setting (see below)!
 
 ### Stabilized{1,2,3}
 These modes are for customizing what each axis does. So, for example, Stabilized1 in the photo above will use Attitude for Roll and Pitch and AxisLock for Yaw. To understand what these individual axis selections do, please read below.
@@ -38,15 +38,18 @@ See examples of this mode https://vimeo.com/88439963 and https://vimeo.com/88549
 *To use this, make sure you enable the AltitudeHold module and reboot, or you will have a configuration error. Also with the current code you cannot arm in this mode so if you are disarmed and in AltitudeHold mode you will have an error.*
 
 #### Altitude Hold Settings 
- - **AltitudeHoldSettings.TiltCompensation**: In Altitude Hold mode there is compensation for the bank angle to allow the MR to hold altitude as it flies forward. This can be disabled by setting AltitudeHoldSettings.TiltCompensation to 0. TiltCompensation can also be adjusted if you find it drops as you start flying forward, by setting it to greater than 100%. Often values like 200% are needed.
 
- - **AltitudeHoldSettings.MaxRate**: To change the stick sensitivity, change AltitudeHoldSettings.MaxRate.  Set this to zero if you do not want to be able to climb or descend and just want it to hold altitude. 
+* Tuning is done through uavobjects in the object browser ([system] tab), there's no direct GCS interface.
 
- - **AltitudeHoldSettings.Expo**: adjustable exponential on the throttle around 50%. Increase to make it less sensitive near the middle. 
+ - **AltitudeHoldSettings.AttitudeComp**: In Altitude Hold mode there is compensation for the bank angle to allow the MR to hold altitude as it flies forward or bank left/right. This can be disabled by setting AltitudeHoldSettings.TiltCompensation to 0. TiltCompensation can also be adjusted if you find it drops as you start flying forward, by setting it to greater than 100%. Often values like 200% are needed. 150% is a good starting point.
+
+ - **AltitudeHoldSettings.{MaxClimbRate,MaxDescentRate}**: To change the stick sensitivity.  Set this to zero if you do not want to be able to climb or descend and just want it to hold altitude. The default max climb rate of 40dm/s is a bit rough, 20dm/s makes the aircraft very docile.
+
+ - **AltitudeHoldSettings.Expo**: adjustable exponential on the throttle around hover point. Increase to make it less sensitive near the middle. To be used in conjunction with **.Deadband** setting (see below).
+
+ - **AltitudeHoldSettings.Deadband**: dead-band near the centre position where the board will just hold altitude. As a starting point with 10% dead-band and 20% expo one has to push the stick 4 clicks above hover point in order to change altitude significantly. Large **.Deadband** should not be used in conjunction with large .Expo: once the stick leaves the dead-band, it should not enters a section were expo switches from precise to large input commands. 
 
  - **AltitudeHoldSettings.{PositionKp,VelocityKp,VelocityKi}**: PID settings for the altitude controller. There is an outer loop (that is tuned by PositionKp) that requests a faster desired velocity (up to MaxRate) the further from the set point the FC is. There is a VelocityKp and VelocityKi for the inner loop that goes from velocity error to throttle position. When moving the stick (requesting a change in height) only VelocityKp and VelocityKi matter as the stick sets the desired velocity.
-
- - **AltitudeHoldSettings.Deadband**: _(not in the current release)_ deadband near the center position where the board will just hold altitude
 
 ### ReturnToHome. PositionHold and PathPlanner
 
@@ -83,7 +86,9 @@ This feels similar to rate mode but can provide a more locked in feeling.
 Weak leveling is basically rate mode with a slow component to make the attitude go towards zero. In weak leveling your aircraft slowly drifts back to level - sort of rate mode with an assist. Note that it's not recommended for yaw because it basically will turn your nose facing forward again.
 
 ### VirtualBar: 
-This mode can be compared to a standard flybarless controller. It is meant for heli, but for multi rotors a much more aggressive roll and flip rate "could" be achieved, as it deactivates the gyro, allowing for full motor output on aggressive maneuvers. Please note, this flight mode was tested with mixed-success on multicopter; fly Acro+ for these characteristics instead. As a starting point one is advised to define a high level of stick input before deactivating gyro.
+This mode can be compared to a standard flybarless controller. It is meant for heli, but for multi rotors a much more aggressive roll and flip rate "could" be achieved, as it deactivates the gyro, allowing for full motor output on aggressive manoeuvrers. Please note, this flight mode was tested with mixed-success on multicopter; fly Acro+ for these characteristics instead. 
+
+As a starting point one is advised to define a high level of stick input before deactivating gyro.
 
 * Tuning is done through uavobjects in the object browser ([system] tab), there's no direct GCS interface.
 * Autotune does not set vBar PIDs (leaves them untouched)

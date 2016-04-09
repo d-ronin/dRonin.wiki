@@ -1,6 +1,1 @@
-A development environment is used to compile new software and firmware packages. The instructions might look daunting, but ultimately it is a very easy process that requires little to no experience with Qt or cross-compilers.
-
-The instructions for getting these prerequisites varies by operating system. For these instructions please check
-* [Linux](Development-Linux-setup)
-* [OSX](Development-OSX-setup)
-* [Windows](Development-Windows-setup)
+See https://dronin.readme.io/docs/tracking-development-with-git , https://dronin.readme.io/docs/development-setup-os-x , https://dronin.readme.io/docs/development-setup-windows and https://dronin.readme.io/docs/development-setup-linux

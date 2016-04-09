@@ -6,7 +6,7 @@ HangTime is similar to "Air Mode" in CleanFlight and related firmwares, but take
 * Actuator curve fitting is now enabled by default, which improves control authority in low power scenarios.
 * The user can specify a maximum amount of net power to use during stabilization.  This should be comfortably under the amount of power used to hover to ensure that the vehicle cannot climb during HangTime maneuvers.
 * The user can specify a maximum amount of time for low-power stabilization.  This further improves the safety of the HangTime feature and helps prevent uncontrolled flights or fly-away scenarios.
-* HangTime is used briefly in failsafe scenarios; if there are brief blips of lost radio connectivity this allows recovery, and if there is a complete loss of signal the quadcopter is better able to decelerate and land flat, potentially reducing amage.
+* HangTime is used briefly in failsafe scenarios; if there are brief blips of lost radio connectivity this allows recovery, and if there is a complete loss of signal the quadcopter is better able to decelerate and land flat, potentially reducing damage.
 
 **To use HangTime, you should also be using switch arming.**  This is necessary for a couple of reasons.  First, it's really bad if the vehicle responds to stick-arming commands at zero power.  Second, most stick-arming commands could be reached accidentally when in HangTime flight, and disarming in the air is no fun.
 

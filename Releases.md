@@ -22,7 +22,7 @@ Renatus hotfix 1 (numbered 3 because there were two "bad" set of artifacts first
 
 Renatus main release:
 
-* Release page: https://github.com/d-ronin/dRonin/releases/tag/Release-20160120
+* ~~Release page: https://github.com/d-ronin/dRonin/releases/tag/Release-20160120~~
 * githash: 2831e945be9d4652992cebd6a0751d9bdc4e90bc / Release-20160120-0-g2831e94
 * Jenkins build: http://jar.lyle.org:8080/job/dronin/94/
 * Issues: https://github.com/d-ronin/dRonin/issues?utf8=✓&q=milestone%3ARenatus+

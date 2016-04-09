@@ -26,6 +26,10 @@ Finally, install libraries that are necessary to compile GCS:
 
         sudo apt-get install zlib1g-dev libusb-1.0-0-dev libudev-dev libgl1-mesa-dev
 
+Also, you'll need these QT5 modules for compiling all the GUI tools and main application. 
+
+       sudo apt-get install qtdeclarative5-dev libqt5svg5-dev qtmultimedia5-dev libqt5xmlpatterns5-dev libqt5serialport5-dev
+
 ### Fedora ###
 
         sudo dnf install libstdc++.i686 arm-none-eabi-binutils-cs gcc-c++ ccache

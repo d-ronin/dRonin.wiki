@@ -1,14 +1,17 @@
 # dRonin releases
 
-## Release-201604XX ("tanto")
+## Release-20160409 ("tanto")
 
 ### Vital statistics
 
-In progress / not yet shipped.
+* Release page: https://github.com/d-ronin/dRonin/releases/tag/Release-20160409
+* Githash: 7c456112392f96205ec12b74e9f00ffb4a6947f7 / Release-20160409-0-g7c45611
+* Jenkins build: http://jar.lyle.org:8080/job/dronin/293/
+* Issues: https://github.com/d-ronin/dRonin/issues?utf8=✓&q=milestone%3Atanto+
 
 ### Postmortem facts and opinions
 
-In progress / not yet shipped.
+TBD
 
 ## Release-20160120 ("renatus")
 

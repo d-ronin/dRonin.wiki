@@ -26,9 +26,9 @@ Oneshot125 can be enabled by selecting `OneShot` in the output signal configurat
 The CC3D shares a timer between the receiver port PPM pin and the PWM outputs to the motor. Unfortunately this configuration is not compatible with Oneshot/SyncPWM when Outputs 1-3 are used. If you are using a PPM receiver, please ensure RcvrPort (on the Configuration - Hardware tab in GCS) is set to `PPM on pin 8` (this is now the default option). Connect the receiver to pin 8.
 
 ### Additional Notes
-Due to the various flight targets supported by dRonin the implementation is slightly different than how it has been done on other controllers so far.  ernieft who implemented oneshot on TauLabs describes the difference in implementation:
+Due to the various flight targets supported by dRonin the implementation is slightly different than how it has been done on other controllers so far.  ernieft who implemented oneshot on TauLabs (the GCS of which dRonin forked) describes the difference in implementation:
 
-> OneShot in dRonin uses 12MHz instead of 1Mhz as frequency base. So all output values are x/12µs then. In order to get the desired 125..250µs range, you have to multiply all by 12. This gives a higher resolution with factor 1.5. Now we have 1500 integer steps and everthing is nice and smooth.
+> OneShot in TauLabs uses 12MHz instead of 1Mhz as frequency base. So all output values are x/12µs then. In order to get the desired 125..250µs range, you have to multiply all by 12. This gives a higher resolution with factor 1.5. Now we have 1500 integer steps and everthing is nice and smooth.
 >
 > A short overview of other solutions:
 All other implementations insist on the 1000..2000 range without units and use a fictional factor.

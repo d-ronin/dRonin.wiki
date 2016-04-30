@@ -25,7 +25,10 @@ tanto main release:
 
 ### Postmortem facts and opinions
 
-TBD
+* A lot of risk was incurred late in the cycle by decisions to add NazeR6 support and the upgrader features.  There was a lot of churn and the normal test cycle was disrupted.
+* The Lux target was problematic.  There are insufficient users on it and regressions affected it a number of times and were undetected.
+* There was confusion with makefiles and thrash.
+* Two hotfixes were needed.  The first one was minor, and added support for inverted SBus and corrected a long-standing problem with bootloader detection on Windows.  Unfortunately, the first hotfix regressed PPM on Naze32, and required a second hotfix.
 
 ## Release-20160120 ("renatus")
 

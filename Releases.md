@@ -4,6 +4,20 @@
 
 ### Vital statistics
 
+tanto hotfix 2: 
+
+* Release page: https://github.com/d-ronin/dRonin/releases/tag/Release-20160409.2
+* Githash: b04a62e25c3e60ce1ed5a62c856367376b387a6a / Release-20160409.2
+* Jenkins build: http://ci.dronin.org:8080/job/dronin/319/
+
+tanto hotfix 1:
+
+* Release page: https://github.com/d-ronin/dRonin/releases/tag/Release-20160409.1
+* Githash: 5ad1de119ee230bae39e095478e69fccce3e142d / Release-20160409.1
+* Jenkins build: http://ci.dronin.org:8080/job/dronin/303/
+
+tanto main release:
+
 * Release page: https://github.com/d-ronin/dRonin/releases/tag/Release-20160409
 * Githash: 7c456112392f96205ec12b74e9f00ffb4a6947f7 / Release-20160409-0-g7c45611
 * Jenkins build: http://jar.lyle.org:8080/job/dronin/293/

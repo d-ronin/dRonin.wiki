@@ -1,4 +1,4 @@
-The android application can be downloaded from the play store [here](https://play.google.com/store/apps/details?id=org.taulabs.androidgcs&feature=search_result#?t=W251bGwsMSwyLDEsIm9yZy50YXVsYWJzLmFuZHJvaWRnY3MiXQ..) and can provide a useful way of monitoring and tweaking your board in the field.
+The android application can be downloaded from the [release page](https://github.com/d-ronin/dronin/releases) and can provide a useful way of monitoring and tweaking your board in the field.
 
 # Connection options
 

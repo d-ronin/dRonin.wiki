@@ -1,5 +1,23 @@
 **Note: this process requires a recent bootloader (0x83) due to delays from earlier bootloaders. It will also not work on boards without a USB Sense connections such as FlyingF3 and FlyingF4 **
 
+# DSM Satellite Binding Quickstart
+
+The DSM satellite listens for special binding pulses on what's normally its serial output pin for a very short time after power is first applied.
+
+To bind:
+
+1. Configure the hardware for binding mode
+2. Disconnect all power (including battery power and USB).
+3. Re-apply battery power.
+
+This boots up the DSM radio so it is willing to listen for binding pulse, and at startup we send that bind pulse too.
+
+Note that you **MUST NOT** have USB powering the device during this process.  This affects critical power-up timing.
+
+Also note that not all ports will work on all boards.  Some boards have ports with serial inverters for s.bus.  e.g. you can't use MainPort on a Revo.
+
+# Everything You've Wanted to Know About Binding, but was TL;DR:
+
 Binding satellite receivers can be a tricky process, to find the combination of bind pulses and protocols that produces a good signal. This difficultly comes from the fact the protocol is not well documented, nor are the receivers. If possible, it is much easier to use the traditional bind procedure your transmitter recommends with the satellite attached to a standard receiver.
 
 Start GCS with your controller connected. Go to [System tab], in the left pane go to [Browser] > [Hardware settings] and set the DSM bind value to a non-zero value (e.g. 3). Save your settings. 

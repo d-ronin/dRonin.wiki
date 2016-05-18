@@ -13,7 +13,7 @@ That's not a problem.  There are several ways you can help still
 
 The developers can be found in two main places:
 * The [dRonin forum](https://forum.dronin.org)
-* The [#dronin chat channel](irc://chat.freenode.net/dronin) on freenode.net
+* The [#dronin chat channel](http://kiwiirc.com/client/irc.kiwiirc.com/dronin/) on freenode.net
 
 ## Looking for something to work on? ##
 

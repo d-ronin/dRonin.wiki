@@ -5,15 +5,15 @@ If you haven't done so already, head over to the [Development Environments](deve
 ## Not a coder? ##
 
 That's not a problem.  There are several ways you can help still
-* Join the google group and [IRC](http://kiwiirc.com/client/irc.kiwiirc.com/dronin/) to help out other users
+* Join the [forum](https://forum.dronin.org/) and [IRC](http://kiwiirc.com/client/irc.kiwiirc.com/dronin/) to help out other users
 * Contribute to the documentation on the wiki
 * [[Help test new code|Reviews-needing-flight-testing]]
 
 ## Contacting the developers? ##
 
 The developers can be found in two main places:
-* The [dRonin](https://groups.google.com/forum/#!forum/dronin) google group
-* The [#dronin channel](irc://chat.freenode.net/dronin) on freenode.net
+* The [dRonin forum](https://forum.dronin.org)
+* The [#dronin chat channel](irc://chat.freenode.net/dronin) on freenode.net
 
 ## Looking for something to work on? ##
 
@@ -23,7 +23,7 @@ If you have your own idea that you want to explore, great! But if you'd like to 
 
 First, check if the issue you've found has already been reported:
 * Search the [list of open issues](https://github.com/d-ronin/dronin/issues?sort=created&state=open).
-* Search the [dRonin](https://groups.google.com/forum/#!forum/dronin) google group for any open discussion on the issue.
+* Search the [dRonin](https://forum.dronin.org) google group for any open discussion on the issue.
 
 If you don't see the issue in any of those places, head over the the [issue tracker](https://github.com/d-ronin/dronin/issues?sort=created&state=open) and write up your bug report.
 

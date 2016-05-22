@@ -1,4 +1,4 @@
-TauLabs supports directly detecting packets from OpenLRS when using a board that has an RFM22B module (e.g. Sparky2 or BrushedSparky).
+dRonin supports directly detecting packets from OpenLRS when using a board that has an RFM22B module (e.g. Revolution, Sparky2 or BrushedSparky).
 
 ## Binding
 

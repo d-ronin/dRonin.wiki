@@ -1,5 +1,7 @@
 # WIP
 
+Design doc: https://github.com/d-ronin/dRonin/blob/next/ground/docs/UAVObj%20relations%20Framework%20document.doc
+
 | Property  | Type   | Description                                                             |
 |-----------|--------|-------------------------------------------------------------------------|
 | objname   | string | Name of the UAVO.                                                       |

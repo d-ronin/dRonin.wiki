@@ -12,6 +12,6 @@ https://vimeo.com/124850842
 1. Reboot board
 1. You should see the RF LED blinking at 5 Hz
 1. Put the OpenLRS TX module in binding mode
-1. You should see the RF LED stop blinking **Note: OpenLRS TX module will not acknowledge bind. At this point power cycle transmitter.**
+1. You should see the RF LED stop blinking **Note: OpenLRS TX module may or may not acknowledge bind. If the Transmitter module does not recognize binding, power cycle the transmitter.**
 
 At this point you should be bound and can perform input configuration like normal.

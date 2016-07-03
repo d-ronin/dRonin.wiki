@@ -21,5 +21,4 @@
 
 ## Additional documentation
 
-* [Doxygen documentation for flight code](http://ci.bertie.nz/dronin/docs/flight/html/)
-* [Doxygen documentation for ground code](http://ci.bertie.nz/dronin/docs/ground/html/)
+* [Doxygen documentation](http://docs.dronin.tracer.nz)

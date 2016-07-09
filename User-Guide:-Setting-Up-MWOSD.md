@@ -5,7 +5,7 @@
 * Download and install Arduino https://www.arduino.cc/en/Main/Software
 * Download the latest MWOSD source https://github.com/ShikOfTheRa/scarab-osd/releases/latest
 * Extract the MWOSD source to a location of your choice (e.g. Desktop)
-* Start Arduino, and open <MWOSD source>/MW_OSD/MW_OSD.ino (File > Open)
+* Start Arduino, and open `<MWOSD source>/MW_OSD/MW_OSD.ino` (File > Open)
 * Switch tabs in the Arduino IDE to "Config.h"
 * Find `#define CLEANFLIGHT` and comment it out (add `//` in front)
 * Find `//#define TAULABS` and uncomment it (remove `//` in front)

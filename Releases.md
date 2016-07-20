@@ -1,5 +1,20 @@
 # dRonin releases
 
+## Release-20160720
+
+### Vital statistics
+
+samsara main release:
+
+* Release page: https://github.com/d-ronin/dRonin/releases/tag/Release-20160720
+* Githash: d6550c854fb43a052581b7fa9eb3088797cb7302 / Release-20160720
+* Jenkins build: http://ci.dronin.org:8080/job/dronin/464/
+* Issues: https://github.com/d-ronin/dRonin/issues?utf8=✓&q=milestone%3ASamsara%20
+
+### Postmortem facts and opinions
+
+TBD
+
 ## Release-20160409 ("tanto")
 
 ### Vital statistics

@@ -27,7 +27,7 @@ AeroQuad32 | [0x94](https://raw.githubusercontent.com/TauLabs/TauLabs/next/fligh
 OpenNaze/Naze Family | [0xA0](https://raw.githubusercontent.com/TauLabs/TauLabs/next/flight/targets/naze32/board-info/board-info.mk) | [0x01](https://raw.githubusercontent.com/TauLabs/TauLabs/next/flight/targets/naze32/board-info/board-info.mk) | various | various
     |     |     |     |     |    
 Lumenier LUX | 0xCA | 0x02 | 0x1209 | 0xf3fc |
-Lumenier LUX | 0xD7 | 0x04 | 0x16D0 | 0xd7fc |
+DTFc | 0xD7 | 0x04 | 0x16D0 | 0xd7fc |
 
 notes:
 * BOARD_TYPE 0x00 to 0x7f is informally reserved for OpenPilot.  Tau Labs will not assign any new BOARD_TYPE values in that range.

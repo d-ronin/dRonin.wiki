@@ -20,12 +20,14 @@ Quanton | [0x86](https://raw.githubusercontent.com/TauLabs/TauLabs/next/flight/t
 Sparky | [0x88](https://raw.githubusercontent.com/TauLabs/TauLabs/next/flight/targets/sparky/board-info/board-info.mk) | [0x02](https://raw.githubusercontent.com/TauLabs/TauLabs/next/flight/targets/sparky/board-info/board-info.mk) | [0x20a0](https://raw.githubusercontent.com/TauLabs/TauLabs/next/flight/targets/sparky/fw/pios_usb_board_data.h) | [0x41d0](https://raw.githubusercontent.com/TauLabs/TauLabs/next/flight/targets/sparky/fw/pios_usb_board_data.h) | 
 CoreF4 | [0x89](https://raw.githubusercontent.com/TauLabs/TauLabs/next/flight/targets/coref4/board-info/board-info.mk) | [0x01](https://raw.githubusercontent.com/TauLabs/TauLabs/next/flight/targets/coref4/board-info/board-info.mk) | [0x20a0](https://raw.githubusercontent.com/TauLabs/TauLabs/next/flight/targets/CoreF4/fw/pios_usb_board_data.h) | [0x4195](https://raw.githubusercontent.com/TauLabs/TauLabs/next/flight/targets/CoreF4/fw/pios_usb_board_data.h) | 
 Brain | 0x8A | 0x01 | 0x20a0 | 0x4242 | 
+Brain RE1 | 0x8B | 0x01 | 0x20a0 | 0x4242 | 
 AeroCore | [0x90](https://raw.githubusercontent.com/TauLabs/TauLabs/next/flight/targets/freedom/board-info/board-info.mk) | [0x01](https://raw.githubusercontent.com/TauLabs/TauLabs/next/flight/targets/freedom/board-info/board-info.mk) | [0x20a0](https://raw.githubusercontent.com/TauLabs/TauLabs/next/flight/targets/Freedom/fw/pios_usb_board_data.h) | [0x41d0](https://raw.githubusercontent.com/TauLabs/TauLabs/next/flight/targets/Freedom/fw/pios_usb_board_data.h) | 
 Colibri | 0x91 | 0x01 | 0x20a0 | 0x4235 | 
 AeroQuad32 | [0x94](https://raw.githubusercontent.com/TauLabs/TauLabs/next/flight/targets/aq32/board-info/board-info.mk) | [0x01](https://raw.githubusercontent.com/TauLabs/TauLabs/next/flight/targets/aq32/board-info/board-info.mk) | [0x20a0](https://raw.githubusercontent.com/TauLabs/TauLabs/next/flight/targets/aq32/fw/pios_usb_board_data.h) | [0x4284](https://raw.githubusercontent.com/TauLabs/TauLabs/next/flight/targets/aq32/fw/pios_usb_board_data.h) | 
 OpenNaze/Naze Family | [0xA0](https://raw.githubusercontent.com/TauLabs/TauLabs/next/flight/targets/naze32/board-info/board-info.mk) | [0x01](https://raw.githubusercontent.com/TauLabs/TauLabs/next/flight/targets/naze32/board-info/board-info.mk) | various | various
     |     |     |     |     |    
 Lumenier LUX | 0xCA | 0x02 | 0x1209 | 0xf3fc |
+Lumenier LUX | 0xD7 | 0x04 | 0x16D0 | 0xd7fc |
 
 notes:
 * BOARD_TYPE 0x00 to 0x7f is informally reserved for OpenPilot.  Tau Labs will not assign any new BOARD_TYPE values in that range.

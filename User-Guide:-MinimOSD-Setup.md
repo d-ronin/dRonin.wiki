@@ -2,21 +2,21 @@ Project Homepage: https://code.google.com/p/minimosd-extra/
 
 __Note__: The MSP telemetry protocol is now supported so [MWOSD](https://github.com/ShikOfTheRa/scarab-osd/releases) can be used, it offers a richer feature set than minimosd-extra and is actively developed.
 
-MinimOSD works by taking a Mavlink data-stream via serial and then displaying that data on the OSD (based on how you configure MinimOSD). Tau Labs uses UAVTalk and therefore is not natively able to communicate with the MinimOSD. Luckily Tau Labs has a UAVTalk to Mavlink Module.
+MinimOSD works by taking a Mavlink data-stream via serial and then displaying that data on the OSD (based on how you configure MinimOSD). dRonin uses UAVTalk and therefore is not natively able to communicate with the MinimOSD. Luckily dRonin has a UAVTalk to Mavlink Module.
 
 This article assumes your MinimOSD has been flashed correctly and that you have the MinimOSD-extra configuration utility installed. Details for MinimOSD are here: https://code.google.com/p/minimosd-extra/
 
 ### Enable UAVTalk to Mavlink
-In the Tau Labs GCS
+In the dRonin GCS
 1. Configuration -> Modules -> Tick UAVO Mavlink stream
 2. Configuration -> Board -> MavlinkTX (or) MavlinkTX_GPS_RX (on one of the serial ports)
-You have now configured Tau Labs to communicate with MinimOSD.
+You have now configured dRonin to communicate with MinimOSD.
 
-By default Tau Labs will send the below Mavlink messages to the MinimOSD. Most of the information is sent without further configuration but some pieces of data need configuration on both Tau Labs and MinimOSD.
+By default dRonin will send the below Mavlink messages to the MinimOSD. Most of the information is sent without further configuration but some pieces of data need configuration on both dRonin and MinimOSD.
 
 ### GPS
 
-In the Tau Labs GCS
+In the dRonin GCS
 1. Configuration -> Hardware -> Enable GPS on an Input
 2. Configuration -> Modules -> Tick GPS (reboot)
 If you get issues with your GPS:
@@ -25,7 +25,7 @@ If you get issues with your GPS:
 
 ### RSSI
 
-In the Tau Labs GCS
+In the dRonin GCS
 1. System -> Settings -> ManualControlSettings:
   a. RssiType- Choose between PWM, PPM or ADC.
   b. RssiChannelNumber- Choose the Rssi channel number, ex '0' for ADC channel 0.
@@ -41,7 +41,7 @@ Note: For systems like FrSky with a very short Rssi PWM period there is and extr
 
 ### Battery
 
-In the Tau Labs GCS
+In the dRonin GCS
 1. System -> Settings -> FlightBatterySettings:
   1. Enter Capacity (in Mah)
   2. Enter NbCells (with number of Lipo cells)
@@ -54,7 +54,7 @@ In the Tau Labs GCS
 
 ### Other Tips
 1. It is recommended to use the MavlinkTX_GPS_RX as it allows you to use one serial port for both GPS and MinimOSD.
-2. You will need a GPS plugged into your Tau Labs board for the MinimOSD to display GPS data.
+2. You will need a GPS plugged into your dRonin board for the MinimOSD to display GPS data.
 
 3. To switch the screens with Accessory1 select channel 8
 ![Settings](https://f.cloud.github.com/assets/2094549/927104/b58354b8-ff99-11e2-87a9-8ef3e32326f9.jpg) 

@@ -16,7 +16,6 @@ These boards support all features (subject to hardware limitations).
 These boards support all features except PicoC scripting (subject to hardware limitations).
 * [Lumenier LUX](http://www.getfpv.com/lumenier-lux-flight-controller.html) F3 based flight controlled for FPV racing.
 * [[Sparky]] - Small single sided flight controller. Fully supported.
-* [[Discovery F3 (Flying F3)|Creating-a-FlyingF3-from-scratch]] - cheap (<15$) commercially available STM32F3 based platform system.  Typically requires a shield to break out the connectors or some manual wiring. Capable of RTH and PH. Informally supported.
 * DTFc Integrated PDB board from DTFUHF
 
 ### STM32F1 Controllers

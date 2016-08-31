@@ -1,6 +1,8 @@
-Project Homepage: https://code.google.com/p/minimosd-extra/
+**__Note__: The MSP telemetry protocol is now supported so [MWOSD](https://github.com/ShikOfTheRa/scarab-osd/releases) can be used, it offers a richer feature set than minimosd-extra and is actively developed. See [How to setup MWOSD for dRonin](https://dronin.readme.io/docs/configuring-mwosd-for-dronin)**. If you still wish to use the original MinimOSD-extra firmware with MAVLINK telemetry continue reading below.
 
-__Note__: The MSP telemetry protocol is now supported so [MWOSD](https://github.com/ShikOfTheRa/scarab-osd/releases) can be used, it offers a richer feature set than minimosd-extra and is actively developed.
+---
+
+Project Homepage: https://code.google.com/p/minimosd-extra/
 
 MinimOSD works by taking a Mavlink data-stream via serial and then displaying that data on the OSD (based on how you configure MinimOSD). dRonin uses UAVTalk and therefore is not natively able to communicate with the MinimOSD. Luckily dRonin has a UAVTalk to Mavlink Module.
 

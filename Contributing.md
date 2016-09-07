@@ -47,7 +47,10 @@ If you're stuck at any point, **please** don't hesitate to ask for some help.
 
 # Submitting your code #
 
-Once you're done with your bug-fix or feature, the last step is submitting a pull request. This is as easy as [clicking a button](https://help.github.com/articles/creating-a-pull-request). Once your pull request is started, the continuous integration server (Jenkins) will automatically start to compile the new code, making sure that it builds for all targets. If everything is okay, then Jenkins will report that the build succeeded. If not, then Jenkins will produce an error report, found here: http://jar.lyle.org:8080/. This error report will provide insight into why the build failed and on what target.
+Once you're done with your bug-fix or feature, the last step is submitting a pull request. This is as easy as [clicking a button](https://help.github.com/articles/creating-a-pull-request). Once your pull request is started, the continuous integration server (Jenkins) will automatically start to compile the new code, making sure that it builds for all targets. If everything is okay, then Jenkins will report that the build succeeded. If not, then Jenkins will report back with an error, visible on the Github pull request page, like shown:
+[[http://i.imgur.com/OOb5Zue.png|alt=Jenkins Results]]
+
+Clicking the "Details" link will take you to the Jenkins build. Click "Console Output" on the left menu to see full build output. Tip: Ctrl+F and search for "error".
 
 After submitting your pull request, dRonin developers will be informed that a pull has been requested and they will review your code.  Please be patient during this stage since proper code reviews take time.  You should also be prepared to address any feedback that you get during the code review.  Once you've fixed any issues identified during review, your code will be merged into the upstream `next` branch which is where the active development lands.
 

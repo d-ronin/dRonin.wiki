@@ -39,6 +39,8 @@
 
 * Update the [Releases](Releases) page.
 
+* Append the githash to the UAVO_GIT_VERSIONS in the makefile so that future versions of AndroidGCS will work with this release.
+
 # The background-- jenkins installation, what's involved..
 
 * An appropriate `.bash_profile` -- executable (sigh), empty on linux/mac, built from Windows build procedure on Windows

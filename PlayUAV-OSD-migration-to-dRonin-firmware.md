@@ -44,7 +44,8 @@
 `````Erase  : [====================] 100.0%`````      
 `````Program: [====================] 100.0%`````      
 `````Verify : [====================] 100.0%`````      
-`````Rebooting.`````
+`Rebooting.`      
+
 
 8. Wait a minute to be sure everything has finished, and avoid bricking the PlayUAV OSD.
 9. Start dRonin GCS.

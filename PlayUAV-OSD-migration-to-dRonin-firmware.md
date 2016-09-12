@@ -1,7 +1,7 @@
 # Set up prerequisites
 ## Download Required Programs
-Git 2.6.4 or later - The latest release should be fine.
-Python 2.7.x - Get the latest Python 2.7.x Anaconda distribution from https://www.continuum.io/downloads
+* Git 2.6.4 or later - The latest release should be fine.
+* Python 2.7.x - Get the latest Python 2.7.x Anaconda distribution from https://www.continuum.io/downloads
 
 ## Install Required Programs
 1. Install git. Default options are okay. You will use this to clone the dRonin repository to your machine. It also provides a bash shell and other Unix-like tools.

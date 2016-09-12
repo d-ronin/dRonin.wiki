@@ -21,30 +21,30 @@
 4. Execute the following command: "python px_uploader.py --port COM5 bu_playuavosd.px4". Make sure the "COM5" matches with the serial port noted in step 2.
 5. The following output should be shown:
 
-> Loaded firmware for 5a,0, size: 151964 bytes, waiting for the bootloader...
-> If the board does not respond within 1-2 seconds, unplug and re-plug the USB connector.
-> attempting reboot on COM5...
-> if the board does not respond, unplug and re-plug the USB connector.
-> attempting reboot on COM5...
-> if the board does not respond, unplug and re-plug the USB connector.
-> attempting reboot on COM5...
+`````Loaded firmware for 5a,0, size: 151964 bytes, waiting for the bootloader...`````      
+`````If the board does not respond within 1-2 seconds, unplug and re-plug the USB connector.`````    
+`````attempting reboot on COM5...`````    
+`````if the board does not respond, unplug and re-plug the USB connector.`````    
+`````attempting reboot on COM5...`````    
+`````if the board does not respond, unplug and re-plug the USB connector.`````   
+`````attempting reboot on COM5...`````
 
 6. Unplug and replug the PlayUAV OSD.
 7. The following output should be shown:
 
-`Found board 5a,0 bootloader rev 4 on COM5`
-`ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff type: ÿÿÿÿ`
-`idtype: =FF`
-`vid: ffffffff`
-`pid: ffffffff`
-`coa: //////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////8=`
+`````Found board 5a,0 bootloader rev 4 on COM5`````      
+`````ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff type: ÿÿÿÿ`````      
+`````idtype: =FF`````      
+`````vid: ffffffff`````      
+`````pid: ffffffff`````      
+`````coa: //////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////8=`````      
 
-`sn: 002e00323435511331383933`
+`````sn: 002e00323435511331383933`````      
 
-`Erase  : [====================] 100.0%`
-`Program: [====================] 100.0%`
-`Verify : [====================] 100.0%`
-`Rebooting.`
+`````Erase  : [====================] 100.0%`````      
+`````Program: [====================] 100.0%`````      
+`````Verify : [====================] 100.0%`````      
+`````Rebooting.`````
 
 8. Wait a minute to be sure everything has finished, and avoid bricking the PlayUAV OSD.
 9. Start dRonin GCS.

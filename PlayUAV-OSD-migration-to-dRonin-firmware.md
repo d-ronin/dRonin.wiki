@@ -21,13 +21,13 @@
 4. Execute the following command: "python px_uploader.py --port COM5 bu_playuavosd.px4". Make sure the "COM5" matches with the serial port noted in step 2.
 5. The following output should be shown:
 
-`Loaded firmware for 5a,0, size: 151964 bytes, waiting for the bootloader...`
-`If the board does not respond within 1-2 seconds, unplug and re-plug the USB connector.`
-`attempting reboot on COM5...`
-`if the board does not respond, unplug and re-plug the USB connector.`
-`attempting reboot on COM5...`
-`if the board does not respond, unplug and re-plug the USB connector.`
-`attempting reboot on COM5...`
+> Loaded firmware for 5a,0, size: 151964 bytes, waiting for the bootloader...
+> If the board does not respond within 1-2 seconds, unplug and re-plug the USB connector.
+> attempting reboot on COM5...
+> if the board does not respond, unplug and re-plug the USB connector.
+> attempting reboot on COM5...
+> if the board does not respond, unplug and re-plug the USB connector.
+> attempting reboot on COM5...
 
 6. Unplug and replug the PlayUAV OSD.
 7. The following output should be shown:

@@ -14,7 +14,7 @@
 3. Clone the dRonin repository. If you have your own fork, specify its URL on the git command line instead of the default URL. Command to use: "git clone git://github.com/d-ronin/dRonin.git".
 
 # Migration of the PlayUAV OSD to dRonin firmware
-1. Either build dRonin or copy from an installed development dRonin. After building, the required file can be found at "build\bu_playuavosd\bu_playuavosd.px4". For copying the required file can be found at "dRonin\firmware\bu_playuavosd.px4". Copy the file to the "flight\targets\playuavosd" directory.
+1. Either build dRonin or copy from an installed development build. After building, the required file can be found at "build\bu_playuavosd\bu_playuavosd.px4". For copying the required file can be found at "dRonin\firmware\bu_playuavosd.px4". Copy the file to the "flight\targets\playuavosd" directory.
 2. Open the Device Manager. Take a note of the serial port that appears and disappears when connecting and disconnecting the PlayUAV OSD.
 3. Leave the PlayUAV OSD connected.
 3. Open a command prompt in the "flight\targets\playuavosd" directory.

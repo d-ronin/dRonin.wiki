@@ -1,7 +1,7 @@
 **Attention**
 When you click Apply or Save, the button show a red cross. This is an bug in the GCS the values are applied and saved!
 
-The Modules view helps you to enable and configure special features in TauLabs.
+The Modules view helps you to enable and configure special features in dRonin.
 Actual we know 5 tabs:
 - Enable
 - [Misc] (OnlineHelp:-Modules-Misc)

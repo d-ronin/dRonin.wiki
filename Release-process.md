@@ -42,6 +42,11 @@
 
 * Sign and upload the AGCS artifact to the Play store.
 
+```
+    jarsigner -verbose -keystore dronin.keystore androidgcs-quixote-unsigned.apk dronin
+    tools/android-sdk-macosx/build-tools/20.0.0/zipalign -v 4 androidgcs-quixote-unsigned.apk androidgcs-quixote.apk
+```
+
 * Append the githash to the UAVO_GIT_VERSIONS in the makefile so that future versions of AndroidGCS will work with this release.
 
 # The background-- jenkins installation, what's involved..

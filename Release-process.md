@@ -52,21 +52,21 @@
 
 ```
 <?xml version='1.0' encoding='UTF-8'?>
-<matrix-project plugin="matrix-project@1.6">
+<matrix-project plugin="matrix-project@1.7">
   <actions/>
   <description>dRonin Branch Builds</description>
   <keepDependencies>false</keepDependencies>
   <properties>
     <jenkins.model.BuildDiscarderProperty>
       <strategy class="hudson.tasks.LogRotator">
-        <daysToKeep>120</daysToKeep>
-        <numToKeep>-1</numToKeep>
-        <artifactDaysToKeep>30</artifactDaysToKeep>
+        <daysToKeep>-1</daysToKeep>
+        <numToKeep>37</numToKeep>
+        <artifactDaysToKeep>-1</artifactDaysToKeep>
         <artifactNumToKeep>-1</artifactNumToKeep>
       </strategy>
     </jenkins.model.BuildDiscarderProperty>
-    <com.coravy.hudson.plugins.github.GithubProjectProperty plugin="github@1.14.2">
-      <projectUrl>http://github.com/d-ronin/dronin/</projectUrl>
+    <com.coravy.hudson.plugins.github.GithubProjectProperty plugin="github@1.19.1">
+      <projectUrl>http://github.com/d-ronin/dRonin/</projectUrl>
       <displayName></displayName>
     </com.coravy.hudson.plugins.github.GithubProjectProperty>
     <hudson.model.ParametersDefinitionProperty>
@@ -79,13 +79,13 @@
       </parameterDefinitions>
     </hudson.model.ParametersDefinitionProperty>
   </properties>
-  <scm class="hudson.plugins.git.GitSCM" plugin="git@2.4.0">
+  <scm class="hudson.plugins.git.GitSCM" plugin="git@2.4.4">
     <configVersion>2</configVersion>
     <userRemoteConfigs>
       <hudson.plugins.git.UserRemoteConfig>
         <name>origin</name>
         <refspec>+refs/pull/*:refs/remotes/origin/pr/* +refs/heads/*:refs/remotes/origin/*</refspec>
-        <url>http://github.com/d-ronin/dronin/</url>
+        <url>http://github.com/d-ronin/dRonin/</url>
       </hudson.plugins.git.UserRemoteConfig>
     </userRemoteConfigs>
     <branches>
@@ -106,13 +106,9 @@
       <spec># 5:03 every day
 3 5 * * *</spec>
     </hudson.triggers.TimerTrigger>
-    <com.cloudbees.jenkins.GitHubPushTrigger plugin="github@1.14.2">
-      <spec></spec>
-    </com.cloudbees.jenkins.GitHubPushTrigger>
-    <org.jenkinsci.plugins.ghprb.GhprbTrigger plugin="ghprb@1.29.7">
+    <org.jenkinsci.plugins.ghprb.GhprbTrigger plugin="ghprb@1.32.3">
       <spec>H/5 * * * *</spec>
       <latestVersion>3</latestVersion>
-      <triggerPhrase>.*build\W+artifacts\W+please.*</triggerPhrase>
       <configVersion>3</configVersion>
       <adminlist>mlyle tracernz pug398</adminlist>
       <allowMembersOfWhitelistedOrgsAsAdmin>false</allowMembersOfWhitelistedOrgsAsAdmin>
@@ -130,15 +126,16 @@
           <branch></branch>
         </org.jenkinsci.plugins.ghprb.GhprbBranch>
       </whiteListTargetBranches>
-      <project>dronin</project>
-      <__project class="matrix-project" reference="../../.."/>
-      <gitHubAuthId>*****REDACTED*****</gitHubAuthId>
+      <gitHubAuthId>xxxxxxxxxxx</gitHubAuthId>
+      <triggerPhrase>.*build artifacts please.*</triggerPhrase>
+      <skipBuildPhrase>.*\[skip\W+ci\].*</skipBuildPhrase>
       <extensions>
         <org.jenkinsci.plugins.ghprb.extensions.status.GhprbSimpleStatus>
           <commitStatusContext>artifacts</commitStatusContext>
           <triggeredStatus>triggered building artifacts</triggeredStatus>
           <startedStatus>artifacts building</startedStatus>
           <statusUrl></statusUrl>
+          <addTestResults>false</addTestResults>
           <completedStatus>
             <org.jenkinsci.plugins.ghprb.extensions.comments.GhprbBuildResultMessage>
               <message>artifacts built</message>
@@ -156,13 +153,18 @@
       <values>
         <string>master</string>
         <string>osx</string>
-        <string>winx86</string>
+        <string>winx86-neo</string>
       </values>
     </hudson.matrix.LabelAxis>
   </axes>
   <builders>
     <hudson.tasks.Shell>
       <command>. ~/.bash_profile
+
+if echo &quot;$NODE_NAME&quot; | grep &quot;winx86&quot; ; then
+  mkdir -p build
+  cmd //c rmdir //q //s build
+fi
 
 git clean -f -d -x -e tools</command>
     </hudson.tasks.Shell>
@@ -171,7 +173,7 @@ git clean -f -d -x -e tools</command>
 
 rm -f tools
 
-if [ &quot;$NODE_NAME&quot; = &quot;winx86&quot; ] ; then
+if echo &quot;$NODE_NAME&quot; | grep &quot;winx86&quot; ; then
 cmd //c mklink //j tools /dronin-tools
 else 
 ln -s /dronin-tools tools
@@ -185,7 +187,15 @@ git reset --hard</command>
     <hudson.tasks.Shell>
       <command>. ~/.bash_profile
 
-GCS_BUILD_CONF=release FLIGHT_BUILD_CONF=release make -j2 all package_flight</command>
+GCS_BUILD_CONF=release FLIGHT_BUILD_CONF=release make -j3 all package_flight</command>
+    </hudson.tasks.Shell>
+    <hudson.tasks.Shell>
+      <command>. ~/.bash_profile
+
+if [ &quot;$NODE_NAME&quot; = &quot;master&quot; ] ; then
+  make -j3 androidgcs
+  ANDROIDGCS_BUILD_CONF=release make -j3 androidgcs
+fi</command>
     </hudson.tasks.Shell>
     <hudson.tasks.Shell>
       <command>. ~/.bash_profile
@@ -197,7 +207,12 @@ fi</command>
     <hudson.tasks.Shell>
       <command>. ~/.bash_profile
 
-make package_all_compress</command>
+if echo &quot;$NODE_NAME&quot; | grep &quot;winx86&quot; ; then
+  # Presently not supported on Windows
+  EXPORT_SYMBOLS=YES make package_all_compress
+else
+  make package_all_compress
+fi</command>
     </hudson.tasks.Shell>
     <hudson.tasks.Shell>
       <command>. ~/.bash_profile
@@ -209,7 +224,11 @@ make package_installer</command>
 
 mkdir -p build/artifacts
 mv build/dronin*.zip build/dronin*.xz build/dRonin*.exe build/*.dmg build/dronin*.deb build/artifacts || true
-mv build/package-*/dronin*.deb build/package-*/dRonin*.exe build/package-*/d*.dmg build/artifacts || true</command>
+mv build/package-*/dronin*.deb build/package-*/dRonin*.exe build/package-*/d*.dmg build/artifacts || true
+mv build/dronin-*-breakpad.tar.xz  build/dronin-*-breakpad.zip dronin-*-symbols.tar.xz dronin-*-symbols.zip build/artifacts || true
+mv build/androidgcs/bin/androidgcs*.apk build/artifacts || true
+
+rm -f tools</command>
     </hudson.tasks.Shell>
   </builders>
   <publishers>
@@ -234,7 +253,7 @@ fi</command>
       <markBuildUnstable>false</markBuildUnstable>
       <executeOn>MATRIX</executeOn>
     </org.jenkinsci.plugins.postbuildscript.PostBuildScript>
-    <hudson.plugins.ircbot.IrcPublisher plugin="ircbot@2.26">
+    <hudson.plugins.ircbot.IrcPublisher plugin="ircbot@2.27">
       <targets class="empty-list"/>
       <strategy>NEW_FAILURE_AND_FIXED</strategy>
       <notifyOnBuildStart>false</notifyOnBuildStart>
@@ -242,7 +261,7 @@ fi</command>
       <notifyCulprits>false</notifyCulprits>
       <notifyFixers>false</notifyFixers>
       <notifyUpstreamCommitters>false</notifyUpstreamCommitters>
-      <buildToChatNotifier class="hudson.plugins.im.build_notify.DefaultBuildToChatNotifier" plugin="instant-messaging@1.35"/>
+      <buildToChatNotifier class="hudson.plugins.im.build_notify.SummaryOnlyBuildToChatNotifier" plugin="instant-messaging@1.35"/>
       <matrixMultiplier>ONLY_CONFIGURATIONS</matrixMultiplier>
       <channels/>
     </hudson.plugins.ircbot.IrcPublisher>

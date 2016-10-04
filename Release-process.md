@@ -278,6 +278,10 @@ fi</command>
 ```
 #!/usr/bin/python
 
+# ghprbTriggerAuthorLoginMention
+# ghprbPullId
+# BUILD_URL
+
 import json
 import requests
 
@@ -287,13 +291,13 @@ owner = 'd-ronin'
 repo = 'dRonin'
 issue = 356
 
-token = '*****REDACTED*****'
+token = 'XXXREDACTEDXXX'
 
 url = 'https://api.github.com/repos/%s/%s/issues/%s/comments'%(owner, repo, environ['ghprbPullId'])
 
 buildUrl = environ['BUILD_URL'] + 'Nodes=%s/artifact/build/artifacts/'
 
-builders = { "windows" : "winx86", "linux-x86_64" : "master", "macosx" : "osx" }
+builders = { "windows" : "winx86-neo", "linux-x86_64" : "master", "macosx" : "osx" }
 
 body = "Artifacts built, by request of %s\n\n" % (environ['ghprbTriggerAuthorLoginMention'])
 
@@ -304,5 +308,12 @@ auth = requests.auth.HTTPBasicAuth('dronin-ci', token)
 
 payload = { 'body' : body }
 
+print "Posting to %s" % (url)
+
+print "Body : %s" % (json.dumps(payload))
+
 r = requests.post(url, data=json.dumps(payload), auth=auth)
+
+print r
+
 ```

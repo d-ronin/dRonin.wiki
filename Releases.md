@@ -1,8 +1,14 @@
 # dRonin releases
 
-## Release-20160720
+## Release-20160720 ("samsara")
 
 ### Vital statistics
+
+samsara hotfix 1:
+
+* Release page: https://github.com/d-ronin/dRonin/releases/tag/Release-20160720.1
+* Githash: 74b7422cb1e0fd7c7bab3a7319f2f900de07ba8c / Release-20160720.1
+* Jenkins build: http://jar.lyle.org:8080/job/dronin/468/
 
 samsara main release:
 
@@ -13,7 +19,9 @@ samsara main release:
 
 ### Postmortem facts and opinions
 
-TBD
+* Made an unnecessary hotfix, not awesome.
+* As always, big churn at the end and panic.
+* Shipped with regressions to CC3D + PPM.
 
 ## Release-20160409 ("tanto")
 

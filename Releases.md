@@ -1,5 +1,22 @@
 # dRonin releases
 
+## Release-20161004 ("Quixote")
+
+### Vital statistics
+quixote main release:
+
+* Release page: https://github.com/d-ronin/dRonin/releases/tag/Release-20161004
+* Githash: dd27a7f8f4c5b66265b76f67d40a8f0e115038f7 / Release-20161004
+* Jenkins build: http://jar.lyle.org:8080/job/dronin/671/
+* Issues: https://github.com/d-ronin/dRonin/milestone/4?closed=1
+
+### Postmortem facts and opinions
+
+* Seemed like we tried to run this cycle too aggressively.  Chose to slip a couple weeks in the middle and it was still super fast.
+* Likewise I think we all got burnt out towards the end.
+* However, the actual PR queue and fixing activity at the end was really rather tame.
+* Took time to redocument aspects of release process.
+
 ## Release-20160720 ("samsara")
 
 ### Vital statistics

@@ -1,18 +1,19 @@
 # The process
 
-* Prepare the tag
+* Prepare the tag and push to a release branch (as appropriate, based on what process has been followed on this branch to date.
 ```
     git fetch upstream
     git checkout upstream/next
+    git checkout -b codename
+    git push upstream codename
     git tag -a Release-YYYYDDMM       [date in UTC, give an appropriate descriptive message]
     git push upstream Release-YYYYDDMM
 ```
 > The git tag format used for releases is Release-yyyymmdd, optionally with a suffix
-> .[0-9] to allow multiple tags on the same day e.g. if a bug is discovered immediately
-
+> .[0-9] to make it clear that a build is fundamentally a hotfix or corrected build.
 * Trigger the build
 
->    http://jar.lyle.org:8080/job/dronin/build?delay=0sec
+>  http://jar.lyle.org:8080/job/dronin/build?delay=0sec
 
 > Specify the tag for the githash
 
@@ -38,6 +39,8 @@
 * Close or move remaining bugs into next release, as appropriate.
 
 * Update the [Releases](Releases) page.
+
+* Sign and upload the AGCS artifact to the Play store.
 
 * Append the githash to the UAVO_GIT_VERSIONS in the makefile so that future versions of AndroidGCS will work with this release.
 

@@ -49,6 +49,8 @@
 
 * Append the githash to the UAVO_GIT_VERSIONS in the makefile so that future versions of AndroidGCS will work with this release.
 
+* Stage commits like this: https://github.com/d-ronin/d-ronin.github.io/commit/16db6133c4b7b2ad25017afc403bfe5113b3af70   first on preview builds, then on past release builds.
+
 # The background-- jenkins installation, what's involved..
 
 * An appropriate `.bash_profile` -- executable (sigh), empty on linux/mac, built from Windows build procedure on Windows

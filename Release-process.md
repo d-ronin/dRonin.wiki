@@ -53,6 +53,8 @@
 
 * Remove all "possible hotfix" tags from closed issues/PRs, because there is an official release with them.
 
+* Remove all previous releases that are superseded by hotfixes.  E.g. if you are shipping 20161004, delete 20160720 because 20160720.1 exists.
+
 # The background-- jenkins installation, what's involved..
 
 * An appropriate `.bash_profile` -- executable (sigh), empty on linux/mac, built from Windows build procedure on Windows

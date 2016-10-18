@@ -10,7 +10,7 @@ As of December 2015, dRonin is in being actively developed. dRonin seeks to impr
  * A guide for getting started flying can be found [[here|Configuring-your-new-board-for-basic-flight]].
  * A great "getting started" video can be found [[here|http://vimeo.com/86279413]]
  * [[FAQs|@FAQs]]
- * [Forum](https://groups.google.com/forum/#!forum/dronin)
+ * Brand new [Forum](https://forum.dronin.org/forum/) (see GoogleGroups for [Old Forum](https://groups.google.com/forum/#!forum/dronin) )
  * To follow the cutting edge, [[set up a development environment|Development Environments]] and build from the "next" branch. Do not walk on the cutting edge unless you know what you are doing.
  * If you'd like to help us build a web site, please visit the [dRonin Web Site planning wiki](https://github.com/d-ronin/d-ronin.github.io/wiki)
 

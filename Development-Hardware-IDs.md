@@ -27,6 +27,7 @@ AeroQuad32 | [0x94](https://raw.githubusercontent.com/TauLabs/TauLabs/next/fligh
 OpenNaze/Naze Family | [0xA0](https://raw.githubusercontent.com/TauLabs/TauLabs/next/flight/targets/naze32/board-info/board-info.mk) | [0x01](https://raw.githubusercontent.com/TauLabs/TauLabs/next/flight/targets/naze32/board-info/board-info.mk) | various | various
     |     |     |     |     |    
 Lumenier LUX | 0xCA | 0x02 | 0x1209 | 0xf3fc |
+PlayUAVOSD | 0xCB | 0x01 | 0x20a0 | 0x4250 |
 DTFc | 0xD7 | 0x04 | 0x16D0 | 0xd7fc |
 
 notes:

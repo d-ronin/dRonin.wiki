@@ -1,19 +1,11 @@
 # Basic Configuration
 
-## Oneshot125
-* Update rate: SyncPWM
-* Resolution: 12 MHz
-* Min: 125 us
-* Max: 250 us
-
-## PWM ESC
-* Update rate: 400 Hz (or as per ESC docs)
-* Resolution: 1 MHz
-* Min: 1000 us
-* Max: 2000 us
-
-##Servo
-* Update rate: As per servo specs for digital servos, or 50 Hz for analog servos
-* Resolution: 1 MHz
-* Min: 1000 us
-* Max: 2000 us
+| Protocol          | Min (us) | Neutral (us) | Max (us) | Refresh Rate (per bank) |
+|-------------------|----------|--------------|----------|-------------------------|
+| PWM ESC           | 1000     | ~1030        | 2000     | 400 Hz                  |
+| Analog Servo      | 1000     | 1500         | 2000     | 50 Hz                   |
+| Digital Servo     | 1000     | 1500         | 2000     | Check servo specs       |
+| Fast Servo (tail) |          | 760          |          | 560 Hz                  |
+| Oneshot125        | 125      | ~132         | 250      | SyncPWM                 |
+| Oneshot42         | 42       | ~46          | 83       | SyncPWM                 |
+| Multishot         | 5        | ~7           | 25       | SyncPWM                 |

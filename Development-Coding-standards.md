@@ -1,27 +1,22 @@
-* The flight side code tries to stick as much as possible with the [linux kernel style](https://www.kernel.org/doc/Documentation/CodingStyle).
-* For the GCS Code we use [Qt style](http://wiki.qt-project.org/Coding_Style) and [Qt coding conventions](http://wiki.qt-project.org/Coding_Conventions)
-* Line endings with just LF
-* Keep your git [commit messages](https://github.com/torvalds/subsurface/blob/master/README#L328) also in the kernel style:
+# All Code
+* Please use Linux line-endings (LF, no CR).
+* Please try to keep diff minimal. If you really feel some re-formatting is necessary, please do it in a separate commit to ease review
+* Keep lines reasonably short (80 chars is a good guide), break statements over multiple lines where necessary
+* Use `default` cases in `switch` statements only where you __really__ intend it, they neuter compile-time checking of missed code when new enumerations are introduced
 
-> Also, please write good git commit messages.  A good commit message
-> looks like this:
+# Flight Code (C)
+The flight side code has historically tried to stick as much as possible with the [linux kernel style](https://www.kernel.org/doc/Documentation/CodingStyle).
 
-> 	Header line: explaining the commit in one line
+## New Draft Guidelines
+Always defer to K&R conventions when not explicitly covered here.
+* Use TABS, not spaces
+* Use typedefs only when strictly necessary
+    - One exception is for device handles where they appear in public declarations of PiOS drivers
+* `case` statements are indented at the same level as the parent `switch`
+* ... more to come ...
 
-> 	Body of commit message is a few lines of text, explaining things
-> 	in more detail, possibly giving some background about the issue
-> 	being fixed, etc etc.
-
-> 	The body of the commit message can be several paragraphs, and
-> 	please do proper word-wrap and keep columns shorter than about
-> 	74 characters or so. That way "git log" will show things
-> 	nicely even when it's indented.
-
-> 	Reported-by: whoever-reported-it
-> 	Signed-off-by: Your Name <youremail@yourhost.com>
-
-> where that header line really should be meaningful, and really should be
-> just one line.  That header line is what is shown by tools like gitk and
-> shortlog, and should summarize the change in one readable line of text,
-> independently of the longer explanation.
-
+# GCS Code (C++)
+Use [Qt style](http://wiki.qt-project.org/Coding_Style) and [Qt coding conventions](http://wiki.qt-project.org/Coding_Conventions)
+* Use 4 SPACES, not tabs
+* DON'T assume that returned pointers are non-null
+* Use [[dynamic UAVO relations|Development-UAVObject-to-Widget-Relations]] where you can, these will (soon) be checked at compile time against UAVO definitions

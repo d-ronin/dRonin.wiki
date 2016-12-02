@@ -16,19 +16,42 @@ Always defer to K&R conventions when not explicitly covered here.
 * Use spaces around parentheses for `if`, `switch`, etc., but not for functions.
 * Opening braces are on the same line as `if`, `switch`, etc. `else` is on the same line as previous closing brace, e.g. 
 
-        if (this_thing) {
-            switch (this_thing) {
-            case THING_1:
-                do_some_stuff();
-                break;
-            case THING_2:
-                do_other_stuff();
-                break;
-            }
-        } else {
-            do_that_other_thing();
+    ```c
+    if (this_thing) {
+        switch (this_thing) {
+        case THING_1:
+            do_some_stuff();
+            break;
+        case THING_2:
+            do_other_stuff();
+            break;
         }
-* Braces are optional for single statement `if`s, but ONLY if all branches are single statements.
+    } else {
+        do_that_other_thing();
+    }
+    ```
+
+* Braces are optional for single statement `if`s, but ONLY if all branches have no braces. e.g. Okay:
+
+    ```c
+    if (this_thing)
+        do_stuff();
+    else if (other_thing)
+        do_other_stuff();
+    else
+        return NULL;
+    ```
+
+    NOT okay:
+
+    ```c
+    if (this_thing)
+        do_stuff();
+    else {
+        PIOS_DEBUG_Assert(false);
+        return NULL;
+    }
+    ```
 * ... more to come ...
 
 # GCS Code (C++)

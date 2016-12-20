@@ -1,1 +1,5 @@
-See https://dronin.readme.io/v99-dev/docs/tracking-development-with-git , https://dronin.readme.io/v99-dev/docs/development-setup-os-x , https://dronin.readme.io/v99-dev/docs/development-setup-windows and https://dronin.readme.io/v99-dev/docs/development-setup-linux
+See 
+https://dronin.readme.io/docs/tracking-development-with-git , 
+https://dronin.readme.io/docs/development-setup-os-x , 
+https://dronin.readme.io/docs/development-setup-windows 
+and https://dronin.readme.io/docs/development-setup-linux

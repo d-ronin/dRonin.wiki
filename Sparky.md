@@ -1,4 +1,4 @@
-**Shameless plug to the designer of Sparky 1 ...** For information about Sparky 2.0 [go here](Sparky2) and buy here: http://www.hobbiesfly.com/taulabs-sparky2-0.html .
+**Shameless plug to the designer of Sparky 1 ...** For information about Sparky 2.0 [go here](Sparky2) and buy his "sparky brushed" here: http://www.hobbiesfly.com/TauLabs-Brushed-Sparky-2-0.html .
 
 This is a cheap flight controller designed by Peabody124 for Tau Labs. It is designed to be small and easy to assemble, while being highly capable for acrobatic flight, altitude hold, FPV, RTH or PH. It is open hardware and licensed as CC-BY-SA. For more details on the design and development see [this blog post](http://buildandcrash.blogspot.com/2013/05/sparky-testing-and-building-no-crashing.html).
 

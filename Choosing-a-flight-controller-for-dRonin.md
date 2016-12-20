@@ -18,6 +18,9 @@ These boards support all features except PicoC scripting (subject to hardware li
 * [[Sparky]] - Small single sided flight controller. Fully supported.
 * DTFc Integrated PDB board from DTFUHF
 
+These boards are not supported!
+* SPRF3 (a.k.a seriously pro racing F3): the hardware is more than often poor and cannot be flashed easily ( see [dronin on sp f3 flight controller](https://forum.dronin.org/forum/d/239-dronin-on-sp-f3-flight-controller) )
+
 ### STM32F1 Controllers
 These boards support only a limited feature set. Navigation is not supported.
 * [[OpenNaze/Naze32|OpenNaze Naze32]] - Popular platform, basic support, can't yet be flashed from GCS. dRonin also works on Naze32-based brushed flight controllers such as the Quanum Pico/Micro Scisky32.

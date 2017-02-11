@@ -1,0 +1,7 @@
+- Open `<dronin>/ground/ground.pro`
+- Set build directory to `<dronin>/build/ground`
+- Set make arguments to `-j8`
+- Add to build environment `CCACHE_BIN=/usr/bin/ccache`
+- Add to run environment `NO_DEBUG_GADGET=true`
+- Add to run environment `QT_MESSAGE_PATTERN=[%{type}] (%{file}:%{line}) - %{message}`
+- Click computer icon at bottom left, set "Run" to "app"

@@ -27,11 +27,6 @@
 
 * Confirm artifacts, etc.
 
-* Push the tag to master
-```
-    git push upstream HEAD:master
-```
-
 * Instruct Jenkins to preserve the build forever.
 
 * Update the topic on IRC

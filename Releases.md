@@ -1,5 +1,20 @@
 # dRonin releases
 
+## Release-20170213 ("Artifice")
+
+### Vital statistics
+artifice main release:
+* Release page: https://github.com/d-ronin/dRonin/releases/tag/Release-20170213
+* Githash: c2c09f38dae6b8e36a1d99a16356ad500a6a97b8 / Release-20170213
+* Jenkins build: http://jar.lyle.org:8080/job/dronin/891/
+* Issues: https://github.com/d-ronin/dRonin/milestone/5?closed=1
+
+### Postmortem facts and opinions
+
+* Chose to run a risk of regression by merging new Qt late; it's likely GCS is more crashy as a result.
+* Work continued to trickle in very late in process until merge button was forced to be pushed by hardware timelines.
+* It's a real pity the USB bug was not fixed before triage, even if it is an old issue.
+
 ## Release-20161004 ("Quixote")
 
 ### Vital statistics
@@ -16,6 +31,7 @@ quixote main release:
 * Likewise I think we all got burnt out towards the end.
 * However, the actual PR queue and fixing activity at the end was really rather tame.
 * Took time to redocument aspects of release process.
+* Release process was not followed for 20161004.1 and as a result build was not locked or updated here.
 
 ## Release-20160720 ("samsara")
 

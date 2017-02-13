@@ -13,7 +13,7 @@ artifice main release:
 
 * Chose to run a risk of regression by merging new Qt late; it's likely GCS is more crashy as a result.
 * Work continued to trickle in very late in process until merge button was forced to be pushed by hardware timelines.
-* It's a real pity the USB bug was not fixed before triage, even if it is an old issue.
+* It's a real pity the USB bug was not fixed before release, even if it is an old issue.
 
 ## Release-20161004 ("Quixote")
 

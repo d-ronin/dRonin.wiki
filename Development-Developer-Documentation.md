@@ -21,5 +21,5 @@
 
 ## Additional documentation
 
-* [Doxygen documentation](http://docs.dronin.tracer.nz)
+* [Doxygen documentation](http://dronin.org/doxygen/)
 * [Development Guide](http://rdu.im/dronin-dev-guide/)

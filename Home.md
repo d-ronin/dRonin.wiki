@@ -16,7 +16,7 @@ As of December 2015, dRonin is in being actively developed. dRonin seeks to impr
 
 ## Flight Controllers that can run dRonin
 
-* STM32F4 Controllers : BrainFPV, AeroQuad32, Sparky2, Revolution, RevoMini, Quanton, Colibri (Gemini)
+* STM32F4 Controllers : BrainFPV, AeroQuad32, Sparky2, Revolution, RevoMini, Quanton, Colibri (Gemini), AirbotF4, Seppuku
 * STM32F3 Controllers : Lumenier LUX, Sparky,Discovery F3 (Flying F3)
 * STM32F1 Controllers : OpenNaze Naze32, Quanum Pico (Micro Scisky32), CC3D 
 

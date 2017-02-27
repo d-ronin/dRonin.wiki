@@ -4,8 +4,9 @@ dRonin supports many different flight controller boards. Which one you choose de
 
 ### STM32F4 Controllers
 These boards support all features (subject to hardware limitations).
-* [BrainFPV](http://brainfpv.com/) Small and light with integrated OSD
-* [BrainFPV RE1](http://brainfpv.com) Next generation BrainFPV
+* [Seppuku](https://forum.dronin.org/forum/d/276-new-dronin-flight-controller-seppuku) It has everything you might want and it's only $59.99.
+* [BrainFPV RE1](http://brainfpv.com) Next generation BrainFPV: small and light with integrated OSD
+* [BrainFPV](http://brainfpv.com/) original BrainFPV
 * [AeroQuad32](http://aeroquad.com/showwiki.php?title=AeroQuad32-Flight-Control-Board-v2)
 * [[Sparky2]] - more powerful version of Sparky1 with integrated radio.
 * [[Revolution|RevoMini]] - OpenPilot Revolution board.
@@ -14,7 +15,7 @@ These boards support all features (subject to hardware limitations).
 * [Gemini](http://www.team-blacksheep.com/products/prod:gemini) - Mini FPV hex racer from Team Black Sheep that uses the Colibri flight controller, a derivative of the Quanton
 
 ### STM32F3 Controllers
-These boards support all features except PicoC scripting (subject to hardware limitations).
+These boards support most features including navigation.
 * [Lumenier LUX](http://www.getfpv.com/lumenier-lux-flight-controller.html) F3 based flight controlled for FPV racing.
 * [[Sparky]] - Small single sided flight controller. Fully supported.
 * DTFc Integrated PDB board from DTFUHF

@@ -16,7 +16,7 @@ The board comes with betaflight, in order to upgrade it to dRonin, please follow
 
 - No boot-pads : there is a **boot-button** on the left of the satellite plug.
 - The card is not likely to be recognized by windows. In order to enable the **appropriate drivers**, just connect the baord while pressing the boot-button, release the button once the leds are blinking and run [Impulse RCDriver Fixer](https://impulserc.blob.core.windows.net/utilities/ImpulseRC_Driver_Fixer.exe). this small utility will load the necessary windows driver.
--In cleanflight, the firmware to be used is **ef_revolution.hex** . It is located in dRonin Firmware subfolder 
+- In cleanflight, the firmware to be used is **ef_revolution.hex** . It is located in dRonin Firmware subfolder 
 
 Please note:
 1/ that only the acro-version is compatible with dRonin, the Omnibus version with OSD, baro and mag sensors is not compatible. For that sort of price and features a genuine seppuku is a better choice.

@@ -9,6 +9,7 @@ These boards support all features (subject to hardware limitations).
 * [AeroQuad32](http://aeroquad.com/showwiki.php?title=AeroQuad32-Flight-Control-Board-v2)
 * [[Sparky2]] - more powerful version of Sparky1 with integrated radio.
 * [[Revolution|RevoMini]] - OpenPilot Revolution board.
+* [[Airbot F4]] - Want a Cheap F4 board?
 * [Quanton](http://www.quantec-networks.de/shop/en/quanton/1/quanton-flight-control-rev.-1) - Powerful platform with large amounts of connectivity including 8 PWM in and 8 PWM out, and four serial ports.
 * [Gemini](http://www.team-blacksheep.com/products/prod:gemini) - Mini FPV hex racer from Team Black Sheep that uses the Colibri flight controller, a derivative of the Quanton
 
@@ -17,9 +18,7 @@ These boards support all features except PicoC scripting (subject to hardware li
 * [Lumenier LUX](http://www.getfpv.com/lumenier-lux-flight-controller.html) F3 based flight controlled for FPV racing.
 * [[Sparky]] - Small single sided flight controller. Fully supported.
 * DTFc Integrated PDB board from DTFUHF
-
-These boards are not supported!
-* SPRF3 (a.k.a seriously pro racing F3): the hardware is more than often poor and cannot be flashed easily ( see [dronin on sp f3 flight controller](https://forum.dronin.org/forum/d/239-dronin-on-sp-f3-flight-controller) )
+* **NOT SUPPORTED** : SPRF3 (a.k.a seriously pro racing F3). The hardware is more than often poor and cannot be flashed easily ( see [dronin on sp f3 flight controller](https://forum.dronin.org/forum/d/239-dronin-on-sp-f3-flight-controller) )
 
 ### STM32F1 Controllers
 These boards support only a limited feature set. Navigation is not supported.

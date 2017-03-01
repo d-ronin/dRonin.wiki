@@ -18,6 +18,7 @@
 > Specify the tag for the githash
 
 * Write the release notes for the tag on Github
+    * __TODO: for Neat, update udev instructions to use__ `<package>/rules.udev`
 
 >     https://github.com/d-ronin/dRonin/releases
 

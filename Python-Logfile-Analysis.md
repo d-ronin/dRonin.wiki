@@ -1,4 +1,20 @@
-To analyze log files collected from either internal flash or with telemetry using android or GCS you can use a set of scripts written in python. You can find these files in the git repository under the python directory. They require the repository to be checked out in order to support analyzing log files from various versions.
+To analyze log files collected from either internal flash or with telemetry using android or GCS you can use a set of scripts written in python. 
+
+## (Regular)User
+
+The easiest solution is to download the windows binary version, as published by mlyle in the dRonin forum (no version compatible with dRonin Artifice for now unfortunately). Alternatively it's easy to install the official Python package.
+
+1. install [python](https://www.python.org/downloads/windows/)
+2. install dronin package: from the command prompt type `pip3 install dRonin[all]`
+3. The logviewer is under `C:\Program Files\Python\Python??\Scripts\dronin-logview.exe`  (?? is the python version)
+
+Later on it is easy to upgrade the logviewer:
+
+1.  from the command prompt type `pip3 install --upgrade dRonin[all]`
+
+## Developper
+
+In order to work on the latest sourcecode instead, you can find these files in the git repository under the python directory. They require the repository to be checked out in order to support analyzing log files from various versions.
 
 From the dRonin directory, you can launch analysis using the command
 

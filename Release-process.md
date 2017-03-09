@@ -15,7 +15,7 @@
 
 >  http://jar.lyle.org:8080/job/dronin/build?delay=0sec
 
-> Specify the tag for the githash
+> Specify the branch name or githash (tags don't work??)
 
 * Write the release notes for the tag on Github
     * __TODO: for Neat, update udev instructions to use__ `<package>/rules.udev`

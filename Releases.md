@@ -12,7 +12,7 @@ artifice main release:
 artifice 20170213.1 hotfix:
 * Release page: https://github.com/d-ronin/dRonin/releases/tag/Release-20170213.1
 * Githash: 190852f30b66c31db269eb9b1ff83c3702ac16f3 / Release-20170213.1
-* Jenkins build: http://jar.lyle.org:8080/job/dronin/935/
+* Jenkins build: http://jar.lyle.org:8080/job/dronin/940/
 
 ### Postmortem facts and opinions
 

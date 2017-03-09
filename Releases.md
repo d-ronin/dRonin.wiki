@@ -9,11 +9,17 @@ artifice main release:
 * Jenkins build: http://jar.lyle.org:8080/job/dronin/891/
 * Issues: https://github.com/d-ronin/dRonin/milestone/5?closed=1
 
+artifice 20170213.1 hotfix:
+* Release page: https://github.com/d-ronin/dRonin/releases/tag/Release-20170213.1
+* Githash: 190852f30b66c31db269eb9b1ff83c3702ac16f3 / Release-20170213.1
+* Jenkins build: http://jar.lyle.org:8080/job/dronin/935/
+
 ### Postmortem facts and opinions
 
 * Chose to run a risk of regression by merging new Qt late; it's likely GCS is more crashy as a result.
 * Work continued to trickle in very late in process until merge button was forced to be pushed by hardware timelines.
 * It's a real pity the USB bug was not fixed before release, even if it is an old issue.
+* RE1 significantly regressed with a LED bug that was not detected in the 2 months before release.
 
 ## Release-20161004 ("Quixote")
 

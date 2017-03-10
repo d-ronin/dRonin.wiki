@@ -2,7 +2,7 @@ To analyze log files collected from either internal flash or with telemetry usin
 
 ## (Regular)User
 
-The easiest solution is to download the windows binary version, as published by mlyle in the dRonin forum (http://jar.lyle.org/~mlyle/logview-20170306.zip). Alternatively it's easy to install the official Python package.
+The easiest solution is to download the windows binary version, as published by mlyle in the dRonin forum (http://jar.lyle.org/~mlyle/logview-20170306.zip for dRonin "Artifice"). Alternatively it's easy to install the official Python package.
 
 1. install [python](https://www.python.org/downloads/windows/)
 2. install dronin package: from the command prompt type `pip3 install dRonin[all]`

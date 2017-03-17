@@ -6,7 +6,7 @@ The easiest solution is to download the windows binary version, as published by 
 
 1. install [python](https://www.python.org/downloads/windows/)
 2. install dronin package: from the command prompt type `pip3 install dRonin[all]`
-3. The logviewer is under `C:\Program Files\\Python36\Scripts\dronin-logview.exe`  (**36** being python version 3.6)
+3. The logviewer is under `C:\Program Files\\Python36\Scripts\dronin-logview.exe`  ( `36` being python version 3.6)
 
 Later on it is easy to upgrade the logviewer:
 

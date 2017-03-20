@@ -5,7 +5,7 @@
 * Use `default` cases in `switch` statements only where you __really__ intend it, they neuter compile-time checking of missed code when new enumerations are introduced
 
 # Flight Code (C)
-The flight side code has historically tried to stick as much as possible with the [linux kernel style](https://www.kernel.org/doc/Documentation/CodingStyle).
+The flight side code has historically tried to stick as much as possible with the [linux kernel style](https://github.com/torvalds/linux/blob/master/Documentation/process/coding-style.rst).
 
 ## New Draft Guidelines
 Always defer to K&R conventions when not explicitly covered here.

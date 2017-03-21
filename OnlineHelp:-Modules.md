@@ -4,9 +4,8 @@ When you click Apply or Save, the button show a red cross. This is an bug in the
 The Modules view helps you to enable and configure special features in dRonin.
 Actual we know 5 tabs:
 - Enable
-- [Misc] (OnlineHelp:-Modules-Misc)
-- [Battery] 
-(OnlineHelp:-Modules-Battery)
+- [[Misc|OnlineHelp:-Modules-Misc]]
+- [[Battery|OnlineHelp:-Modules-Battery]]
 - Airspeed
 - Vibration
 

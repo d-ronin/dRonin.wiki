@@ -7,7 +7,7 @@ Actual we know 5 tabs:
 - [[Misc|OnlineHelp:-Modules-Misc]]
 - [[Battery|OnlineHelp:-Modules-Battery]]
 - Airspeed
-- Vibration
+- [[Vibration|Modules-Vibration-Analysis]]
 
 ![Modules - Enable](http://www.klick-punkte.info/download/TauLabs/Modules_Enable.png)
 

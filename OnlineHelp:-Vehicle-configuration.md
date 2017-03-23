@@ -1,4 +1,4 @@
-###Vehicle configuration
+### Vehicle configuration
 
 ![Vehicle Configuration](http://www.klick-punkte.info/download/TauLabs/VehicleLogo.png)
 

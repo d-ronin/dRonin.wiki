@@ -1,18 +1,1 @@
-**Most boards CANNOT tolerate more than 3.3V brought into them. Make sure you are using an appropriate sensor for your board, such as [this one](https://www.sparkfun.com/products/9028)**
-
-**Some boards require you to enable the ADC pins. E.g. Sparky you must select an OutPort in the hardware page with ADC functionality. On Quanton select Receiver input "PPM and ADC" for example.**
-
-1. Enable the Battery module using the Modules - Enable page.
-1. Reboot the board
-1. Go to the battery tab within the modules page
-1. Assing whichever pins are used for voltage and current
-1. Update the scales from the table below. Note the offset factors will probably be incorrect and need to be adjusted for your particular sensor and board.
-
-![Battery configuration](images/battery-configuration.png)
-
-Sensor|Voltage Factor mV/Volt|Voltage Offset V|Current Factor mV/Amp|Current Offset
--------------------------|-------------|-------------|-------------|-------------
-[AttoPilot 180A](https://www.sparkfun.com/products/10644) | 63.69      |  -0,15    | 18.30       | -0,6         
-[AttoPilot 90A](https://www.sparkfun.com/products/9028)   | 63.69        | -0,15       |36.60        | -0,6      
-[RCTimer 90 A](http://www.rctimer.com/product_861.html)   | 63.69        | -0,15       |36.60        | -0,6      
-
+See [[OnlineHelp: Modules Battery]]

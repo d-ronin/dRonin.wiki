@@ -14,4 +14,4 @@ Sensor|Voltage Factor mV/Volt|Voltage Offset V|Current Factor mV/Amp|Current Off
 -------------------------|-------------|-------------|-------------|-------------
 [AttoPilot 180A](https://www.sparkfun.com/products/10644) | 63.69      |  -0,15    | 18.30       | -0,6         
 [AttoPilot 90A](https://www.sparkfun.com/products/9028)   | 63.69        | -0,15       |36.60        | -0,6      
-[RCTimer 90 A](http://www.rctimer.com/product_861.html)   | 63.69        | -0,15       |36.60        | -0,6      
+[RCTimer 90 A](http://rctimer.com/product-1096.html)   | 63.69        | -0,15       |36.60        | -0,6      

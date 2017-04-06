@@ -20,5 +20,5 @@ The board comes with betaflight, in order to upgrade it to dRonin, please follow
 
 Please note:
 - that only the acro-version is compatible with dRonin, the Omnibus version with OSD, baro and mag sensors is not compatible. For that sort of price and features a genuine seppuku is a better choice.
-- With dRonin Artifice, one cannot to connect to the FC through USB, when the FC is powered by battery
+- With dRonin Artifice, one cannot connect to the FC through USB, when the FC is powered by battery
 - Avoid rotating the flight-controller. The usb plug should be at the back of the quad, unlike other boards that can be rotated so that the USB is facing the left side, this board is confused by such positioning.

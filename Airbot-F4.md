@@ -15,7 +15,7 @@ If you need spektrum satellite, on the hardware configuration tab change the por
 The board comes with betaflight, in order to upgrade it to dRonin, please follow the [Naze 32](https://dronin.readme.io/docs/using-naze32) instructions. with the following differences:
 
 - No boot-pads: there is a **boot-button** on the left of the satellite plug.
-- The card is not likely to be recognized by windows. In order to enable the **appropriate drivers**, just connect the baord while pressing the boot-button, release the button once the leds are blinking and run [Impulse RCDriver Fixer](https://impulserc.blob.core.windows.net/utilities/ImpulseRC_Driver_Fixer.exe). this small utility will load the necessary windows driver.
+- The card is not likely to be recognized by windows. In order to enable the **appropriate drivers**, just connect the board while pressing the boot-button, release the button once the leds are blinking and run [Impulse RCDriver Fixer](https://impulserc.blob.core.windows.net/utilities/ImpulseRC_Driver_Fixer.exe). this small utility will load the necessary windows driver.
 - In cleanflight/betaflight, the firmware to be used is **ef_revolution.hex** . It is located in dRonin Firmware subfolder 
 
 Please note:

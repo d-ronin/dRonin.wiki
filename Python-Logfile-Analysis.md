@@ -7,12 +7,12 @@ The easiest solution is to download the windows binary version, as published by 
 1. install [python](https://www.python.org/downloads/windows/)
 2. install dronin package: from the command prompt type `pip3 install dRonin[all]`
 3. The logviewer is under `C:\Program Files\\Python36\Scripts\dronin-logview.exe` on Windows. ( `36` being python version 3.6).  On Linux and Mac OS X, you can usually start it by typing `dronin-logview` at the command line.
+4. Use file-open to open a logfile for viewing.
+5. To zoom, use the mousewheel.  It works best if you hold the mouse cursor over the time axis.
 
-Later on it is easy to upgrade the logviewer:
+Later on it is easy to upgrade the logviewer-- from the command prompt type `pip3 install --upgrade dRonin[all]`
 
-1.  from the command prompt type `pip3 install --upgrade dRonin[all]`
-
-## Developper
+## Developer
 
 In order to work on the latest sourcecode instead, you can find these files in the git repository under the python directory. They require the repository to be checked out in order to support analyzing log files from various versions.
 

@@ -4,7 +4,7 @@ Navigation is still a feature in development and is not "plug and play". Make su
 
 Before getting to the steps there are a few points that everyone should know
  * Navigation modes still require _you_ to be in control. If you go into failsafe your motors will stop. This is an intentional safety feature and helps avoid any flyaways in the case of a bad configuration. **DO NOT BYPASS THE FAILSAFE VERIFICATION STEP IN THE INPUT WIZARD WHEN USING NAVIGATION**.
- * The most important thing for getting a good position hold is a good magnetometer and calibration and a good GPS that is far enough away from other devices (e.g. VTX) to produce a stable position. PDOP is not sufficient and will sometimes lie.
+ * The most important thing for getting a good position hold is a good magnetometer with proper calibration, and a good GPS that is far enough away from other devices (e.g. VTX) to produce a stable position. PDOP is not sufficient and will sometimes lie.
  * The default settings should work but they have a few unexpected defaults.
   * ```VtolPathFollower.ThrottleControl``` defaults to False which means in path planning and position hold **you** have control of throttle. Make sure to test in this mode first and make sure everything else is ok. You can test altitude control with normal _AltitudeHold_ mode.
   * ```ManualControlSettings.ArmTimeoutAutonomous``` defaults to ENABLED. That means if you are flying position hold or navigation with a low throttle for the timeout period (default 30s) your craft will disarm. This is an additional safety feature. Once everything is working and tested, you can set this to DISABLED.

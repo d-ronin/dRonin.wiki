@@ -1,0 +1,25 @@
+# FlyingPI Setup
+
+***WORK IN PROGRESS***
+
+## Build FlyingPIO Hardware
+### Pre-Requisites
+- [Fetch the hardware design files and documentation](https://github.com/d-ronin/dronin-hw/tree/master/flyingpio)
+- Get some PCBs manufactured (OSH Park is known to be good)
+- Obtain all the components listed in the BoM
+### Assembly
+- BMX055 requires care
+- OSRAM LED markings are confusing, the little mark/arrow goes away from the line toward the cathode
+## Build Firmware
+- [Requires dRonin build environment](https://dronin.readme.io/v999-dev/docs/development-setup-linux)
+- Install arm toolchain: `sudo apt install gcc-arm-linux-gnueabihf`
+- `PI_CROSS_ARM=yes make sim`
+- `make ef_flyingpio`
+## Setup PI
+- [Obtain latest Raspbian image](https://www.raspberrypi.org/downloads/raspbian/), lite is fine (2017-04-10 is known to work).
+- [Unzip, write to your SD Card](https://www.raspberrypi.org/documentation/installation/installing-images/README.md) (`umount /dev/sdX1` etc., `dd bs=4M if=20xx-xx-xx-raspbian-lite.img of=/dev/sdX`)
+- Enable SSH on first boot (mount the SD card (reinsert on desktop distros), cd into boot partition, `touch ssh`)
+- Connect Ethernet and power up Pi
+- Enable SSH (semi?)permanently, ssh into Pi and `sudo raspi-config` > Interfacing Options > SSH
+- Copy `flyingpi.cfg`, `flyingpio.dts`, `flyingpio_eeprom.txt` from `flight/targets/flyingpio`, `sim.elf` from `build/sim-pi`, and `ef_flyingpio.hex` from `build/flyingpio/` to home dir on pi
+- Proceed with icee steps...

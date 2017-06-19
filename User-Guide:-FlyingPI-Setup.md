@@ -11,6 +11,9 @@
 ### Assembly
 - BMX055 requires care
 - OSRAM LED markings are confusing, the little mark/arrow goes away from the line toward the cathode
+- Test with current limited bench supply on battery pins, 12 V 100 mA or so, make sure no smoke, super-low current, check 5 V on 5 V pins
+- Test with 3V3 on 3V3 pins, make sure super-low current/no smoke
+- Press header onto Pi extension connector
 ## Build Firmware
 - [Requires dRonin build environment](https://dronin.readme.io/v999-dev/docs/development-setup-linux)
 - Install arm toolchain: `sudo apt install gcc-arm-linux-gnueabihf`

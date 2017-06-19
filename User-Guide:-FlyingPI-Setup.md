@@ -7,6 +7,7 @@
 - [Fetch the hardware design files and documentation](https://github.com/d-ronin/dronin-hw/tree/master/flyingpio)
 - Get some PCBs manufactured (OSH Park is known to be good)
 - Obtain all the components listed in the BoM
+- A Raspberry Pi 2 or later (not zero, compute etc.)
 ### Assembly
 - BMX055 requires care
 - OSRAM LED markings are confusing, the little mark/arrow goes away from the line toward the cathode

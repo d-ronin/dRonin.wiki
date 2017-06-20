@@ -21,7 +21,7 @@
 - `make ef_flyingpio`
 ## Setup PI
 - [Obtain latest Raspbian image](https://www.raspberrypi.org/downloads/raspbian/), lite is fine (2017-04-10 is known to work).
-- [Unzip, write to your SD Card](https://www.raspberrypi.org/documentation/installation/installing-images/README.md) (`umount /dev/sdX1` etc., `dd bs=4M if=20xx-xx-xx-raspbian-lite.img of=/dev/sdX`)
+- [Unzip, write to your SD Card](https://www.raspberrypi.org/documentation/installation/installing-images/README.md) (`umount /dev/sdX1` etc., `dd bs=4M status=progress if=20xx-xx-xx-raspbian-jessie-lite.img -of /dev/sdX`)
 - Enable SSH on first boot (mount the SD card (reinsert on desktop distros), cd into boot partition, `touch ssh`)
 - Connect Ethernet and power up Pi
 - Enable SSH (semi?)permanently, ssh into Pi and `sudo raspi-config` > Interfacing Options > SSH

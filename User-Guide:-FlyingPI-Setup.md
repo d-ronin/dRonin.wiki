@@ -16,7 +16,7 @@
 - Press header onto Pi extension connector
 ## Build Firmware
 - [Requires dRonin build environment](https://dronin.readme.io/v999-dev/docs/development-setup-linux)
-- Install arm toolchain: `sudo apt install gcc-arm-linux-gnueabihf`
+- Install arm toolchain: `sudo apt install gcc-arm-linux-gnueabihf`. Note: This will uninstall `gcc-multilib` if you were using it previously for sim builds due to an [upstream Ubuntu bug](https://bugs.launchpad.net/ubuntu/+source/gcc-defaults/+bug/1300211). Install `linux-libc-dev:i386` to get x86 sim build working again.
 - `PI_CROSS_SIM=yes make sim`
 - `make ef_flyingpio`
 ## Setup PI

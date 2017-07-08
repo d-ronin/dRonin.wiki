@@ -1,7 +1,7 @@
 # All Code
 * Please use Linux line-endings (LF, no CR).
 * Please try to keep diff minimal. If you really feel some re-formatting is necessary, please do it in a separate commit to ease review
-* Keep lines reasonably short (80 chars is a good guide), break statements over multiple lines where necessary
+* Keep lines reasonably short (80 chars for flight, 100 for GCS), break statements over multiple lines where necessary
 * Use `default` cases in `switch` statements only where you __really__ intend it, they neuter compile-time checking of missed code when new enumerations are introduced
 
 # Flight Code (C)
@@ -59,3 +59,4 @@ Use [Qt style](http://wiki.qt-project.org/Coding_Style) and [Qt coding conventio
 * Use 4 SPACES, not tabs
 * DON'T assume that returned pointers are non-null
 * Use [[dynamic UAVO relations|Development-UAVObject-to-Widget-Relations]] where you can, these will (soon) be checked at compile time against UAVO definitions
+* Recommended reading: https://doc.qt.io/archives/qq/qq13-apis.html

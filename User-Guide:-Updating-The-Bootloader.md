@@ -27,9 +27,9 @@ The tutorial does not clearly explain how to connect the FlightController "Main 
 
 ## F3/F4 Boards
 
-**BE WARNED** this is an old set of instructions, that may be outdated! 
+User **yds**, made a usefull script which updates most bootloader (except F1 flight controllers). See his [explanation in the forum](https://forum.dronin.org/forum/d/311-revolution-bootloader-update-issues/11).
 
-You will need dfu-util (cross-platform) or ST-Link (Windows only) to flash the bootloader.
+If the above failed, there is this old set of instructions. **BE WARNED** this could be outdated! You will need dfu-util (cross-platform) or ST-Link (Windows only) to flash the bootloader.
 
 ### DFU-Util
 You can either install dfu-util using the dRonin toolchain with the command `make dfuutil_install`, or using your package manager (e.g. `apt-get install dfu-util` on Ubuntu or `brew install dfu-util` on Mac). Addtionally you will need a bootloader bin for your flight controller. This will be named `bl_<target>.bin` and should be included in the firmware subdirectory.
@@ -42,7 +42,7 @@ The command to flash the bootloader is:
 The procedure is similar to the F1boards so have a look first at this section in order to get used with the STMicroelectronics utility.
 
 * Install the ST-Link Utility from here [STM32 ST-LINK utility](http://www.st.com/web/en/catalog/tools/PF258168)
-* Connect the STM32F3Discovery board using the mini-usb connector marked `USB ST-LINK`
+* Connect the FlightController board using the mini-usb connector
 * Start STM32 ST-LINK Utility
 * Select Target->Connect from the menu
 * Select Target-> Erase Chip from the menu

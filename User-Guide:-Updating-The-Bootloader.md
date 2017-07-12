@@ -27,7 +27,12 @@ The tutorial does not clearly explain how to connect the FlightController "Main 
 
 ## F3/F4 Boards
 
-User **yds**, made a usefull script which updates most bootloader (except F1 flight controllers). See his [explanation in the forum](https://forum.dronin.org/forum/d/311-revolution-bootloader-update-issues/11).
+User **yds**, made a usefull script which updates most bootloader (except F1 flight controllers). 
+> To make flashing the dRonin bootloader a little less painful 
+> put this [dfu-bootloader.bat](https://gist.github.com/yds/6f1476ab7e517b637c0377a7c33d6dc9/raw/1484e06ab361298585cf23029abf821f633a3bb8/dfu-bootloader.bat) script and a copy of [dfu-util.exe](http://dfu-util.sourceforge.net/releases/) 
+> in the dRonin/bin/ directory and run it from there.
+
+See his [explanation in the forum](https://forum.dronin.org/forum/d/311-revolution-bootloader-update-issues/12).
 
 If the above failed, there is this old set of instructions. **BE WARNED** this could be outdated! You will need dfu-util (cross-platform) or ST-Link (Windows only) to flash the bootloader.
 

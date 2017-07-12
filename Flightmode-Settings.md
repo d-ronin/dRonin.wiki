@@ -84,6 +84,7 @@ This feels similar to rate mode but can provide a more locked in feeling.
 
 ### WeakLeveling: 
 Weak leveling is basically rate mode with a slow component to make the attitude go towards zero. In weak leveling your aircraft slowly drifts back to level - sort of rate mode with an assist. Note that it's not recommended for yaw because it basically will turn your nose facing forward again.
+The authority of the leveling is defined by **StabilizationSettings.WeakLevelingKp**. 0.33 means : if there's an error of 45 degrees, try to fix it at 15 deg/sec (45*0.33=15). This correction will in turn decrease as the aircraft gets closer to level. The default of 0.33 is really weak. Autotuned kp's for normal leveling mode are generally around 5-7 (and the sluggish default is 2.5). At the same time, weakleveling kp * 180 needs to be small compared to stick inputs for leveling not to "win".
 
 ### VirtualBar: 
 This mode can be compared to a standard flybarless controller. It is meant for heli, but for multi rotors a much more aggressive roll and flip rate "could" be achieved, as it deactivates the gyro, allowing for full motor output on aggressive manoeuvrers. Please note, this flight mode was tested with mixed-success on multicopter; fly Acro+ for these characteristics instead. 

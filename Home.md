@@ -2,27 +2,28 @@
 
 dRonin is an autopilot/flight controller firmware for flight controllers in the OpenPilot/Tau Labs family. It's aimed at a variety of use cases: acro/racing, autonomous flight and vehicle research.
 
-As of December 2015, dRonin is in being actively developed. dRonin seeks to improve acro/racing performance and autotuning on all targets, and push forwards with better autonomous flight and navigation functionality.
+As of July 2017, dRonin is in being actively developed. dRonin seeks to improve acro/racing performance and autotuning on all targets, and push forwards with better autonomous flight and navigation functionality.
 
 ## Getting started
- * **Download the latest release of dRonin [here](https://github.com/d-ronin/dronin/releases)**
+ * **[Download the latest release of dRonin](http://dronin.org/download)**
  * [Forum](https://forum.dronin.org/forum/)
  * The best place to to ask questions and engage with the community is on IRC [#dronin on freenode.net](https://webchat.freenode.net/?channels=#dronin).
- * A guide for getting started flying can be found [[here|Configuring-your-new-board-for-basic-flight]].
+ * [Official documentation is good place to get started](http://dronin.org/docs).
  * A great "getting started" video can be found [[here|http://vimeo.com/86279413]]
  * [[FAQs|@FAQs]]
- * To follow the cutting edge, [[set up a development environment|Development Environments]] and build from the "next" branch. Do not walk on the cutting edge unless you know what you are doing.
- * If you'd like to help us build a web site, please visit the [dRonin Web Site planning wiki](https://github.com/d-ronin/d-ronin.github.io/wiki)
+ * To follow the cutting edge, you can [set up a development environment and build yourself](http://dronin.org/docs), or try nightly builds (ask on IRC). Do not walk on the cutting edge unless you know what you are doing.
+ * If you'd like to help us improve our website, please visit the [dRonin web site repo](https://github.com/d-ronin/d-ronin.github.io)
 
 ## Flight Controllers that can run dRonin
 
-* STM32F4 Controllers : BrainFPV, AeroQuad32, Sparky2, Revolution, RevoMini, Quanton, Colibri (Gemini), AirbotF4, Seppuku
-* STM32F3 Controllers : Lumenier LUX, Sparky,Discovery F3 (Flying F3)
-* STM32F1 Controllers : OpenNaze Naze32, Quanum Pico (Micro Scisky32), CC3D 
+* STM32F4 Controllers : AeroQuad32, BrainFPV, BrainFPV RE1, Quanton, Revolution (and various clones such as AirbotF4, but not SD card variants), __Seppuku__, Sparky2
+* STM32F3 Controllers : DTFc, LUX, PikoBLX, Sparky, SPRacingF3Evo (and clones)
+* Others: __Raspberry Pi (with our FlyingPIO hat)__, PipXtreme/OPLink/TauLink radios, PlayUAV OSD
 
 Further information : [[Choosing a flight controller for dRonin]]
 
 ## Developer Documentation ##
-* Schematics and board layouts for open source hardware designs are available in [/flight/targets/](https://github.com/d-ronin/dronin/tree/next/flight/targets)
-* [[Developer Documentation|Development-Developer-Documentation]]
+* [Schematics and board layouts for open source hardware designs](https://github.com/d-ronin/dronin-hw)
+* [Official documentation](http://dronin.org/docs)
+* Pages on this wiki prefixed with `Development`
 * [[Creating a bug report]]

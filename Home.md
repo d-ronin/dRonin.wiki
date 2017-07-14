@@ -2,7 +2,7 @@
 
 dRonin is an autopilot/flight controller firmware for flight controllers in the OpenPilot/Tau Labs family. It's aimed at a variety of use cases: acro/racing, autonomous flight and vehicle research.
 
-As of July 2017, dRonin is in being actively developed. dRonin seeks to improve acro/racing performance and autotuning on all targets, and push forwards with better autonomous flight and navigation functionality.
+[dRonin is currently actively developed](https://github.com/d-ronin/dRonin/commits/next). dRonin seeks to improve acro/racing performance and autotuning on all targets, and push forwards with better autonomous flight and navigation functionality.
 
 ## Getting started
  * **[Download the latest release of dRonin](http://dronin.org/download)**

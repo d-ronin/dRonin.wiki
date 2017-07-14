@@ -6,10 +6,10 @@ dRonin is an autopilot/flight controller firmware for flight controllers in the 
 
 ## Getting started
  * **[Download the latest release of dRonin](http://dronin.org/download)**
- * [Forum](https://forum.dronin.org/forum/)
- * The best place to to ask questions and engage with the community is on IRC [#dronin on freenode.net](https://webchat.freenode.net/?channels=#dronin).
  * [Official documentation is good place to get started](http://dronin.org/docs).
- * A great "getting started" video can be found [[here|http://vimeo.com/86279413]]
+ * [If you're the video type, try YouTube](https://www.youtube.com/watch?v=HXfdJKYAdKM)
+ * [Try our forum and join in the discussion](https://forum.dronin.org/forum/)
+ * The best place to to ask questions and engage with the community is on IRC [#dronin on freenode.net](https://webchat.freenode.net/?channels=#dronin).
  * [[FAQs|@FAQs]]
  * To follow the cutting edge, you can [set up a development environment and build yourself](http://dronin.org/docs), or try nightly builds (ask on IRC). Do not walk on the cutting edge unless you know what you are doing.
  * If you'd like to help us improve our website, please visit the [dRonin web site repo](https://github.com/d-ronin/d-ronin.github.io)

@@ -15,7 +15,7 @@
 
 >  http://jar.lyle.org:8080/job/dronin/build?delay=0sec
 
-> Specify the branch name or githash (tags don't work??)
+> Specify the tag name
 
 * Write the release notes for the tag on Github
 

@@ -1,5 +1,20 @@
 # dRonin releases
 
+## Release-20170717 ("Neat")
+
+### Vital statistics
+
+* Release page: https://github.com/d-ronin/dRonin/releases/tag/Release-20170717
+* Githash: 1283f27266354d876bb4d8b3a8c430d880ad49ca / Release-20170717
+* Jenkins build: http://jar.lyle.org:8080/job/dronin/1323/
+* Issues: https://github.com/d-ronin/dRonin/milestone/6?closed=1
+
+### Postmortem facts and opinions
+
+* As always, putting off complicated work results in feature creep, churn, and release date uncertainty.
+* USB bug still lingers.
+* RE1 continues to be difficult to support.
+
 ## Release-20170213 ("Artifice")
 
 ### Vital statistics

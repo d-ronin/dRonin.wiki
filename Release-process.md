@@ -1,5 +1,7 @@
 # The process
 
+* Ensure the AndroidGCS AndroidManifest.xml is bumped to the current version before beginning the checklist.
+
 * Prepare the tag and push to a release branch (as appropriate, based on what process has been followed on this branch to date.
 ```
     git fetch upstream

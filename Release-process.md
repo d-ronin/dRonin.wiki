@@ -18,7 +18,6 @@
 > Specify the branch name or githash (tags don't work??)
 
 * Write the release notes for the tag on Github
-    * __TODO: for Neat, update udev instructions to use__ `<package>/rules.udev`
 
 >     https://github.com/d-ronin/dRonin/releases
 

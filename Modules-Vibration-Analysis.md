@@ -5,7 +5,6 @@ You can test your vehicle's vibration in flight, and use that data to improve vi
 
 Note:
 - It can't really work for the high frequency stuff that is problematic for accelerometer
-- This will not work on older flight-controller (eg: CC3D)
 
 ## On the hardware side
 

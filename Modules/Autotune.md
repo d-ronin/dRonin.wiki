@@ -10,7 +10,7 @@ Autotune used to be a complex step by step procedure, it has now reached a level
 	
 * Only Roll and Pitch are automatically tuned, yaw tuning cannot be systematically calculated when available you will have tick the optional checkboxes.
 * Currently this feature is intended for Multirotor Aircraft ONLY!
-* This plugin uses lots of resources. On CC3D boards, you should disable other modules (such as TxPID) before activating autotune, and use less than 5 inputs, preferably in PPM mode. PWM and DSM do use more resources.
+* This plugin uses lots of resources. You should disable unnecessary modules before activating autotune.
 * This plugin is going to make your aircraft shake, etc, so test with some reasonable space.  
 * Once again: perform this operation in an open and safe environment, the aircraft is likely to gain altitude when the test starts and shed altitude when it ends (approx. 1m).
 * If your original PIDs are totally wrong, the aircraft is likely to shake a lot during the process. The better the aircraft flies before autotune, the less it will shake during the autotune process. As a good starting point you the aircraft should be undertuned (See below). 

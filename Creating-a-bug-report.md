@@ -1,1 +1,1 @@
-See https://dronin.readme.io/docs/writing-good-bug-reports
+See http://dronin.org/docs/development-setup/writing-good-bug-reports/

@@ -1,1 +1,3 @@
-See https://dronin.readme.io/docs/tracking-development-with-git and https://dronin.readme.io/docs/development-setup-os-x
+See 
+http://dronin.org/docs/development-setup/tracking-development-with-git/ ,
+and related sections.

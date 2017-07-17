@@ -22,9 +22,6 @@ On most supported Atmel based ESC's there is often a slight "chirping" from the 
 ## Enabling OneShot125 support in dRonin
 Oneshot125 can be enabled by selecting `OneShot` in the output signal configuration screen of the setup wizard. Alternately it can be set manually in the Configuration - Output tab of GCS. To do this set `Update rate` to `SyncPWM` (this is the SyncPWM part), and resolution to `12 MHz` (this is the FastPWM part). Min, max and neutral values should be set in real units (us), e.g. Min: 125 us, Neutral: 132 us, Max: 250 us.
 
-### Special Note for CC3D
-The CC3D shares a timer between the receiver port PPM pin and the PWM outputs to the motor. Unfortunately this configuration is not compatible with Oneshot/SyncPWM when Outputs 1-3 are used. If you are using a PPM receiver, please ensure RcvrPort (on the Configuration - Hardware tab in GCS) is set to `PPM on pin 8` (this is now the default option). Connect the receiver to pin 8.
-
 ### Additional Notes
 Due to the various flight targets supported by dRonin the implementation is slightly different than how it has been done on other controllers so far.  ernieft who implemented oneshot on TauLabs (the GCS of which dRonin forked) describes the difference in implementation:
 

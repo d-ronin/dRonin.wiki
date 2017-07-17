@@ -1,1 +1,1 @@
-See https://dronin.readme.io/docs/upgrading-an-existing-flight-controller
+See http://dronin.org/docs/initial-setup/upgrading-an-existing-flight-controller/

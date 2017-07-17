@@ -1,5 +1,5 @@
 ## Panic Codes
-If a board fails to boot, it will often flash a panic code on the error LED. The meaning of these is given below. Unfortunately OpenPilot boards (CC3D and Revolution) do not have an error LED.
+If a board fails to boot, it will often flash a panic code on the error LED. The meaning of these is given below. Unfortunately OpenPilot boards (e.g. Revolution) do not have an error LED.
 
 | __LED Flashes__ | __Error__                             |
 |-----------------|---------------------------------------|

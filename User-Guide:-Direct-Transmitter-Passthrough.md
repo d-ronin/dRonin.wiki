@@ -5,6 +5,6 @@ This is used when one wants to directly take a transmitter channel and route it 
 
 2. Configure the output channel range you want to use. This means setting the min, max and neutral values. If you were trying to directly map a PPM channel you can use the identical min, max and neutral values from the input page. Otherwise, set the values as you like and check them with "Test Outputs".
 
-3. To assign an output channel directly to the Accessory0 you need to use the Object Manager and do this manually. Expand the Settings group, and then expand MixerSettings. For which ever channel you want to pass the channel to, select the Mixer#Type to be Accessory0. If you used a different Accessory input select it appropriately.
+3. To assign an output channel directly to the Accessory0 you need to use the Object Manager and do this manually. Expand the Settings group, and then expand MixerSettings. For which ever channel you want to pass the channel to, set the mixer value for Accessory0 to 128.   If you used a different Accessory input select it appropriately.
 
 ![Mixer configuration](images/howto-passthrough-mixersettings.png)

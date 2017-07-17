@@ -1,4 +1,4 @@
-**__Note__: The MSP telemetry protocol is now supported so [MWOSD](https://github.com/ShikOfTheRa/scarab-osd/releases) can be used; it offers a richer feature set than minimosd-extra and is actively developed. See [How to setup MWOSD for dRonin](https://dronin.readme.io/docs/configuring-mwosd-for-dronin)**. If you still wish to use the original minimosd-extra firmware with MAVLINK telemetry continue reading below.
+**__Note__: The MSP telemetry protocol is now supported so [MWOSD](https://github.com/ShikOfTheRa/scarab-osd/releases) can be used; it offers a richer feature set than minimosd-extra and is actively developed. See [How to setup MWOSD for dRonin](http://dronin.org/docs/advanced-configurations/configuring-mwosd-for-dronin/)**. If you still wish to use the original minimosd-extra firmware with MAVLINK telemetry continue reading below.
 
 ---
 

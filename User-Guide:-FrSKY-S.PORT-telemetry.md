@@ -50,7 +50,6 @@ Following table is overview of all data sent by the module. OpenTx Name is equal
 |Board | Supported | External inverter needed |
 | ---- |-----------|--------------------------|
 |Colibri|No|-|
-|CC/CC3D|No|-|
 |DiscoveryF4|No|-|
 |FlyingF3|Yes|No|
 |FlyingF4|Yes|Yes|

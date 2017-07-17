@@ -1,4 +1,6 @@
-See https://dronin.readme.io/docs/development-setup-windows and https://dronin.readme.io/docs/tracking-development-with-git
+See 
+http://dronin.org/docs/development-setup/tracking-development-with-git/ ,
+and related sections.
 
 # MSVC/WinDbg
 

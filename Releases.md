@@ -14,6 +14,7 @@
 * As always, putting off complicated work results in feature creep, churn, and release date uncertainty.
 * USB bug still lingers.
 * RE1 continues to be difficult to support.
+* AndroidGCS is annoying to release, tried to improve with checklist change for next time.
 
 ## Release-20170213 ("Artifice")
 

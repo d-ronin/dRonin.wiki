@@ -26,23 +26,27 @@ The tutorial does not clearly explain how to connect the FlightController "Main 
 
 ## F3/F4 Boards
 
+### Semi automated upgrade
 User **yds**, made a usefull script which updates most bootloader (except F1 flight controllers). 
 > To make flashing the dRonin bootloader a little less painful 
-> put this [dfu-bootloader.bat](https://gist.github.com/yds/6f1476ab7e517b637c0377a7c33d6dc9/raw/1484e06ab361298585cf23029abf821f633a3bb8/dfu-bootloader.bat) script and a copy of [dfu-util.exe](http://dfu-util.sourceforge.net/releases/) 
+> put this [dfu-bootloader.bat](https://gist.github.com/yds/6f1476ab7e517b637c0377a7c33d6dc9) script and a copy of [dfu-util.exe](http://dfu-util.sourceforge.net/releases/) 
 > in the dRonin/bin/ directory and run it from there.
 
 See his [explanation in the forum](https://forum.dronin.org/forum/d/311-revolution-bootloader-update-issues/12).
+Note that, when asked by the dfu-bootloader.bat script to fix the drivers with Zadig, one may use instead [ImpulseRC Driver Fixer](https://impulserc.blob.core.windows.net/utilities/ImpulseRC_Driver_Fixer.exe) which does the same in a friendlier way. 
 
-If the above failed, there is this old set of instructions. **BE WARNED** this could be outdated! You will need dfu-util (cross-platform) or ST-Link (Windows only) to flash the bootloader.
+### Manual upgrade
 
-### DFU-Util
-You can either install dfu-util using the dRonin toolchain with the command `make dfuutil_install`, or using your package manager (e.g. `apt-get install dfu-util` on Ubuntu or `brew install dfu-util` on Mac). Addtionally you will need a bootloader bin for your flight controller. This will be named `bl_<target>.bin` and should be included in the firmware subdirectory.
+If the above failed, there this old set of instructions. **BE WARNED** this could be outdated! You will need dfu-util (cross-platform) or ST-Link (Windows only) to flash the bootloader.
+
+#### DFU-Util
+You will need a copy of [dfu-util.exe](http://dfu-util.sourceforge.net/releases/). Addtionally you will need a bootloader bin for your flight controller. This will be named `bl_<target>.bin` and should be included in the firmware subdirectory.
 
 The command to flash the bootloader is:
 ```
-[tools/dfu-util/bin/]dfu-util -R -a 0 -s 0x08000000 -D bl_<target>.bin
+dfu-util.exe -d 0483:df11 -c 1 -i 0 -a 0 -s 0x08000000 -D bl_<target>.bin
 ```
-### Windows using ST-Link Utility
+#### Windows using ST-Link Utility
 The procedure is similar to the F1boards so have a look first at this section in order to get used with the STMicroelectronics utility.
 
 * Install the ST-Link Utility from here [STM32 ST-LINK utility](http://www.st.com/web/en/catalog/tools/PF258168)
@@ -56,5 +60,7 @@ The procedure is similar to the F1boards so have a look first at this section in
 * Close the software
 
 and you're done :)
+
+Note: 1/ shorting the bootloader pads may be necessary prior to connect the FlightController. 2/ You may need to fix the drivers with Zadig or ImpulseRC Driver Fixer.
 
 You can check that the bootloader was successfully written by unplugging and replugging the USB cable. The blue LED should begin [slowly pulsing](https://vimeo.com/57937558). This means that the bootloader is running, but that there is no valid autopilot firmware. Advance to the next step to [[OnlineHelp: Uploader Plugin]].

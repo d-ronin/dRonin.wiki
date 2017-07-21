@@ -11,6 +11,7 @@ dRonin supports many different flight controller boards. Which one you choose de
 - [DTFAir Seppuku](http://www.dtfuhf.com/)
 - [Lumenier Lux](http://www.getfpv.com/lumenier-lux-flight-controller.html) (only V1, and no nav sensors are on board)
 - OpenPilot Revolution (including many race-only variants)
+- OmniBus F4 (Variants **without** SD card)
 - PikoBLX clones
 - Quantec Quanton
 - Seriously Pro Racing F3 EVO (only the EVO variant) and clones

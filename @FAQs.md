@@ -1,7 +1,7 @@
 ## Initial setup
 
 #### 1/ Need to upgrade from Betaflight?
-Please, give a look at [[User Guide: Updating The Bootloader]], do not forget to re-map motor layout once done.
+Please, give a look at [[User Guide: Updating The Bootloader]], do not forget to re-map [motor layout](https://dronin.readme.io/docs/using-naze32#baseflight--cleanflight-motor-ordering-conventions) once done.
 
 #### 2/ New to dRonin?
 Give a look at [[Configuring your new board for basic flight]]. You'll get step by step instructions on how to upgrade dRonin.
@@ -28,7 +28,7 @@ If you've not previously bound the satellite to your radio it's time to do so (s
 ## First flights & Tuning
 
 #### 1/ Immediately after takeoff my copter flips forward/backwards or left/right. What is wrong?
-First, if you are transitioning from betaflight check that the motor layout is properly setup. Second check that the propeller are not inverted. Third check that the board is mounted in the correct orientation. If it is reversed then the feedback loops switch from negative (stable) to positive (unstable) and your copter flips over. 
+First, if you are transitioning from betaflight check that the [motor layout](https://dronin.readme.io/docs/using-naze32#baseflight--cleanflight-motor-ordering-conventions) is properly setup. Second check that the propeller are not inverted. Third check that the board is mounted in the correct orientation. If it is reversed then the feedback loops switch from negative (stable) to positive (unstable) and your copter flips over. 
 
 #### 2/ My copter does not fly straight/level - it wants to pitch or roll continuously. What can cause this?
 First ensure that in GCS you ran Attitude > Automatic level detection on a flat surface. Second, ensure that in [Input] > [Flight Mode Switch Settings] that you are flying in a mode with attitude control for roll and pitch, such as "leve" or "horizon". In the absence of input from your TX, the controller will aim to maintain this level orientation. If it fails, check that the trim settings on your TX are zeroed out. Also check the settings in Stabilization > Basic. If the integral gains for rate stabilization are zeroed out then it can lead to non-level flight.

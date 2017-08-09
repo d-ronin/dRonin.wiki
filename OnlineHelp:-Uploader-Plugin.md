@@ -1,8 +1,15 @@
 The uploader plugin in used to flash firmware onto boards. It can also reboot the board after settings changes.
 
-There are two techniques, both of which finish up the same way, but the **Halt** method is more user-friendly whereas the **Rescue** method will even work with boards stuck in a reboot loop due to invalid settings (non booting board).
+There are three techniques, which finish up the same way, but the **Automatic** & **Halt** methods are more user-friendly whereas the **Rescue** method will even work with boards stuck in a reboot loop due to invalid settings (non booting board).
 
-#Halt method
+# Automatic method
+
+* Start GCS
+* Plug the board into USB
+* If the firmware is not recognized by the GCS, the GCS will suggest to upgrade firmware and will eventually perform backup of previous settings
+
+# Halt method
+
 * Start GCS
 * Switch to Firmware tab
 * Plug the board into USB
@@ -15,7 +22,7 @@ There are two techniques, both of which finish up the same way, but the **Halt**
 * Once flashing is completed, power cycle or click the **Boot** button
 
 
-#Rescue method
+# Rescue method
 
 * Start the GCS
 * Switch to Firmware tab
@@ -30,7 +37,6 @@ There are two techniques, both of which finish up the same way, but the **Halt**
 * Once flashing is completed, power-cycle or click the **Boot** button
 
 You're done, GCS should now be showing data from the board.
-
 
 # To erase board settings:
 

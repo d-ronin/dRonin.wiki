@@ -25,7 +25,7 @@
 - Enable SSH on first boot (mount the SD card (reinsert on desktop distros), cd into boot partition, `touch ssh`)
 - Connect Ethernet and power up Pi
 - Enable SSH (semi?)permanently, ssh into Pi and `sudo raspi-config` > Interfacing Options > SSH
-- Copy `flyingpi.cfg`, `flyingpio.dts`, `flyingpio_eeprom.txt` from `flight/targets/flyingpio`, `sim.elf` from `build/sim-pi`, and `ef_flyingpio.hex` from `build/flyingpio/` to home dir on pi (`scp flight/targets/flyingpio/flyingpi* build/sim-pi/sim.elf build/ef_flyingpio/ef_flyingpio.hex pi@<pi address>:~`)
+- Copy `flyingpi.cfg`, `flyingpio.dts`, `flyingpio_eeprom.txt` from `flight/targets/flyingpio`, `sim.elf` from `build/sim-pi`, and `fw_flyingpio.hex` from `build/flyingpio/` to home dir on pi (`scp flight/targets/flyingpio/flyingpi* build/sim-pi/sim.elf build/fw_flyingpio/fw_flyingpio.hex pi@<pi address>:~`)
 
 ```bash
 wget https://github.com/d-ronin/linux/releases/download/linux-4.4.47-pi-rt59/linux-image-4.4.47-rt59-v7._1.0_armhf.deb
@@ -47,8 +47,6 @@ cd openocd-0.10.0
 make -j4
 sudo make install
 cd ..
-
-#----- copy over flyingpi.cfg, flyingpio.dts, flyingpio_eeprom.txt, ef_flyingpio.hex, sim-pi.elf]
 
 #----- verify programming works
 

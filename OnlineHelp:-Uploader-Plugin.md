@@ -4,7 +4,7 @@ There are three techniques, which finish up the same way, but the **Automatic** 
 
 # Automatic method
 
-* see [[Upgrade]]
+* see [http://dronin.org/docs/initial-setup/upgrading-an-existing-flight-controller/](http://dronin.org/docs/initial-setup/upgrading-an-existing-flight-controller/)
 
 # Halt method
 

@@ -4,9 +4,7 @@ There are three techniques, which finish up the same way, but the **Automatic** 
 
 # Automatic method
 
-* Start GCS
-* Plug the board into USB
-* If the firmware is not recognized by the GCS, the GCS will suggest to upgrade firmware and will eventually perform backup of previous settings
+* see [[Upgrade]]
 
 # Halt method
 

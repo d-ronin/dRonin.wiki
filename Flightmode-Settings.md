@@ -1,8 +1,9 @@
 On the input configuration page:
-
 ![Input configuration](images/gcs-control-2.png)
 
-You can select which behaviour the different flight mode switches trigger, and use this to change modes while flying.
+You can select which behaviour the different flight mode switches trigger, and use this to change modes while flying. the level of assistance can be summarized as follows:
+ 
+**Leveling > Horizon > Weak Leveling > Acrodyne > Acro > Acro+ > None**
 
 ## Flight Modes
 
@@ -22,6 +23,10 @@ AcroPlus on both Roll and Pitch with Rate on Yaw. See [below](#acroplus) for det
 
 This is a self levelling mode. The roll and pitch axes are set to Attitude (see below for details and tuning) and the yaw axis is assigned to Axis Lock.
 
+### Horizon:
+
+Horizon is based on MultiiWii Horizon mode. It smoothly transitions from attitude mode in the middle to rate mode on the stick extremes. It uses the tuning from the separate modes so once they are both well tuned it should work well. This is useful for FPV where you might want tight self leveling and control plus rate mode.
+
 ### VirtualBar
 
 **Helicopter only!** This is an advanced variant of rate that has its own PID and the ability to disable gyro and put a lot more throw on the output. This is required to properly actuate the cyclic. The roll and pitch axis are both set to Virtual Bar (see below for details and tuning) and the yaw axis is assigned to Axis Lock.
@@ -29,9 +34,6 @@ This is a self levelling mode. The roll and pitch axes are set to Attitude (see 
 In other words, this flight mode switches from acro with custom PID to manual.
 
 Do not use this flight-mode unless you've properly set the PID in the system setting (see below)!
-
-### Stabilized{1,2,3}
-These modes are for customizing what each axis does. So, for example, Stabilized1 in the photo above will use Attitude for Roll and Pitch and AxisLock for Yaw. To understand what these individual axis selections do, please read below.
 
 ### Altitude Hold
 
@@ -58,6 +60,10 @@ See examples of this mode https://vimeo.com/88439963 and https://vimeo.com/88549
 ### ReturnToHome. PositionHold and PathPlanner
 
 Ask on the forums and make sure you fully understand how to attempt this before using these modes.
+
+
+### Stabilized{1,2,3}
+These modes are for customizing what each axis does. So, for example, Stabilized1 in the photo above will use Attitude for Roll and Pitch and AxisLock for Yaw. To understand what these individual axis selections do, please read below.
 
 ## Individual axis modes
 
@@ -109,11 +115,6 @@ Remember this mode has its own PID settings! As a starting point one should copy
 * [VbarGyroSuppress] : Use 50% as a starting point, the default value of 30% is really aggressive.
 * [VbarPiroComp] Default value is false. ** TODO ; to be tested on a heli! **
 * [VBarMaxAngle] Default value is 10°. ** TODO **
-
-
-### Horizon:
-
-Horizon is based on MultiiWii Horizon mode. It smoothly transitions from attitude mode in the middle to rate mode on the stick extremes. It uses the tuning from the separate modes so once they are both well tuned it should work well. This is useful for FPV where you might want tight self leveling and control plus rate mode.
 
 ### POI:
 

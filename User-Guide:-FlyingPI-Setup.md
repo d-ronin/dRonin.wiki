@@ -25,5 +25,5 @@
 - Enable SSH on first boot (mount the SD card (reinsert on desktop distros), cd into boot partition, `touch ssh`)
 - Connect Ethernet and power up Pi
 - Enable SSH (semi?)permanently, ssh into Pi and `sudo raspi-config` > Interfacing Options > SSH
-- Copy `flyingpi.cfg`, `flyingpio.dts`, `flyingpio_eeprom.txt` from `flight/targets/flyingpio`, `sim.elf` from `build/sim-pi`, and `ef_flyingpio.hex` from `build/flyingpio/` to home dir on pi
+- Copy `flyingpi.cfg`, `flyingpio.dts`, `flyingpio_eeprom.txt` from `flight/targets/flyingpio`, `sim.elf` from `build/sim-pi`, and `ef_flyingpio.hex` from `build/flyingpio/` to home dir on pi (`scp flight/targets/flyingpio/flyingpi* build/sim-pi/sim.elf build/ef_flyingpio/ef_flyingpio.hex pi@<pi address>:~`)
 - Proceed with icee steps... https://gist.github.com/mlyle/debcc19c503e9e62dbe46d7a0a3dc519

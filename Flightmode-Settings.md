@@ -10,6 +10,10 @@ You can select which behaviour the different flight mode switches trigger, and u
 
 This means the fairly typical thing for what Acro mode is called. The roll and pitch axes are assigned to rate mode (see below for details and tuning) and the yaw axis is assigned to Axis Lock (slightly better tracking than rate).
 
+### Acrodyne
+
+Acro with a bit of help...
+
 ### AcroPlus (Acro+)
 
 AcroPlus on both Roll and Pitch with Rate on Yaw. See [below](#acroplus) for details on AcroPlus.
@@ -110,14 +114,6 @@ Remember this mode has its own PID settings! As a starting point one should copy
 ### Horizon:
 
 Horizon is based on MultiiWii Horizon mode. It smoothly transitions from attitude mode in the middle to rate mode on the stick extremes. It uses the tuning from the separate modes so once they are both well tuned it should work well. This is useful for FPV where you might want tight self leveling and control plus rate mode.
-
-### RateMW:
-
-RateMW is based on MultiiWii Acro mode. This mode has its own PID settings. Please see Stabilization / MultiWiiRate. NOTE: As of January 2016, there are some ongoing discussion regarding the future of this flight mode. Judging from the current enhancement requests, supressing it would free some memory and make the ground station more homogeneous...
-
-### SystemIdent:
-
-??? These modes are used by relay tuning for automatically tuning your airframe. Not recommended for normal use.
 
 ### POI:
 

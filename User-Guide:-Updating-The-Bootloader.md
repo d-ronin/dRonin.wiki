@@ -10,6 +10,8 @@ If you're working in windows, in the installation folder of dRonin, you'll find 
 
 You can check that the bootloader was successfully written by unplugging and replugging the USB cable. The blue LED should begin [slowly pulsing](https://vimeo.com/57937558). This means that the bootloader is running, but that there is no valid autopilot firmware. Advance to the next step to [[OnlineHelp: Uploader Plugin]].
 
+**(note2: if this does not work with betaflight configurator, cleanflight configurator may work better)**
+
 # Updating The Bootloader Using GCS
 
 **(note : does not work if the board has a betaflight bootloader)**

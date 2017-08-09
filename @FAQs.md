@@ -77,3 +77,6 @@ See [[Custom Frame Type]]
 
 #### 6/ Support for variable pitch?
 See [[Configuring a variable pitch quadcopter]]
+
+#### 7/ I just want to use additional accessories (PWM buzzer, retracts, servo etc...)
+If you want some of your spare radio channel operate external accessories, see [[User Guide: Direct Transmitter Passthrough]]

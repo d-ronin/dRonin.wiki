@@ -86,4 +86,4 @@ For this operation you will need a serial port (a.k.a RS232C), if your computer 
 * Close the software
 and you're done :)
 
-For more info follow the [Tutorial by SouthQuay](http://www.southquay3d.com/index.php?route=news/article&news_id=9). Note that the tutorial does not clearly explain how to connect the FlightController "Main Port" to the _USB to serial adapter_. On the [Eachine Racer Discussion](http://www.rcgroups.com/forums/showpost.php?p=33501323&postcount=4655), you'll find more details, including a photo that pictures the MainPort with the connector details.
+For more info follow the [Tutorial by SouthQuay](http://www.southquay3d.com/index.php?route=news/article&news_id=9). Note that the tutorial does not clearly explain how to connect the FlightController "Main Port" to the _USB to serial adapter_. On the [Eachine Racer Discussion](http://www.rcgroups.com/forums/showpost.php?p=33501323&postcount=4655), you'll find more details, including a photo that pictures the MainPort with the connector details (specifying which wire is RX, and which is TX).

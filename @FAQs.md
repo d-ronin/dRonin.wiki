@@ -70,7 +70,7 @@ The higher the refresh rate, the more stable the aircraft... See [[OnlineHelp: E
 
 #### 4/ Android support?
 
-For instructions on using the original [Tau Labs Android GCS](https://play.google.com/store/apps/details?id=org.taulabs.androidgcs&hl=en), please see the [[Android Users Guide]]. Please note that its developments is not synced to dRonin releases (compatibility is not guaranteed).
+Please see the [[Android Users Guide]]. Note that old android devices won't support it.
 
 #### 5/ Custom Frame Layout?
 See [[Custom Frame Type]]

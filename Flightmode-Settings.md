@@ -1,7 +1,7 @@
 On the input configuration page:
 ![Input configuration](images/gcs-control-2.png)
 
-You can select which behaviour the different flight mode switches trigger, and use this to change modes while flying. the level of assistance can be summarized as follows:
+You can select which behaviour the different flight mode trigger, and use this to change modes while flying. the level of assistance can be summarized as follows:
  
 **Leveling > Horizon > Weak Leveling > Acrodyne > Acro > Acro+ > None**
 

@@ -29,7 +29,7 @@
 ## notes regarding MSP support in dRonin
 
 * PID screen : the only PID available are for ROLL PITCH YAW, the rest (ALT,GPS,LEVEL,MAG) are unused.
-* Battery consumption : by default the OSD aggregates instantaneous current figures instead of collecting actual consumption from the flight controller, this can be adjusted so as to use actual consumption as calculate by the FlightController but in any case "BATTERY" warning issued by the flight controller is offering a more reliable estimate.
+* Battery consumption : by default the OSD aggregates instantaneous current figures instead of collecting actual consumption from the flight controller, this can be adjusted so as to use actual consumption as calculated by the Flight Controller but in any case "BATTERY" warning issued by the Flight Controller is offering a more reliable estimate.
 * RC Tuning screen : not used by dRonin.
 * Throttle PWM signal is adjusted on a 1100 - 1900 scale, no need to modify Config.h with your actual PWM pulses.
 * Channels are forwared as follows to the OSD: roll, pitch, yaw, throttle, accessory0, accessory1, accessory2. So OSD switch n°5 in MWOSD is accessory0, OSD switch n°6 in MWOSD is accessory1, OSD switch n°7 in MWOSD is accessory2.

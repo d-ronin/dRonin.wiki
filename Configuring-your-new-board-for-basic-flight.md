@@ -1,1 +1,1 @@
-See http://dronin.org/docs/development-setup/development-setup-linux/
+See http://dronin.org/docs/initial-setup/getting-started/

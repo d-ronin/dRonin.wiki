@@ -43,7 +43,7 @@ Following table is overview of all data sent by the module. OpenTx Name is equal
 |Spd| Horizontal ground speed. |
 |GPSTime| GPS time and date. |
 |ASpd| True airspeed. You have to have Airspeed module enabled and propperly configured to make it work|
-|RPM| This value is currently used to provide feedback about FC arming state and flight mode. Leftmost digit encodes arm state as follow:<br>1 - Disarmd<br>2 - Armed<br> Rightmost digits encodes flight mode number. To make it work propperly, you have to set propeller blade count to 1 in OpenTX settings.|
+|RPM| This value is currently used to provide feedback about FC arming state and flight mode. Leftmost digit encodes arm state as follow:<br>1 - Disarmed<br>2 - Armed<br> Rightmost digits encodes flight mode number. To make it work propperly, you have to set propeller blade count to 1 in OpenTX settings.  The flight mode returned is the index of the FlightMode option, e.g. 0 for manual, 1 for acro, etc.|
 
 ### Compatibility
 ##### Flight controllers

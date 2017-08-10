@@ -10,7 +10,7 @@ dRonin supports many different flight controller boards. Which one you choose de
 - [DTFAir DTFc](http://www.dtfuhf.com/) (no nav sensors on board)  Also Colibri Race / TBS PowerCube.
 - [DTFAir Seppuku](http://www.dtfuhf.com/)
 - [Lumenier Lux](http://www.getfpv.com/lumenier-lux-flight-controller.html) (only V1, and no nav sensors are on board)
-- OpenPilot Revolution (including many race-only variants)
+- OpenPilot Revolution (including many race-only variants including [[Airbot F4]])
 - OmniBus F4 (Variants **without** SD card)
 - PikoBLX clones
 - Quantec Quanton

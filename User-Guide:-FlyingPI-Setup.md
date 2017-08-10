@@ -79,3 +79,7 @@ sudo ./sim.elf -r -s /dev/spidev0 -d ms5611:0:4 -d bmx055:0:1 -d bmm150:0:3 -d f
 
 #---- connect with GCS over TCP
 ```
+To avoid running sim as root (TODO: udev rules for SPI? GPIO perms set by default in raspbian):
+```
+setcap "cap_ipc_lock+ep cap_sys_nice+ep" sim.elf
+```

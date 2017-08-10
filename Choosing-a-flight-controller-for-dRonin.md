@@ -15,8 +15,8 @@ dRonin supports many different flight controller boards. Which one you choose de
 - PikoBLX clones
 - Quantec Quanton
 - Seriously Pro Racing F3 EVO (only the EVO variant) and clones
-- Tau Labs Sparky
-- [Tau Labs Sparky2](https://github.com/TauLabs/TauLabs/wiki/Sparky2)
+- [[Tau Labs Sparky|Sparky]]
+- [[Tau Labs Sparky2|Sparky2]]
 
 ### Limited Support
 

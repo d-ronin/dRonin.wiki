@@ -83,3 +83,25 @@ To avoid running sim as root (TODO: udev rules for SPI? GPIO perms set by defaul
 ```
 setcap "cap_ipc_lock+ep cap_sys_nice+ep" sim.elf
 ```
+*WIP* basic systemd unit:
+```
+[Unit]
+Description=dRonin FlyingPI Firmware
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi
+PermissionsStartOnly=true
+ExecStartPre=-/bin/sh -c "echo 17 | tee /sys/class/gpio/export"
+ExecStartPre=/bin/sh -c "echo out | tee /sys/class/gpio/gpio17/direction"
+ExecStartPre=/bin/sh -c "echo 1 | tee /sys/class/gpio/gpio17/value"
+ExecStartPre=/bin/sh -c "chrt -r -p 80 `pgrep spi0`"
+ExecStartPre=/sbin/setcap "cap_ipc_lock+ep cap_sys_nice+ep" /home/pi/sim.elf
+ExecStart=/home/pi/sim.elf -r -s /dev/spidev0 -d ms5611:0:4 -d bmx055:0:1 -d bmm150:0:3 -d flyingpio:0:0
+ExecStopPost=/bin/sh -c "echo 0 | tee /sys/class/gpio/gpio17/value"
+
+[Install]
+WantedBy=multi-user.target
+
+```

@@ -1,6 +1,7 @@
 ## Getting started
 * [[Contributing]]
 * [[Creating a bug report]]
+* [Nightly Builds of next](http://dronin.org/nightlies)
 
 ## Start Development
 

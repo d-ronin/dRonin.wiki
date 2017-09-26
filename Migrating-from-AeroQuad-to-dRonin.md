@@ -8,7 +8,9 @@ In order to place the board into firmware update mode you need to power up the b
 
 ## Find the firmware to use
 The bootloader can be found in the firmware directory.
+
 Windwos
 * <dRonin root>/firmware/bl_AQ32.bin
+
 Linux
 * <dRonin root>/firmware/bl_AQ32.hex

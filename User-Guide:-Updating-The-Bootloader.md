@@ -39,7 +39,11 @@ You can check that the bootloader was successfully written by unplugging and rep
 
 If the above failed, there is this old set of instructions. **BE WARNED** this could be outdated! 
 
-You can either install dfu-util using the dRonin toolchain with the command `make dfuutil_install`, or using your package manager (e.g. `apt-get install dfu-util` on Ubuntu or `brew install dfu-util` on Mac). Addtionally you will need a bootloader bin for your flight controller. This will be named `bl_<target>.bin` and should be included in the firmware subdirectory.
+You can either :
+* install dfu-util using the dRonin toolchain with the command `make dfuutil_install`, 
+* OR using your package manager (e.g. `apt-get install dfu-util` on Ubuntu or `brew install dfu-util` on Mac) 
+* OR a copy of [dfu-util.exe](http://dfu-util.sourceforge.net/releases/)
+Addtionally you will need a bootloader bin for your flight controller. This will be named `bl_<target>.bin` and should be included in the firmware subdirectory.
 
 The command to flash the bootloader is:
 ```

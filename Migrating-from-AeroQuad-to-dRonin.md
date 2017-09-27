@@ -62,7 +62,7 @@ The bootloader can be found in the firmware directory.
 
 Windwos
     
-    <dRonin root>/firmware/bl_AQ32.bin
+    C:\Program Files (x86)\dRonin\firmware\bl_aq32.bin
 
 Linux
     

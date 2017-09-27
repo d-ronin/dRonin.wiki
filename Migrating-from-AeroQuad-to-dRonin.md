@@ -15,7 +15,7 @@ The home page for dfu-util is http://dfu-util.sourceforge.net/ and the man page 
 
 I run Ubuntu so to install it is a 
      
-     user@hostname:~$ sudo apt-get install dfu-util
+     sudo apt-get install dfu-util
 
 (other OS and distro's please let me know what to add....)
 
@@ -28,7 +28,7 @@ In order to place the board into firmware update mode you need to power up the b
 
 ## Test to be sure dfu-util can see the board
 
-    user@hostname:~$ dfu-util -l
+    dfu-util -l
 
 You should see something like this
     
@@ -75,7 +75,7 @@ Linux
 
 dfu-util knows how to flash .dfu files without much help.  However with a .bin dfu-util needs to know where in the chip to start writing the bootloader.  That is where the Internal Flash address comes in. So to flash the chip you run:
 
-    user@host:~$ sudo dfu-util -d 0483:df11 -c 1 -i 0 -a 0 -s 0x08000000 -D <path to firmware>/bl_AQ32.bin
+    sudo dfu-util -d 0483:df11 -c 1 -i 0 -a 0 -s 0x08000000 -D <path to firmware>/bl_AQ32.bin
 
 ## Reset the board to normal mode
 Remove the jumper on the BOOT0 pin and power cycle the board.  

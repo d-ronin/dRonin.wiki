@@ -30,7 +30,8 @@ In order to place the board into firmware update mode you need to power up the b
     user@host:~$ dfu-util -l
 
 You should see something like this
-
+    
+    user@hostname:~$
     dfu-util 0.8
     
     Copyright 2005-2009 Weston Schmidt, Harald Welte and OpenMoko Inc.
@@ -42,7 +43,20 @@ You should see something like this
     Found DFU: [0483:df11] ver=2200, devnum=16, cfg=1, intf=0, alt=2, name="@OTP Memory /0x1FFF7800/01*512 e,01*016 e", serial="386638683234"
     Found DFU: [0483:df11] ver=2200, devnum=16, cfg=1, intf=0, alt=1, name="@Option Bytes  /0x1FFFC000/01*016 e", serial="386638683234"
     Found DFU: [0483:df11] ver=2200, devnum=16, cfg=1, intf=0, alt=0, name="@Internal Flash  /0x08000000/04*016Kg,01*064Kg,07*128Kg", serial="386638683234"
+    user@hostname:~$
 
+If you don't, make sure that the board is in Firmware Update mode, and if it is, unplug and re-plug in the USB cable.
+
+Some things to note about the output:
+- The device ID is
+
+    0483:df11
+
+- The Internal Flash is at address
+
+    0x08000000
+
+We will need both of these to flash the bootloader
 
 ## Find the firmware to use
 The bootloader can be found in the firmware directory.
@@ -58,4 +72,14 @@ Linux
 
 ## Flash the bootloader onto the board
 
-dfu-util knows how to flash .dfu files without much help.  However with a .bin dfu-util needs to know where in the chip to start writing the bootloader.  
+dfu-util knows how to flash .dfu files without much help.  However with a .bin dfu-util needs to know where in the chip to start writing the bootloader.  That is where the Internal Flash address comes in. So to flash the chip you run:
+
+    user@host:~$ sudo dfu-util -d 0483:df11 -c 1 -i 0 -a 0 -s 0x08000000 -D <path to firmware>/bl_AQ32.bin
+
+## Reset the board to normal mode
+Remove the jumper on the BOOT0 pin and power cycle the board.  
+
+## Launch dRonin and plug in the board
+Now you can use dRonin to flash the flight controller firmware onto the board.
+
+

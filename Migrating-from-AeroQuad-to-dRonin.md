@@ -32,7 +32,7 @@ In order to place the board into firmware update mode you need to power up the b
 
 You should see something like this
     
-    user@hostname:~$
+    user@hostname:~$ dfu-util -l
     dfu-util 0.8
     
     Copyright 2005-2009 Weston Schmidt, Harald Welte and OpenMoko Inc.

@@ -14,6 +14,7 @@ Before you can use an AeroQuad32 board with dRonin you must first flash a new bo
 The home page for dfu-util is http://dfu-util.sourceforge.net/ and the man page is http://dfu-util.sourceforge.net/dfu-util.1.html
 
 I run Ubuntu so to install it is a 
+     
      user@hostname:~$ sudo apt-get install dfu-util
 
 (other OS and distro's please let me know what to add....)

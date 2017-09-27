@@ -66,7 +66,11 @@ Windwos
 
 Linux
     
-    <dRonin root>/firmware/bl_AQ32.bin
+    /usr/local/dRonin/firmware/bl_aq32.bin
+
+macOS
+
+    /Applications/dRonin\ GCS.app/Contents/Resources/firmware/bl_aq.bin
 
 ## Flash the bootloader onto the board
 

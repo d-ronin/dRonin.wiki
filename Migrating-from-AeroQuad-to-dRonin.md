@@ -20,7 +20,7 @@ I run Ubuntu so to install it is a
 (other OS and distro's please let me know what to add....)
 
 ## Place board in Firmware Update mode
-In order to place the board into firmware update mode you need to power up the board with the BOOT0 pin tied to a 3.3v pin.  The BOOT0 pin is the pin that is closest to the USB jack and closest to the edge of the board.  The 3.3v pin is closest to the USB jack on the inside row of the pin header.  On the schematic, BOOT0 is JP1-1 pin 8 and 3.3v is JP1-2 pin 8.
+In order to place the board into firmware update mode you need to power up the board with the BOOT0 pin tied to a 3.3v pin.  The BOOT0 pin is the pin that is closest to the USB jack and closest to the edge of the board.  The 3.3v pin is closest to the USB jack on the inside row of the pin header.  On the schematic, BOOT0 is JP1-1 pin 8 and 3.3v is JP1-2 pin 8.  You will know if you have the board in Firmware Update mode if only the blue led by the USB port is lit and none of the others are.
 
 ![](http://aeroquad.com/wiki_asset.php?do=serve&pid=2174&d=1424381606)
 ![](http://aeroquad.com/wiki_asset.php?pid=2191&x=640)
@@ -28,6 +28,21 @@ In order to place the board into firmware update mode you need to power up the b
 ## Test to be sure dfu-util can see the board
 
     user@host:~$ dfu-util -l
+
+You should see something like this
+
+    dfu-util 0.8
+    
+    Copyright 2005-2009 Weston Schmidt, Harald Welte and OpenMoko Inc.
+    Copyright 2010-2014 Tormod Volden and Stefan Schmidt
+    This program is Free Software and has ABSOLUTELY NO WARRANTY
+    Please report bugs to dfu-util@lists.gnumonks.org
+    
+    Found DFU: [0483:df11] ver=2200, devnum=16, cfg=1, intf=0, alt=3, name="@Device Feature/0xFFFF0000/01*004 e",  serial="386638683234"
+    Found DFU: [0483:df11] ver=2200, devnum=16, cfg=1, intf=0, alt=2, name="@OTP Memory /0x1FFF7800/01*512 e,01*016 e", serial="386638683234"
+    Found DFU: [0483:df11] ver=2200, devnum=16, cfg=1, intf=0, alt=1, name="@Option Bytes  /0x1FFFC000/01*016 e", serial="386638683234"
+    Found DFU: [0483:df11] ver=2200, devnum=16, cfg=1, intf=0, alt=0, name="@Internal Flash  /0x08000000/04*016Kg,01*064Kg,07*128Kg", serial="386638683234"
+
 
 ## Find the firmware to use
 The bootloader can be found in the firmware directory.
@@ -40,3 +55,7 @@ Windwos
 Linux
     
     <dRonin root>/firmware/bl_AQ32.bin
+
+## Flash the bootloader onto the board
+
+dfu-util knows how to flash .dfu files without much help.  However with a .bin dfu-util needs to know where in the chip to start writing the bootloader.  

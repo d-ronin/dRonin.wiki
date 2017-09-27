@@ -22,7 +22,8 @@ I run Ubuntu so to install it is a
 ## Place board in Firmware Update mode
 In order to place the board into firmware update mode you need to power up the board with the BOOT0 pin tied to a 3.3v pin.  The BOOT0 pin is the pin that is closest to the USB jack and closest to the edge of the board.  The 3.3v pin is closest to the USB jack on the inside row of the pin header.  On the schematic, BOOT0 is JP1-1 pin 8 and 3.3v is JP1-2 pin 8.  You will know if you have the board in Firmware Update mode if only the blue led by the USB port is lit and none of the others are.
 
-![](http://aeroquad.com/wiki_asset.php?do=serve&pid=2174&d=1424381606)
+
+![](https://imgoat.com/uploads/7c6a1e7ce5/46185.png)
 ![](http://aeroquad.com/wiki_asset.php?pid=2191&x=640)
 
 ## Test to be sure dfu-util can see the board

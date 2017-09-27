@@ -27,7 +27,7 @@ In order to place the board into firmware update mode you need to power up the b
 
 ## Test to be sure dfu-util can see the board
 
-    user@host:~$ dfu-util -l
+    user@hostname:~$ dfu-util -l
 
 You should see something like this
     

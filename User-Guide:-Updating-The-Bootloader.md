@@ -43,17 +43,18 @@ You can either :
 * install dfu-util using the dRonin toolchain with the command `make dfuutil_install`, 
 * OR using your package manager (e.g. `apt-get install dfu-util` on Ubuntu or `brew install dfu-util` on Mac) 
 * OR a copy of [dfu-util.exe](http://dfu-util.sourceforge.net/releases/)
-Addtionally you will need a bootloader bin for your flight controller. This will be named `bl_<target>.bin` and should be included in the firmware subdirectory.
+
+Grab the bootloader provided in the package `bl_<target>.bin` . If you're working in windows, in the installation folder of dRonin, you'll find a subdirectory called firmware, with the above mentioned file. In Linux (Debian install): `/usr/local/dRonin/firmware/bl_<target>.bin` .  In macOS (installed): `/Applications/dRonin\ GCS.app/Contents/Resources/firmware/bl_<target>.bin` .
 
 The command to flash the bootloader is:
 ```
-dfu-util.exe -d 0483:df11 -c 1 -i 0 -a 0 -s 0x08000000 -D bl_<target>.bin
+dfu-util -d 0483:df11 -c 1 -i 0 -a 0 -s 0x08000000 -D bl_<target>.bin
 ```
 You can check that the bootloader was successfully written by unplugging and replugging the USB cable. The blue LED should begin [slowly pulsing](https://vimeo.com/57937558). This means that the bootloader is running, but that there is no valid autopilot firmware. Advance to the next step to [[OnlineHelp: Uploader Plugin]].
 
 # Advanced technique : F1/F3/F4 Boards manual upgrade using Windows using ST-Link Utility
 
-Grab the bootloader provided in the package _bl_xxxxxxx.bin_. If you're working in windows, in the installation folder of dRonin, you'll find a subdirectory called firmware, with the above mentioned file.
+Addtionally you will need a bootloader bin for your flight controller. This will be named `bl_<target>.bin` and should be included in the firmware subdirectory.
 
 ## Using USB connector (F3/F4 board only)
 * Install the ST-Link Utility from here [STM32 ST-LINK utility](http://www.st.com/web/en/catalog/tools/PF258168)

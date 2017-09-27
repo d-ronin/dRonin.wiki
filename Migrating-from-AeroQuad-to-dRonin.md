@@ -1,6 +1,3 @@
-# NOTE:  This page is a work in progress under active editing.  Nothing here is true! (yet).....
-
-
 Before you can use an AeroQuad32 board with dRonin you must first flash a new bootloader onto the board.  The AQ32 v2 board uses an STM32F407 microcontroller which supports USB DFU (USB Device Firmware Updater).  This is nice because you do not need any specialized hardware in order to flash new firmware onto the microconroller.  All you need is a USB cable.  The basic steps are:
 - install dfu-util for your OS/Distribution
 - put the AQ32 board into Firmware Update mode

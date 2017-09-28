@@ -4,7 +4,7 @@ dRonin supports many different flight controller boards. Which one you choose de
 
 ### Full Support
 
-- [AeroQuad32](http://aeroquad.com/showwiki.php?title=AeroQuad32-Flight-Control-Board-v2)
+- [[AeroQuad32|Migrating from AeroQuad to dRonin]]
 - [BrainFPV](http://brainfpv.com/)
 - [BrainFPV RE1](http://brainfpv.com/) (no nav sensors on board)
 - [DTFAir DTFc](http://www.dtfuhf.com/) (no nav sensors on board)  Also Colibri Race / TBS PowerCube.

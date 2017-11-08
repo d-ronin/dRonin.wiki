@@ -37,7 +37,7 @@ A small amount of pitch/roll is normal (less than 1 degree) and can be trimmed o
 
 #### 3/ Autotrim?
 
-See [[Level trimming]]
+See [[Level triming]]
 
 #### 4/ How is a backup of settings created?
 Option1: in GCS, do File>Export UAV settings

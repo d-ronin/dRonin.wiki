@@ -3,7 +3,7 @@ On the input configuration page:
 
 You can select which behaviour the different flight mode trigger, and use this to change modes while flying. The level of assistance can be summarized as follows:
  
-**Leveling > Horizon > Weak Leveling > Acrodyne > Acro > Acro+ > None**
+**Leveling > Horizon > Weak Leveling > Acro > Acrodyne > Acro+ > None (manual)**
 
 ## Flight Modes
 
@@ -13,7 +13,9 @@ This means the fairly typical thing for what Acro mode is called. The roll and p
 
 ### Acrodyne
 
-Acro with a bit of help...
+Acro with a bit of help... 
+
+Abstract from the forum: "The idea with AcroDyne is that you can configure your maximum rates, but when you're at/near full stick deflection that you can dynamically accelerate beyond your maximum rates. It's a more controlled version of Acro+ (that makes more sense from a controls perspective and is also a fair bit more locked in)." [Forum Discussion](https://forum.dronin.org/forum/d/171-testing-of-acrodyne)
 
 ### AcroPlus (Acro+)
 

@@ -1,4 +1,4 @@
-The android application can be downloaded from the [release page](https://github.com/d-ronin/dronin/releases) and can provide a useful way of monitoring and tweaking your board in the field.
+The android application can be downloaded from the [Google Play](https://play.google.com/store/apps/details?id=org.dronin.androidgcs) and can provide a useful way of monitoring and tweaking your board in the field.
 
 # Connection options
 

@@ -1,27 +1,18 @@
+
+This is an additional list of FAQ, have you reviewed the [User Documentation](http://dronin.org/docs/other/frequently-asked-questions/) first?
+
 ## Initial setup
 
 #### 1/ Need to upgrade from Betaflight?
 Please, give a look at [[User Guide: Updating The Bootloader]], do not forget to re-map [motor layout](https://dronin.readme.io/docs/using-naze32#baseflight--cleanflight-motor-ordering-conventions) once done.
 
-#### 2/ New to dRonin?
-Give a look at [[Configuring your new board for basic flight]]. You'll get step by step instructions on how to upgrade dRonin.
-
-#### 3/ Having problems with the GCS on Windows with Intel graphics?  
+#### 2/ Having problems with the GCS on Windows with Intel graphics?  
 Look [here](https://github.com/d-ronin/dronin/wiki/Running-the-GCS-on-non-OpenGL-2.1-capable-systems)
 
-#### 4/ PPM, PWM, sBus, DSM?
+#### 3/ PPM, PWM, sBus, DSM?
 See [[User Guide: Connect Receiver]]
 
-#### 5/ I would like to connect a satellite receiver directly to my controller!
-You can use either the receiver port or flexi port. Note that most receivers need to be powered from 3.3V rather than 5V. In older software version only the flexi port supported satellite receiver binding, but recent versions can bind the receiver from either port.
-
-This nice tutorial from [infinity hobby](http://www.infinity-hobby-jp.com/article_info.php?articles_id=323&language=en) explains how to physically connect the satellite to the flexiport.
-
-Once the wiring is sorted out, start GCS with your controller connected. On the board tab, set the appropriate port (e.g. Flexi) to DSM. Save the settings and power cycle your controller. Go to the input tab, and select "DSM" and an appropriate "channel number" for each input.
-
-If you've not previously bound the satellite to your radio it's time to do so (see below)
-
-#### 6/ I can't get the satellite receiver into bind mode - how is this process supposed to work?
+#### 4/ I can't get the satellite receiver into bind mode - how is this process supposed to work?
 
 ** Binding from the flightcontroller is not so easy, better to bind the satellite with a regular receiver! Use as a guidelineThe the following procedure : ** [[User Guide: Spektrum Binding]]
 
@@ -43,18 +34,6 @@ See [[Level triming]]
 Option1: in GCS, do File>Export UAV settings
 Option2: make screenshots of each of the relevant configuration screens and the object browser tree (calibration values are stored in SensorSettings and TrimAnglesSettings)
 Option3: If settings are already lost, an old logfile might still have them. Connect to the logfile and proceed with Option1 or Option2.
-
-#### 5/ I've changed my propellers, what next?
-Just [[Autotune]] the flight controler.
-
-#### 6/ I've changed my batteries for bigger/lighter ones, what next?
-[[Autotune]] the flight controller.
-
-#### 7/ I've fited a Gopro on the aircraft, what next?
-[[Autotune]] the flight controller
-
-#### 8/ I've changed something else on the aircraft, what next?
-Once again: [[Autotune]] the flight controller! It is much more simple and easy than what it used to be in OpenPilot and Taulab. As of "Neat" version, autotune is even capable to tune wild quadcopter plagued with vibrations!
 
 ##  Advanced features
 

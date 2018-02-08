@@ -1,4 +1,5 @@
 
+### Identify pages that should migrate to [http://dronin.org/docs/](http://dronin.org/docs/)
 
 ### Create a good getting started guide for other types of aircrafts
 

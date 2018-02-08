@@ -19,6 +19,7 @@ The board comes with betaflight, in order to upgrade it to dRonin, please follow
 - In cleanflight/betaflight, the firmware to be used is **ef_revolution.hex** . It is located in dRonin Firmware subfolder 
 
 Please note:
-- that only the acro-version is compatible with dRonin, the Omnibus version with OSD, baro and mag sensors is not compatible. For that sort of price and features a genuine seppuku is a better choice.
-- With dRonin Artifice, one cannot connect to the FC through USB, when the FC is powered by battery
-- Avoid rotating the flight-controller. The usb plug should be at the back of the quad, unlike other boards that can be rotated so that the USB is facing the left side, this board is confused by such positioning.
+- This page does apply to the **acro-version** which is fully compatible with dRonin. 
+- As a general rule Omnibus and OmnibusSD (with OSD, baro and mag sensors, etc...) are subject to numerous hardware revisions, and as a consequence not always supported by DRonin. When buying such a board, one should check first that it was successfully tested by another pilot!
+- With dRonin Artifice, one cannot connect to the FC through USB, when the FC is powered by battery.
+- Avoid rotating the flight-controller. The usb plug should be at the back of the quad. If the board has to be rotated, please specify level position "manually" and do not rely on the automatic level detection.

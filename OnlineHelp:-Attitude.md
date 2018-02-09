@@ -1,6 +1,6 @@
 These steps are used to help calibrate your system. I typically perform them via USB since they get a lot of data, but they can be performed via radio link too.
 
-![Configuration ScreenShot](http://raemin.free.fr/dRonin/OnlineHelpAttitude1.PNG)
+![ConfigurationScreenShot](https://i62.servimg.com/u/f62/12/35/05/80/online10.png)
 
 # Six point calibration
 

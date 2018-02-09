@@ -19,7 +19,7 @@ GCS:
 AndroidGCS:
 
 initiate a "CommonPeripheral:" category with supported OSDs (PlayUAVOSD, MinimOSD
-,MWOSD), GPSs, DataLogers (openLog, OpenLagger, etc...)
+,MWOSD), GPSs, DataLogers (openLog, OpenLager, etc...)
 
 ### Update the Online Help
 

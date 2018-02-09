@@ -5,7 +5,7 @@ The Modules view helps you to enable and configure special features in dRonin.
 
 - [[Misc|OnlineHelp:-Modules-Misc]]
 - [[Battery|OnlineHelp:-Modules-Battery]]
-- GPS
+- [[GPS|OnlineHelp:-GPS]]
 - Logging
 - Anunciator
 - RGBLeds

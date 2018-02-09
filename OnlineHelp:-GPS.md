@@ -1,4 +1,4 @@
-These steps assume you have already [Configured your UBX GPS](Ublox-GPS-Configuration-for-Tau-Labs-FC)
+These steps assume you have a compatible GPS... or Configured your UBX GPS as per the [TauLabs Instructions](https://github.com/TauLabs/TauLabs/wiki/Ublox-GPS-Configuration-for-Tau-Labs-FC)
 
 Enabling the GPS on a board is fairly straightforward. 
 

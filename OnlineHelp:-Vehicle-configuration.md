@@ -8,7 +8,7 @@ Once the proper aircraft type and subtype has been chosen, select the appropriat
 
 ## Custom Mix
 
-![Custom Vehicle Configuration](https://i62.servimg.com/u/f62/12/35/05/80/online22.png)
+![Custom Vehicle Configuration](https://i62.servimg.com/u/f62/12/35/05/80/online23.png)
 
 If the default Mixers do not suite your fram, you can switch the vehicle type to `Custom` (current mixer values are kept), and from then on you can define additional mixers.
 

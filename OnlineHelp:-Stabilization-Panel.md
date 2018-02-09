@@ -1,15 +1,18 @@
-![Stabilization Configuration](http://www.klick-punkte.info/download/TauLabs/Stabilization-Settings-Logo.png)
+![Stabilization Configuration](https://i62.servimg.com/u/f62/12/35/05/80/online16.png)
 
 Perhaps you start with this video:
 https://vimeo.com/25742413
 
-###Basic
-![Stabilization Configuration Basic](http://www.klick-punkte.info/download/TauLabs/Stabilization-Basic.png)
-See Advanced for explanations. But remember, the values are show factor 1000 of advanced settings
-###Advanced
-![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/Stabilization-Advanced.png)
+### Basic
+![Stabilization Configuration BasicA](https://i62.servimg.com/u/f62/12/35/05/80/online17.png)
+![Stabilization Configuration BasicB](https://i62.servimg.com/u/f62/12/35/05/80/online18.png)
 
-####Rate Stabilization Coefficients (Inner Loop)
+See Advanced for explanations. But remember, the values are show factor 1000 of advanced settings
+### Advanced
+![Stabilization Configuration AdvancedA](https://i62.servimg.com/u/f62/12/35/05/80/online19.png)
+![Stabilization Configuration AdvancedB](https://i62.servimg.com/u/f62/12/35/05/80/online20.png)
+
+#### Rate Stabilization Coefficients (Inner Loop)
 
 ![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/Rate_Pitch.png)**Pitch** ![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/Rate_Roll.png)**Roll**
 + Proportional: <BR>
@@ -25,7 +28,7 @@ You can usually go for higher values for Yaw factors.
 + Integral
 + Derivative
 
-####Attitude Stabilization Coefficients (Outer Loop)
+#### Attitude Stabilization Coefficients (Outer Loop)
 ![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/AttitudePitch.png)**Pitch** 
 ![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/AttitudeRoll.png)**Roll**
 ![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/AttitudeYaw.png)**Yaw**
@@ -44,12 +47,12 @@ Kd is used only in Rate mode, not Attitude mode.
 
 If you make these settings too high, your aircraft can get twitchy or even develop oscillations. If you make the settings too low, your aircraft will respond weakly to inputs and may be unstable. When you are setting the stabilization coefficients, a good approach is to start with conservative values (such as the default values) and then gradually increase them (being mindful that they can interact) to the highest levels that don't induce oscillations.
 
-####Stick Range and Limits
+#### Stick Range and Limits
 When you are tuning the stabilization coefficients in the previous section, you typically want to set them as high as possible without inducing oscillation. Then you control how aggressively your aircraft flies by setting Stick and Range Limits.
 
 **Full Stick Angle (deg)**: This setting controls how many degrees of movement a full-stick movement commands _in Attitude mode only_.<BR>
-The default value is 40 degrees on the latest firmware. You can increase this value for more aggressive flying.
-This setting has no effect in the other stabilization modes (Rate, Weak Leveling, and AxisLock–see the table above).
+The default value is 55/55/35 degrees on the latest firmware. You can increase this value for more aggressive flying.
+This setting has no effect in the other stabilization modes (Rate, Weak Leveling, and AxisLock, AcroDyne, Acro+).
 
 **Full Stick Rate (deg/s)**: This setting controls how many degrees per second a full-stick movement commands _in all modes except Attitude_. <BR>
 The default value is 150 degrees per second, but a higher value may be required for flips.
@@ -58,7 +61,7 @@ This setting has no effect in the Attitude mode.
 **Maximum rate in attitude mode (deg/s)**: This sets the maximum rotation rate on an axis. 
 For example, if you move the stick from one extreme to the other, this setting limits how fast the movement on that axis occurs. This term should not normally require changing, but may be useful for limiting rapid movement of aerial photography ships,or for increasing stick sensitivity in attitude mode on aircraft which utilize low PID values.
 
-###Expert
-![Stabilization Configuration Expert](http://www.klick-punkte.info/download/TauLabs/Stabilization-Expert.png)
+### Misc.
+![Stabilization Configuration Expert](https://i62.servimg.com/u/f62/12/35/05/80/online21.png)
 
 

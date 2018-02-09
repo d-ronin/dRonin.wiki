@@ -15,7 +15,7 @@
 Hardware|Voltage Pin|Current Pin|Voltage Factor mV/Volt|Current Factor mV/Amp
 --------|------|------|-----------------|--------------
 Seppuku | ADCO | ADC1 |todo             |n.a
-PikoBLX | ADCO | n.a  |todo             |n.a
+PikoBLX | ADC1 | n.a  |90,9091 mV/V     |n.a
 
 
 ## Separate sensor

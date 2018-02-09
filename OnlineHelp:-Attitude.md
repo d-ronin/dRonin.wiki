@@ -1,6 +1,6 @@
 These steps are used to help calibrate your system. I typically perform them via USB since they get a lot of data, but they can be performed via radio link too.
 
-![Configuration screenshot](images/config-attitude.png)
+![Configuration ScreenShot](http://raemin.free.fr/dRonin/OnlineHelpAttitude1.PNG)
 
 # Six point calibration
 

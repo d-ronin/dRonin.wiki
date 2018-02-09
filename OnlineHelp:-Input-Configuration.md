@@ -21,3 +21,6 @@ For each channel min frequency, max frequency and neutral must be defined.
 
 See [[Description of the different flight modes|Flightmode-Settings]]
 
+## Arming Settings
+
+By default, the flight controller is defined as "Always disarmed", as a consequence one must setup this tab in order to fire to engines. "Always armed" was removed for security reasons.

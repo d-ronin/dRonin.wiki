@@ -8,7 +8,17 @@
 1. Assing whichever pins are used for voltage and current
 1. Update the scales from the table below. Note the offset factors will probably be incorrect and need to be adjusted for your particular sensor and board.
 
-![Battery configuration](images/battery-configuration.png)
+![Battery configuration](https://i62.servimg.com/u/f62/12/35/05/80/online14.png)
+
+## PDBs & Flight Controllers with Built-in sensor
+
+Hardware|Voltage Pin|Current Pin|Voltage Factor mV/Volt|Current Factor mV/Amp
+--------|------|------|-----------------|--------------
+Seppuku | ADCO | ADC1 |todo             |n.a
+PikoBLX | ADCO | n.a  |todo             |n.a
+
+
+## Separate sensor
 
 Sensor|Voltage Factor mV/Volt|Voltage Offset V|Current Factor mV/Amp|Current Offset
 -------------------------|-------------|-------------|-------------|-------------

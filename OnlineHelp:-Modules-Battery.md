@@ -1,4 +1,4 @@
-**Most boards CANNOT tolerate more than 3.3V brought into them. Make sure you are using an appropriate sensor for your board, such as [this one](https://www.sparkfun.com/products/9028)**
+**Most boards CANNOT tolerate more than 3.3V brought into them.**  This apply both to the Current and VOLTAGE Pins! So do not connect directly your lipo pack to one of the ADC pin unless the board is specifically designed for this purpose. If the sensor does provide more voltage, you can make a simple [voltage divider](https://en.wikipedia.org/wiki/Voltage_divider) with two resistors. Flight controllers with built-in sensors do not have this issue obviously.
 
 **Some boards require you to enable the ADC pins. E.g. Sparky you must select an OutPort in the hardware page with ADC functionality. On Quanton select Receiver input "PPM and ADC" for example.**
 

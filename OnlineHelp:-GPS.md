@@ -1,22 +1,169 @@
-These steps assume you have a compatible GPS... or Configured your UBX GPS as per the [TauLabs Instructions](https://github.com/TauLabs/TauLabs/wiki/Ublox-GPS-Configuration-for-Tau-Labs-FC)
+# GPS
 
-Enabling the GPS on a board is fairly straightforward. 
+Two GPS protocols are supported. NMEA text and UBLOX binary.
 
- 1. Assign a port to the GPS on the hardware page. For example with [[Sparky]] you can assign it to the FlexiPort: 
-<br/>
-![Enable GPS on hardware](images/howto-enable-gps-hardware.png)
-<br/>
- 2. Enable the GPS module: 
-<br/>
-![Enable GPS module](images/howto-enable-gps-module.png)
-<br/>
- 3. If needed you can set the baudrate for the GPS under the Misc tab. The default is 57600.
- 4. Reboot
 
-Then check your system health panel. If it worked correctly you should at least see a red box for GPS:
+## Installation
 
-![GPS System Health](images/howto-enable-gps-systemhealth.png)
+1. Enable the GPS accessory from the hardware tab and reboot Flight Controller !<br>[enable GPS hardware](https://raw.githubusercontent.com/wiki/d-ronin/dRonin/images/howto-enable-gps-hardware.png)
+2. Connect GPS to one UART port of the flight controllet. For navigation purposes, only the GPS Tx port should be conected to the Rx port of the flight controller. If you plan on modifying GPS firmware or settings, you should also connect GPS-Rx to the Tx port of the Flight Controller (see `wiring diagram`).
+3. Set-up GPS from the Module Tab (see `GPS Configuration`)
+4. Save and Reboot
+5. Look at the health gadget, if the GPS is Red/Grey, then the flight controller cannot connect to the GPS. If it is "just" red, that's good news: it is receiving data, but no position fix, which is normal if your  inside a building.<br>![GPS HealthGadget](https://github.com/d-ronin/dRonin/wiki/images/howto-enable-gps-systemhealth.png)
 
-which indicates it is getting a valid stream of data from the GPS. Once you get a fix, then you should see it turn green. 
-* A gray box means the GPS module is not running. This can happen if either 1 or 2 above did not work. Please confirm you are using a matching software and firmware version and try these steps again.
-* A red "X" means that the GPS stream is not detected. This will most frequently happen because you are not using the UBX protocol _or_ the baudrate is not matched. Either way, you should check that you [configured your UBX GPS](Ublox-GPS-Configuration-for-Tau-Labs-FC)
+Wiring diagram:
+
+| FlightController | GPS     |
+| ---------------- | --------|
+| TX               | RX      |
+| RX               | TX      |
+| GND              | GND     |
+| 5v/3.3v          | 5v/3.3v |
+
+Be cautious about the voltage. Using 5v to power 3.3v GPS could cause damage. Do not try to feed GPS with the 3.3v output of the flight controller: most controller are only designed to feed a satellite, some GPS can max out the voltage converter of the flight controller.
+
+## GPS Configuration
+
+
+Set the `gps protocol` appropriately: MNEA (text based) or UBLOX (binary data)
+
+Refer to the seller of the GPS for supported `Serial baudrate`. Note that GPS packet loss has been observed at 115200,  try using 57600 if you experience this. If it all fails just use the GPS "default" baudrate (usually 9600) 
+
+When using UBLOX it is a good idea to use GPS `auto configure u-blox` so your FC gets the GPS messages it needs. As a bonus dRonin will scan the UART at all baudrates in order to access the GPS and will then configure the GPS so as to work at the speed you've specified in the drop-down list.
+
+If you are not using GPS auto configuration then ensure your GPS receiver sends out the correct messages at the right frequency.  See below for manual UBlox settings.
+
+ `Constellations`: GPS is the US based network of satellites, GLONASS is the Russian competitor. If you select both, depending on your GPS hardware it will either use both simultaneously or pick-up the best one. If you want to use other networks such as Gallileo or Beidu see below for manual UBlox settings.
+ 
+When using a UBLOX GPS the `SBAS` mode can be configured, the default is AUTO. If you use a regional specific setting you may achieve a faster GPS lock than using AUTO.
+
+| Meaning  | Region        |
+| -------- | ------------- |
+| AUTO     | Global        |
+| EGNOS    | Europe        |
+| WAAS     | North America |
+| MSAS     | Asia          |
+| GAGAN    | India         |
+
+
+
+## UBlox GPS manual configuration
+
+As mentioned previously: all the following steps are performed automatically if the autoconfig option is selected. If you attempt to perform a custom setup you are better off letting dRonin autoconfigure the GPS and modify the default setup in a subsequent attempt.
+
+You can connect to your GPS using an FTDI adapter (see tutorials on the net...), or use your FlightController as a passthrough.
+
+1. Open the hardware tab in dRonin.
+1. On the port that holds the GPS, select `ComBridge` instead of `GPS`.
+1. On the USBVCP port select `ComBridge`.
+1. Now a new comport will appear on your computer, this virtual port will forward all serial I/O to your u-blox GPS.
+1. Reboot the flight controller.
+1. Go to module tab, miscelaneous tab and select the Combridge baudrate. If the GPS was previously connected with ublox auto-config you should specify the same speed as the one used for autoconfig. If it does not work specify here the `GPS default baudrate`  (see GPS manufacturer doc, usually 9600bps)
+1. Use UBox U-Center (there is an evaluation licence) and connect your GPS to your computer (through the FC combridge).  
+
+in U-center, Select the appropriate comport (`Receiver` Menu > `Port` SubMenu)
+
+Select the baudrate (`Receiver` Menu > `Baudrate` SubMenu)
+
+Display the Packet Console (Press F6), so you can see what messages your receiver is sending to your computer.
+
+Display the View/Configation-View menu (Press Ctrl+F9).
+
+Navigate to `CFG`, Select `Revert to default configuration`, Click `Send`.
+
+At this point you might need to disconnect and reconnect at the default baudrate - probably 9600 baud (do not forget to update the Combridge baudrate in the module tab of the GCS)
+
+Navigate to `PRT` (Ports)
+
+Set `Target` to `1 - Uart 1`
+Set `Protocol In` to `0+1+2`
+Set `Protocol Out` to `0+1`
+Set `Buadrate` to `38400`, `57600`, `115200`
+Press `Send`
+
+This will immediatly "break" communication to the GPS. So `Disconnect` from u-center, update the GCS Combridge baudrate, reboot flight controller, get back to u-center Change baud rate to match, then `Connect`. 
+
+Click on `PRT` in the Configuration view again and inspect the packet console to make sure messages are being sent and acknowledged.
+
+Next, to ensure the FC doesn't waste time processing unneeded messages, click on `MSG` and enable the following on UART1 alone with a rate of 1. When changing message target and rates remember to click `Send` after changing each message.:
+
+    NAV-POSLLH
+    NAV-DOP
+    NAV-SOL
+    NAV-VELNED
+    NAV-TIMEUTC
+
+Enable the following on UART1 with a rate of 1 (or 5 to reduce bandwidth) and load on the FC.
+
+    NAV-SVINFO
+
+All other message types should be disabled.
+
+Next change the global update rate, click `Rate (Rates)` in the Configuration view.  Slow (old) GPS are 1000ms (1Hz), while (current) faster GPS are 100ms (10Hz). I your fast (chineese) GPS is unstable you can try 200ms.
+
+Set `Measurement period` to `100` ms, Set `Navigation rate` to `1`, Click `Send`.
+
+This will cause the GPS receive to send the require messages out 10 times a second.  If your GPS receiver cannot be set to use `100`ms try `200`ms (5hz) - this is less precise.
+
+Next change the mode, click `NAV5 (Navigation 5)` in the Configuration View.
+
+Set to `Dynamic Model` to `Portable` or `Airbone1G` and click `Send`.
+
+Next change the SBAS settings.  Click `SBAS (SBAS Settings)` in the Configuration View.
+
+Set `Subsystem` to `Enabled`.
+Set `PRN Codes` to `Auto-Scan`.
+Click `Send`.
+
+Finally, we need to save the configuration.
+
+Click `CFG` (Configuration) in the Configuration View.
+
+Select `Save current configuration` and click `Send`.
+
+## Ublox advanced setup
+
+Assuming you've previously connected the ublox GPS with the auto-configure option, just disable this option or it will ovveride your custom settings on next connect. Bear in mind that the autoconnect option has also configured the GPS baudrate, so use this baudrate for the combridge speed and also in u-center. 
+
+### ToDo Gallileo & SBAS
+
+If your devices comes with 3.01 firmware, or you flash it, then to enable Galileo, you need to assign some channels for Galileo; typically steal from some channels from a GNSS that you are unlikely to use (maybe QZSS, BeiDou in Western Europe). Save this in the default configuration. BN-880 & BN-180 can use upto 3 GNSS (plus SBAS) simultaneously. In u-center
+
+Click `GNSS`
+
+|GNSS|Cfg|Enable|Min|Max|Signal|
+|----|---|------|---|---|------|
+|GPS | X | X    | 8 | 16| L1CA |
+|SBAS| X | X    | 1 | 3 | L1CA |
+|Gali| X | X    | 4 | 8 | E1   |
+|Beid| X |      | 8 | 16| B1   |
+|IMES[ X |      | 0 | 8 | L1CA |
+|QZSS| X |      | 0 | 3 | L1CA |
+|GLON| X | X    | 8 | 14| L10F |
+
+
+Click `SBAS`, select EGNOS (for europe) in the PRNCode list
+
+### UBlox Navigation model
+
+From the UBlox documentation:
+
+* Pedestrian - Applications with low acceleration and speed, e.g. how a pedestrian would move. Low acceleration assumed. MAX Altitude [m]: 9000, MAX Velocity [m/s]: 30, MAX Vertical, Velocity [m/s]: 20, Sanity check type: Altitude and Velocity, Max Position Deviation: Small.
+* Portable - Applications with low acceleration, e.g. portable devices. Suitable for most situations. MAX Altitude [m]: 12000, MAX Velocity [m/s]: 310, MAX Vertical Velocity [m/s]: 50, Sanity check type: Altitude and Velocity, Max Position Deviation: Medium.
+* Airborne < 1G - Used for applications with a higher dynamic range and vertical acceleration than a passenger car. No 2D position fixes supported. MAX Altitude [m]: 50000, MAX Velocity [m/s]: 100, MAX Vertical Velocity [m/s]: 100, Sanity check type: Altitude, Max Position Deviation: Large
+
+## Hardware
+
+There are many GPS receivers available on the market, people have reported success with the following receivers:
+
+Ublox Neo-7M GPS with Compass and Pedestal Mount
+http://www.hobbyking.com/hobbyking/store/__55558__Ublox_Neo_7M_GPS_with_Compass_and_Pedestal_Mount.html
+
+RY825AI 18Hz UART USB interface GPS Glonass BeiDou QZSS antenna module flash
+http://www.ebay.com/itm/RY825AI-18Hz-UART-USB-interface-GPS-Glonass-BeiDou-QZSS-antenna-module-flash/181566850426
+
+Beitian BN-180 : good enough for home arrow but limited navigation capabilities given the small antenna.
+
+
+
+> Note : this documentation is derived from the Taulabs, CleanFlight and Inav help.

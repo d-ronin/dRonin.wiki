@@ -161,6 +161,11 @@ From the UBlox documentation:
 * Portable - Applications with low acceleration, e.g. portable devices. Suitable for most situations. MAX Altitude [m]: 12000, MAX Velocity [m/s]: 310, MAX Vertical Velocity [m/s]: 50, Sanity check type: Altitude and Velocity, Max Position Deviation: Medium.
 * Airborne < 1G - Used for applications with a higher dynamic range and vertical acceleration than a passenger car. No 2D position fixes supported. MAX Altitude [m]: 50000, MAX Velocity [m/s]: 100, MAX Vertical Velocity [m/s]: 100, Sanity check type: Altitude, Max Position Deviation: Large
 
+### Additional settings
+
+* Some power consumption profiles are defined, given the low consumption of the GPS, it can be worth disabling these power saving features
+* AssistNow is a feature that allows faster. This feature relies on third party webservers, but some GPS do have an  "Autonomous"  mode, and locally store some satellite details. The data collected is only valid for a few hours as a given satellite is not likely to remain "in view" for more than 3hours. 
+
 ## Hardware
 
 There are many GPS receivers available on the market, people have reported success with the following receivers:

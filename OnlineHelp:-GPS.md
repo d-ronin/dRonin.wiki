@@ -1,11 +1,9 @@
-# GPS
-
 Two GPS protocols are supported. NMEA text and UBLOX binary.
 
 
 ## Installation
 
-1. Enable the GPS accessory from the hardware tab and reboot Flight Controller !<br>[enable GPS hardware](https://raw.githubusercontent.com/wiki/d-ronin/dRonin/images/howto-enable-gps-hardware.png)
+1. Enable the GPS accessory from the hardware tab and reboot Flight Controller<br> ![enable GPS hardware](https://raw.githubusercontent.com/wiki/d-ronin/dRonin/images/howto-enable-gps-hardware.png)
 2. Connect GPS to one UART port of the flight controllet. For navigation purposes, only the GPS Tx port should be conected to the Rx port of the flight controller. If you plan on modifying GPS firmware or settings, you should also connect GPS-Rx to the Tx port of the Flight Controller (see `wiring diagram`).
 3. Set-up GPS from the Module Tab (see `GPS Configuration`)
 4. Save and Reboot
@@ -69,11 +67,11 @@ Display the Packet Console (Press F6), so you can see what messages your receive
 
 Display the View/Configation-View menu (Press Ctrl+F9).
 
-Navigate to `CFG`, Select `Revert to default configuration`, Click `Send`.
+**Navigate to `CFG`**, Select `Revert to default configuration`, Click `Send`. 
 
 At this point you might need to disconnect and reconnect at the default baudrate - probably 9600 baud (do not forget to update the Combridge baudrate in the module tab of the GCS)
 
-Navigate to `PRT` (Ports)
+**Navigate to `PRT`** (Ports)
 
 Set `Target` to `1 - Uart 1`
 Set `Protocol In` to `0+1+2`
@@ -83,9 +81,9 @@ Press `Send`
 
 This will immediatly "break" communication to the GPS. So `Disconnect` from u-center, update the GCS Combridge baudrate, reboot flight controller, get back to u-center Change baud rate to match, then `Connect`. 
 
-Click on `PRT` in the Configuration view again and inspect the packet console to make sure messages are being sent and acknowledged.
+**Navigate again to `PRT`** and inspect the packet console to make sure messages are being sent and acknowledged.
 
-Next, to ensure the FC doesn't waste time processing unneeded messages, click on `MSG` and enable the following on UART1 alone with a rate of 1. When changing message target and rates remember to click `Send` after changing each message.:
+**Navigate to `MSG`.** In order to ensure the FC doesn't waste time processing unneeded messages, enable the following on UART1 alone with a rate of 1. When changing message target and rates remember to click `Send` after changing each message:
 
     NAV-POSLLH
     NAV-DOP
@@ -93,33 +91,41 @@ Next, to ensure the FC doesn't waste time processing unneeded messages, click on
     NAV-VELNED
     NAV-TIMEUTC
 
+![GPS Msg](https://i62.servimg.com/u/f62/12/35/05/80/gpsmsg11.png)
+
 Enable the following on UART1 with a rate of 1 (or 5 to reduce bandwidth) and load on the FC.
 
     NAV-SVINFO
 
+![GPS Msg SVInfo](https://i62.servimg.com/u/f62/12/35/05/80/gpsmsg10.png)
+
 All other message types should be disabled.
 
-Next change the global update rate, click `Rate (Rates)` in the Configuration view.  Slow (old) GPS are 1000ms (1Hz), while (current) faster GPS are 100ms (10Hz). I your fast (chineese) GPS is unstable you can try 200ms.
+**Navigate to `Rate (Rates)`** and change the global update rate: slow (old) GPS are 1000ms (1Hz), while (current) faster GPS are 100ms (10Hz). I your fast (chineese) GPS is unstable you can try 200ms.
 
 Set `Measurement period` to `100` ms, Set `Navigation rate` to `1`, Click `Send`.
 
 This will cause the GPS receive to send the require messages out 10 times a second.  If your GPS receiver cannot be set to use `100`ms try `200`ms (5hz) - this is less precise.
+![GPS 10Hz Rate ](https://i62.servimg.com/u/f62/12/35/05/80/gpsrat10.png)
 
-Next change the mode, click `NAV5 (Navigation 5)` in the Configuration View.
+**Navigate to `NAV5 (Navigation 5)`** and Set the `Dynamic Model` to `Portable` or `Airbone1G` and click `Send`.
+![GPS Nav5](https://i62.servimg.com/u/f62/12/35/05/80/gpsnav10.png)
 
-Set to `Dynamic Model` to `Portable` or `Airbone1G` and click `Send`.
+**Navigate to `SBAS (SBAS Settings)`** 
 
-Next change the SBAS settings.  Click `SBAS (SBAS Settings)` in the Configuration View.
+    Set `Subsystem` to `Enabled`.
+    Set `PRN Codes` to `Auto-Scan` (on the screen shot we force the SBAS to the European network instead of autoscan).
+    Click `Send`.
 
-Set `Subsystem` to `Enabled`.
-Set `PRN Codes` to `Auto-Scan`.
-Click `Send`.
+![GPS Sbas](https://i62.servimg.com/u/f62/12/35/05/80/gpssba10.png)
 
-Finally, we need to save the configuration.
+**Finally save the configuration.**
 
-Click `CFG` (Configuration) in the Configuration View.
+    Click `CFG` (Configuration) in the Configuration View.
+    Select `Save current configuration` and click `Send`.
 
-Select `Save current configuration` and click `Send`.
+![GPS Cfg](https://i62.servimg.com/u/f62/12/35/05/80/gpscfg10.png)
+
 
 ## Ublox advanced setup
 
@@ -127,7 +133,7 @@ Assuming you've previously connected the ublox GPS with the auto-configure optio
 
 ### ToDo Gallileo & SBAS
 
-If your devices comes with 3.01 firmware, or you flash it, then to enable Galileo, you need to assign some channels for Galileo; typically steal from some channels from a GNSS that you are unlikely to use (maybe QZSS, BeiDou in Western Europe). Save this in the default configuration. BN-880 & BN-180 can use upto 3 GNSS (plus SBAS) simultaneously. In u-center
+If your devices comes with 3.01 firmware, you can assign some channels for Galileo; typically steal from some channels from a GNSS that you are unlikely to use (maybe QZSS, BeiDou in Western Europe). Save this in the default configuration. BN-880 & BN-180 can use upto 3 GNSS (plus SBAS) simultaneously. In u-center
 
 Click `GNSS`
 

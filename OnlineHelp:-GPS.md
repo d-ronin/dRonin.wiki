@@ -85,27 +85,29 @@ This will immediatly "break" communication to the GPS. So `Disconnect` from u-ce
 
 **Navigate to `MSG`.** In order to ensure the FC doesn't waste time processing unneeded messages, enable the following on UART1 alone with a rate of 1. When changing message target and rates remember to click `Send` after changing each message:
 
-    NAV-POSLLH
-    NAV-DOP
+    NAV-POSLLH (coordinates)
+    NAV-VELNED (velocity)
+    NAV-DOP (dilution of precision)
     NAV-SOL
-    NAV-VELNED
-    NAV-TIMEUTC
+
 
 ![GPS Msg](https://i62.servimg.com/u/f62/12/35/05/80/gpsmsg11.png)
 
-Enable the following on UART1 with a rate of 1 (or 5 to reduce bandwidth) and load on the FC.
+Enable the following on UART1 with a rate of 1 (or 5/10 to reduce bandwidth) and load on the FC. 
 
-    NAV-SVINFO
+    NAV-SVINFO (Satellite list: this is a big message, so no need to update at 10hz!)
+    NAV-TIMEUTC (time)
+    NAV-STATUS (Receiver Navigation Status: Fixtype, etc...)
+
+As previously mentioned if you're using a 10hz GPS, updating the satellite lists at 10hz is big hit on the bandwith (above all if your baudrate is below 56k). In this case it is a good approach to update satellites, time and status 5 or 10 time less than the coordinates of the GPS.
 
 ![GPS Msg SVInfo](https://i62.servimg.com/u/f62/12/35/05/80/gpsmsg10.png)
 
 All other message types should be disabled.
 
-**Navigate to `Rate (Rates)`** and change the global update rate: slow (old) GPS are 1000ms (1Hz), while (current) faster GPS are 100ms (10Hz). I your fast (chineese) GPS is unstable you can try 200ms.
+**Navigate to `Rate (Rates)`** and change the global update rate: slow (old) GPS are 1000ms (1Hz), while (current) faster GPS are 100ms (10Hz). Set `Measurement period` to `100` ms, Set `Navigation rate` to `1`, Click `Send`.
 
-Set `Measurement period` to `100` ms, Set `Navigation rate` to `1`, Click `Send`.
-
-This will cause the GPS receive to send the require messages out 10 times a second.  If your GPS receiver cannot be set to use `100`ms try `200`ms (5hz) - this is less precise.
+This will cause the GPS receive to send the require messages out 10 times a second.  If your (Chinese) GPS receiver cannot be set to use `100`ms try `200`ms (5hz) - this is less precise.
 ![GPS 10Hz Rate ](https://i62.servimg.com/u/f62/12/35/05/80/gpsrat10.png)
 
 **Navigate to `NAV5 (Navigation 5)`** and Set the `Dynamic Model` to `Portable` or `Airbone1G` and click `Send`.

@@ -131,7 +131,7 @@ This will cause the GPS receive to send the require messages out 10 times a seco
 
 Assuming you've previously connected the ublox GPS with the auto-configure option, just disable this option or it will ovveride your custom settings on next connect. Bear in mind that the autoconnect option has also configured the GPS baudrate, so use this baudrate for the combridge speed and also in u-center. 
 
-### ToDo Gallileo & SBAS
+### Gallileo & SBAS
 
 If your devices comes with 3.01 firmware, you can assign some channels for Galileo; typically steal from some channels from a GNSS that you are unlikely to use (maybe QZSS, BeiDou in Western Europe). Save this in the default configuration. BN-880 & BN-180 can use upto 3 GNSS (plus SBAS) simultaneously. In u-center
 
@@ -147,8 +147,9 @@ Click `GNSS`
 |QZSS| X |      | 0 | 3 | L1CA |
 |GLON| X | X    | 8 | 14| L10F |
 
-
 Click `SBAS`, select EGNOS (for europe) in the PRNCode list
+
+Note that recommended **maximum navigation rate supported is 5 Hz for standard multi-GNSS** operation (GPS + SBAS + GLONASS + QZSS) and 10 Hz for single GNSS operation. 
 
 ### UBlox Navigation model
 

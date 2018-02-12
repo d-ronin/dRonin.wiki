@@ -1,5 +1,20 @@
 # dRonin releases
 
+## Release-20180212 ("Wired")
+
+### Vital statistics
+
+* Release page: https://github.com/d-ronin/dRonin/releases/tag/Release-20180212
+* Githash: b12f6e9a0ace09380a75851a70078773b0c9671c / Release-20180212
+* Jenkins build: http://jar.lyle.org:8080/job/dronin/1623/
+* Issues: https://github.com/d-ronin/dRonin/milestone/7?closed=1
+
+### Postmortem facts and opinions
+
+* Screwed up androidGCS despite checklist improvement.
+* USB bug still lingers.
+* The cycle dragged in the middle because core developers had lots of other things to do.  Eventually kicked this one out the door so high-risk, high-value work could proceed.
+
 ## Release-20170717 ("Neat")
 
 ### Vital statistics

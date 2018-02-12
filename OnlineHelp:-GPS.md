@@ -47,9 +47,9 @@ When using a UBLOX GPS the `SBAS` mode can be configured, the default is AUTO. I
 
 ## UBlox GPS manual configuration
 
-As mentioned previously: all the following steps are performed automatically if the autoconfig option is selected. If you attempt to perform a custom setup you are better off letting dRonin autoconfigure the GPS and modify the default setup in a subsequent attempt.
+As mentioned previously: all the following steps are performed automatically if the autoconfig option is selected. If you attempt to perform a custom setup you are better off letting dRonin autoconfigure the GPS and modify the default setup in a subsequent attempt. Please note that the auto-config is not written in the GPS ROM memory, so in order to keep these settings, do not power off the GPS (i.e do not power off your flight controller), instead use the reboot button from the GCS hardware tab.
 
-You can connect to your GPS using an FTDI adapter (see tutorials on the net...), or use your FlightController as a passthrough.
+You can connect to your GPS using an FTDI adapter (see tutorials on the net...), or use your FlightController as a pass-through.
 
 1. Open the hardware tab in dRonin.
 1. On the port that holds the GPS, select `ComBridge` instead of `GPS`.
@@ -57,7 +57,7 @@ You can connect to your GPS using an FTDI adapter (see tutorials on the net...),
 1. Now a new comport will appear on your computer, this virtual port will forward all serial I/O to your u-blox GPS.
 1. Reboot the flight controller.
 1. Go to module tab, miscelaneous tab and select the Combridge baudrate. If the GPS was previously connected with ublox auto-config you should specify the same speed as the one used for autoconfig. If it does not work specify here the `GPS default baudrate`  (see GPS manufacturer doc, usually 9600bps)
-1. Use UBox U-Center (there is an evaluation licence) and connect your GPS to your computer (through the FC combridge).  
+1. Use UBox U-Center (there is an evaluation licence) and connect to the GPS (through the FC combridge).  
 
 in U-center, Select the appropriate comport (`Receiver` Menu > `Port` SubMenu)
 

@@ -180,6 +180,6 @@ http://www.ebay.com/itm/RY825AI-18Hz-UART-USB-interface-GPS-Glonass-BeiDou-QZSS-
 
 Beitian BN-180 : good enough for home arrow but limited navigation capabilities given the small antenna.
 
-
+[[Recommendation for choosing the GPS GNSS element]]
 
 > Note : this documentation is derived from the Taulabs, CleanFlight and Inav help.

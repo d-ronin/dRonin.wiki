@@ -22,12 +22,11 @@ Be cautious about the voltage. Using 5v to power 3.3v GPS could cause damage. Do
 
 ## GPS Configuration
 
-
 Set the `gps protocol` appropriately: MNEA (text based) or UBLOX (binary data)
 
 Refer to the seller of the GPS for supported `Serial baudrate`. Note that GPS packet loss has been observed at 115200,  try using 57600 if you experience this. If it all fails just use the GPS "default" baudrate (usually 9600) 
 
-When using UBLOX it is a good idea to use GPS `auto configure u-blox` so your FC gets the GPS messages it needs. As a bonus dRonin will scan the UART at all baudrates in order to access the GPS and will then configure the GPS so as to work at the speed you've specified in the drop-down list.
+When using UBLOX it is a good idea to use GPS `auto configure u-blox` so your FC gets the GPS messages it needs (no need to setup the GPS in u-center). As a bonus dRonin will scan the UART at all baudrates in order to access the GPS and will then configure the GPS so as to work at the speed you've specified in the drop-down list.
 
 If you are not using GPS auto configuration then ensure your GPS receiver sends out the correct messages at the right frequency.  See below for manual UBlox settings.
 
@@ -43,11 +42,14 @@ When using a UBLOX GPS the `SBAS` mode can be configured, the default is AUTO. I
 | MSAS     | Asia          |
 | GAGAN    | India         |
 
+Bear in mind that the autoconfiguration is not stored in the GPS ROM. Roughly speaking, dRonin will autoconfigure the GPS on each reboot and the GPS will loose these settings after a power cycle.
 
 
 ## UBlox GPS manual configuration
 
-As mentioned previously: all the following steps are performed automatically if the autoconfig option is selected. If you attempt to perform a custom setup you are better off letting dRonin autoconfigure the GPS and modify the default setup in a subsequent attempt. Please note that the auto-config is not written in the GPS ROM memory, so in order to keep these settings, do not power off the GPS (i.e do not power off your flight controller), instead use the reboot button from the GCS hardware tab.
+First bear in mind that not all GPS are made equals: some do store settings in non volatile memory while others do only keep settings until the battery backup is depleted (max 15days). With battery backup custom settings can be easily lost unless the GPS is powered on a regular basis. If you experience loss of settings, your only solution is to let dRonin auto-configure the GPS with the default settings (on each flight controller startup).
+
+All the following steps are performed automatically if the ublox-autoconfig option is selected. If you attempt to perform a custom setup you are better off letting dRonin autoconfigure the GPS and modify the default setup in a subsequent attempt. Given that the auto-config is not written in the GPS ROM memory, so in order to keep these settings, do not power off the GPS (i.e do not power off your flight controller), instead use the reboot button from the GCS hardware tab.
 
 You can connect to your GPS using an FTDI adapter (see tutorials on the net...), or use your FlightController as a pass-through.
 

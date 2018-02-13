@@ -21,6 +21,7 @@ wired main release:
 * Mac OS X artifacts were invalid (?)
 * Showstopper bug with arming resulted from last-minute corner arming change.
 * I think the bug with the arming was highly avoidable--- it was ill-advised to make and pressure-through a risky change at the last minute, and if it was going to happen there should have been more validation of adjacent functionality.  The Mac OS X one happening on the release artifacts was less-so, as the intermittent issue wasn't known.  Still, artifacts should always get verified.
+    - Perhaps stderr should be filtered to different file so changes in (error) build output are more noticeable? And ideally fix as much stderr spam as we can to further help this. Might have a chance of warning us about these kinds of things earlier, cause still unknown at this point though so may not have helped at all.
 * Not having shipped in a long time (rusty), and being desperate to ship because of other commitments, results in badness.
 * USB bug still lingers.
 * The cycle dragged in the middle because core developers had lots of other things to do.  Eventually kicked this one out the door so high-risk, high-value work could proceed.

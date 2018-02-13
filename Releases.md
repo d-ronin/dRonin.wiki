@@ -4,10 +4,16 @@
 
 ### Vital statistics
 
+wired faulty release (pulled):
 * Release page: https://github.com/d-ronin/dRonin/releases/tag/Release-20180212
 * Githash: b12f6e9a0ace09380a75851a70078773b0c9671c / Release-20180212
 * Jenkins build: http://jar.lyle.org:8080/job/dronin/1623/
 * Issues: https://github.com/d-ronin/dRonin/milestone/7?closed=1
+
+wired main release:
+* Release page: https://github.com/d-ronin/dRonin/releases/tag/Release-20180212.1
+* Githash: eb9413b080c526511a778a58a880ab35919572f0 / Release-20180212.1
+* Jenkins build: http://jar.lyle.org:8080/job/dronin/1626/
 
 ### Postmortem facts and opinions
 

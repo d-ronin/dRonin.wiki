@@ -12,6 +12,8 @@
 ### Postmortem facts and opinions
 
 * Screwed up androidGCS despite checklist improvement.
+* Mac OS X artifacts were invalid (?)
+* Showstopper bug with arming resulted from last-minute corner arming change.
 * USB bug still lingers.
 * The cycle dragged in the middle because core developers had lots of other things to do.  Eventually kicked this one out the door so high-risk, high-value work could proceed.
 

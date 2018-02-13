@@ -11,15 +11,17 @@ wired faulty release (pulled):
 * Issues: https://github.com/d-ronin/dRonin/milestone/7?closed=1
 
 wired main release:
-* Release page: https://github.com/d-ronin/dRonin/releases/tag/Release-20180212.1
-* Githash: eb9413b080c526511a778a58a880ab35919572f0 / Release-20180212.1
-* Jenkins build: http://jar.lyle.org:8080/job/dronin/1626/
+* Release page: https://github.com/d-ronin/dRonin/releases/tag/Release-20180212.2
+* Githash: 020e58fb5cda5c1dedf5ee81712de18fc81ecd32 / Release-20180212.2
+* Jenkins build: http://jar.lyle.org:8080/job/dronin/1629/
 
 ### Postmortem facts and opinions
 
 * Screwed up androidGCS despite checklist improvement.
 * Mac OS X artifacts were invalid (?)
 * Showstopper bug with arming resulted from last-minute corner arming change.
+* I think the bug with the arming was highly avoidable--- it was ill-advised to make and pressure-through a risky change at the last minute, and if it was going to happen there should have been more validation of adjacent functionality.  The Mac OS X one happening on the release artifacts was less-so, as the intermittent issue wasn't known.  Still, artifacts should always get verified.
+* Not having shipped in a long time (rusty), and being desperate to ship because of other commitments, results in badness.
 * USB bug still lingers.
 * The cycle dragged in the middle because core developers had lots of other things to do.  Eventually kicked this one out the door so high-risk, high-value work could proceed.
 

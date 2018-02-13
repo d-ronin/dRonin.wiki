@@ -1,4 +1,4 @@
-Two GPS protocols are supported. NMEA text and UBLOX binary.
+Two GPS protocols are supported. NMEA text and UBLOX binary. NMEA is less (memory) efficient and requires higher baud-rates.
 
 
 ## Installation
@@ -59,9 +59,9 @@ You can connect to your GPS using an FTDI adapter (see tutorials on the net...),
 1. Now a new comport will appear on your computer, this virtual port will forward all serial I/O to your u-blox GPS.
 1. Reboot the flight controller.
 1. Go to module tab, miscelaneous tab and select the Combridge baudrate. If the GPS was previously connected with ublox auto-config you should specify the same speed as the one used for autoconfig. If it does not work specify here the `GPS default baudrate`  (see GPS manufacturer doc, usually 9600bps)
-1. Use UBox U-Center (there is an evaluation licence) and connect to the GPS (through the FC combridge).  
+1. Use UBox U-Center (an evaluation licence is available for [download](https://www.u-blox.com/en/product/u-center-windows)) and connect to the GPS (through the FC combridge).  
 
-in U-center, Select the appropriate comport (`Receiver` Menu > `Port` SubMenu)
+in U-center, Select the appropriate comport (`Receiver` Menu > `Port` SubMenu)<br>![Ucenter Comport (abstract from OPwiki)](http://opwiki.readthedocs.io/en/latest/_images/Ucenter_comport.png)
 
 Select the baudrate (`Receiver` Menu > `Baudrate` SubMenu)
 
@@ -71,7 +71,7 @@ Display the View/Configation-View menu (Press Ctrl+F9).
 
 **Navigate to `CFG`**, Select `Revert to default configuration`, Click `Send`. 
 
-At this point you might need to disconnect and reconnect at the default baudrate - probably 9600 baud (do not forget to update the Combridge baudrate in the module tab of the GCS)
+![Revert GPS to Default (abstract from OPwiki)](http://opwiki.readthedocs.io/en/latest/_images/Ubx_cc3d_reset.png)<br>At this point you might need to disconnect and reconnect at the default baudrate - probably 9600 baud (do not forget to update the Combridge baudrate in the module tab of the GCS)
 
 **Navigate to `PRT`** (Ports)
 
@@ -182,4 +182,4 @@ Beitian BN-180 : good enough for home arrow but limited navigation capabilities 
 
 [[Recommendation for choosing the GPS GNSS element]]
 
-> Note : this documentation is derived from the Taulabs, CleanFlight and Inav help.
+> Note : this documentation is derived from the Taulabs, CleanFlight, OPWiki and Inav help.

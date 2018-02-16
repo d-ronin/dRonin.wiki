@@ -5,6 +5,7 @@ Hawkeye is an authorized manufacturer of Sparky2. His store is available here: h
 He also resells through these distributors:
  * **Directly in the US** http://www.multirotorsuperstore.com/controllers/controllers-by-firmware/taulabs.html
  * http://www.fpvmodel.com/taulabs-sparky2-0-flight-controller_g954.html
+ * https://hobbyking.com/en_us/taulabs-sparky-2-0-32bit-flight-controller.html
 
 <img src="images/sparky2-inarray.jpg" height=400 />
 
@@ -50,6 +51,8 @@ Bottom connectors:
 ## Using buffered PWM outputs
 
 These outputs can handle more current and can be used for directly controlling external LEDs (see [video here](https://vimeo.com/105504442)). These are mapped in software to PWM 7-10 and are available on the "LED" header on the back which is a 6 pin JST-SH header. They use an N-Channel FET so when the PWM pulse is high the FET is on and pulling the output towards ground. 
+
+_WARNING:_ Since dRonin version Quixote, PWM 7 and 8 _CANNOT be used together with PPM receivers_ as the Timer is shared. If the value of the channels is higher than 0, the PPM signal will not be decoded.
 
 Looking at the board as shown above, the pins are from left to right
 * Ground

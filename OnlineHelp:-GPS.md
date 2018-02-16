@@ -51,6 +51,8 @@ First bear in mind that not all GPS are made equals: some do store settings in n
 
 All the following steps are performed automatically if the ublox-autoconfig option is selected. If you attempt to perform a custom setup you are better off letting dRonin autoconfigure the GPS and modify the default setup in a subsequent attempt. As previously mentioned, the auto-config settings are not written in the GPS ROM memory. In order to keep these settings, do not power off the GPS (i.e do not power off your flight controller), instead use the reboot button from the GCS hardware tab.
 
+This being said, if you still want to setup the GPS manually in u-center, here is the detailed procedure:
+
 You can connect to your GPS using an FTDI adapter (see tutorials on the net...), or use your FlightController as a pass-through:
 
 1. Open the hardware tab in dRonin.
@@ -61,11 +63,11 @@ You can connect to your GPS using an FTDI adapter (see tutorials on the net...),
 1. Reboot the flight controller.
 1. Use UBox U-Center (an evaluation licence is available for [download](https://www.u-blox.com/en/product/u-center-windows)) and connect to the GPS (through the FC combridge).  
 
-in U-center, Select the appropriate comport (`Receiver` Menu > `Port` SubMenu)<br>![Ucenter Comport (abstract from OPwiki)](http://opwiki.readthedocs.io/en/latest/_images/Ucenter_comport.png)
+in U-center, the connexion baud-rate (`Receiver` Menu > `Baudrate` SubMenu).
 
-Select the baudrate (`Receiver` Menu > `Baudrate` SubMenu)
+Select the appropriate comport (`Receiver` Menu > `Port` SubMenu)<br>![Ucenter Comport (abstract from OPwiki)](http://opwiki.readthedocs.io/en/latest/_images/Ucenter_comport.png).
 
-Display the Packet Console (Press F6), so you can see what messages your receiver is sending to your computer.
+Display the Packet Console (Press F6), so you can see what messages your receiver is sending to your computer. If no text appears on the console, check your comport/baudrate configuration both in the GCS and u-center.
 
 Display the View/Configation-View menu (Press Ctrl+F9).
 
@@ -133,7 +135,7 @@ This will cause the GPS receive to send the require messages out 10(100ms)/5(200
 
 ## Ublox advanced setup
 
-Assuming you've previously connected the ublox GPS with the auto-configure option, just disable this option or it will override your custom settings on next connect. If the GPS module tab is not available you can de-activate auto-configure through the "system" tab. Bear in mind that the auto-configure option has also configured the GPS baudrate, so use this baud-rate for the combridge speed and also in u-center. 
+Assuming you've previously connected the u-blox GPS with the auto-configure option, just disable this option or it will override your custom settings on next connect. If the GPS module tab is not available you can de-activate auto-configure through the "system" tab. Bear in mind that the auto-configure option has also configured the GPS baudrate, so use this baud-rate for the combridge speed and also in u-center. 
 
 ### Gallileo & SBAS
 
@@ -153,31 +155,31 @@ In u-center, Click `GNSS`
 
 Click `SBAS`, select EGNOS (for europe) in the PRNCode list
 
-Note that recommended **maximum navigation rate supported is 5 Hz for standard multi-GNSS** operation (GPS + SBAS + GLONASS + QZSS) and 10 Hz for single GNSS operation. 
+Note that recommended **maximum navigation rate supported is 5 Hz for standard multi-GNSS** operation (GPS + SBAS + GLONASS + QZSS) and 10 Hz for single GNSS operation. This frequency drops down to 3hz with Gallileo.
 
 ### UBlox Navigation model
 
 From the UBlox documentation:
 
 * Pedestrian - Applications with low acceleration and speed, e.g. how a pedestrian would move. Low acceleration assumed. MAX Altitude [m]: 9000, MAX Velocity [m/s]: 30, MAX Vertical, Velocity [m/s]: 20, Sanity check type: Altitude and Velocity, Max Position Deviation: Small. **THIS IS NOT RECOMMENDED FOR FAST QUADs!**
-* Portable - Applications with low acceleration, e.g. portable devices. Suitable for most situations. MAX Altitude [m]: 12000, MAX Velocity [m/s]: 310, MAX Vertical Velocity [m/s]: 50, Sanity check type: Altitude and Velocity, Max Position Deviation: Medium.
-* Airborne < 1G - Used for applications with a higher dynamic range and vertical acceleration than a passenger car. No 2D position fixes supported. MAX Altitude [m]: 50000, MAX Velocity [m/s]: 100, MAX Vertical Velocity [m/s]: 100, Sanity check type: Altitude, Max Position Deviation: Large
+* Portable - Applications with low acceleration, e.g. portable devices. Suitable for most situations. MAX Altitude [m]: 12000, MAX Velocity [m/s]: 310, MAX Vertical Velocity [m/s]: 50, Sanity check type: Altitude and Velocity, Max Position Deviation: Medium. 
+* Airborne < 1G - Used for applications with a higher dynamic range and vertical acceleration than a passenger car. No 2D position fixes supported. MAX Altitude [m]: 50000, MAX Velocity [m/s]: 100, MAX Vertical Velocity [m/s]: 100, Sanity check type: Altitude, Max Position Deviation: Large. **RECOMMENDED FOR AUTONOMOUS NAVIGATION**
 
 ### Additional settings
 
 * Some power consumption profiles are defined, given the low consumption of the GPS, it can be worth disabling these power saving features
 * AssistNow is a feature that allows faster. This feature relies on third party webservers, but some GPS do have an  "Autonomous"  mode, and locally store some satellite details. The data collected is only valid for a few hours as a given satellite is not likely to remain "in view" for more than 3hours. 
-* If all you want is a home arrow (no navigation), you can set NAV5 to portable and accept 2D or 3D locks which is faster than 3D only.
+* If all you want is a home arrow (no autonomous navigation), you can set NAV5 to portable and accept 2D or 3D locks which is faster than 3D only. In this case select the portable navigation model as airborne xG models do discard 2D fix.
 
 ## Hardware
 
 There are many GPS receivers available on the market, people have reported success with the following receivers:
 
 * Genuine ublox GPS as sold by Drotek are specifically manufactured for UAV : these are usually twice as more expensive as chinese counterparts, but do come with an additional memory chip and a good battery, both of which are mandatory if you want to enable custom settings in u-center. 
-* Neo M8N : these are the recommended one. Clones do not have memory chip so settings are not stored permanently (better to let dRonin auto-configure on each reboot)
+* Neo M8N : these are the recommended one. Clones do not have memory chip so settings are not stored permanently (better to let dRonin auto-configure on each reboot). Bigger antenna is usually less troubles...
 * Beitian BN-180 : good enough for home arrow but limited navigation capabilities given the small antenna. No memory chip.
-* Ublox Neo-7M GPS with Compass and Pedestal Mount ( [hobbyking](http://www.hobbyking.com/hobbyking/store/__55558__Ublox_Neo_7M_GPS_with_Compass_and_Pedestal_Mount.html) ).
-* RY825AI 18Hz UART USB interface GPS Glonass BeiDou QZSS antenna module flash ( [eBay](http://www.ebay.com/itm/RY825AI-18Hz-UART-USB-interface-GPS-Glonass-BeiDou-QZSS-antenna-module-flash/181566850426) )
+* Ublox Neo-7M GPS with Compass and Pedestal Mount ( [hobbyking](http://www.hobbyking.com/hobbyking/store/__55558__Ublox_Neo_7M_GPS_with_Compass_and_Pedestal_Mount.html) ). This older GPS does work but fix is somewhat slower and it cannot work simultaneously on multiple satellites networks (will pickup GPS or GLONASS, whichever is better). 
+* RY825AI 18Hz UART USB interface GPS Glonass BeiDou QZSS antenna module flash ( [eBay](http://www.ebay.com/itm/RY825AI-18Hz-UART-USB-interface-GPS-Glonass-BeiDou-QZSS-antenna-module-flash/181566850426) ). This one does come with a compass and a baro: this can be a good solution for "acro" flight controllers (as long as your flight controller has enough free UART).
 
 [[Recommendation for choosing the GPS GNSS element]]
 

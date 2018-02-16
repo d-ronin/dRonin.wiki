@@ -52,7 +52,7 @@ Bottom connectors:
 
 These outputs can handle more current and can be used for directly controlling external LEDs (see [video here](https://vimeo.com/105504442)). These are mapped in software to PWM 7-10 and are available on the "LED" header on the back which is a 6 pin JST-SH header. They use an N-Channel FET so when the PWM pulse is high the FET is on and pulling the output towards ground. 
 
-**NOTE:** Since dRonin version Quixote, PWM 7 and 8 **CANNOT be used together with PPM receivers** as the Timer is shared. If the value of the channels is higher than 0, the PPM signal will not be decoded.
+**NOTE:** Since dRonin version Quixote, PWM 7 and 8 **CANNOT be used together with PPM receivers** as the Timer is shared. If the min, max or output of these channels is higher than 0, the PPM signal will not be decoded as if there is no receiver present.
 
 Looking at the board as shown above, the pins are from left to right
 * Ground

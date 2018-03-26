@@ -90,9 +90,13 @@ dRonin will aim for a target attitude. This target is defined by the manual cont
 E.g. on a multirotor, in "attitude mode", the angle of the elevation/aileron sticks directly determines the set point for the pitch and the roll axis of the multirotor. If you let go and return the stick to a neutral position the multirotor would level and drift to a halt in hover.
 
 ### AxisLock: 
-dRonin will try to keep the total amount of rotation on the selected axis on 0 when the stick is not touched. When dRonin detects 5 degrees of rotation, it will try and undo that. Axis lock essentially grabs the current position of the axis when you let go of the stick and tries to stay there.
+This feels similar to rate mode but can provide a more locked-in feeling. Axis lock essentially grabs the current position of the axis when you let go of the stick and tries to stay there.
 
-This feels similar to rate mode but can provide a more locked in feeling.
+MaxAxisLockRate is what decides whether you're in axislock or not, based on stick input. So you need to stick under this rate for the lock to be active. Default value is 3%, i.e lock active when stick is not touched. 
+
+MaxAxisLock is the maximum deviation it will integrate and try to get rid of. In other words this is the maximum correction applied for the lock. Default value is 15°.
+
+One may raise MaxAxisLockRate up to 10-15% and reduce MaxAxisLock down to 5-10% in order to have assistance on a wider stick bandwidth while reducing the "sluggish" feeling of the lock.
 
 ### WeakLeveling: 
 Weak leveling is basically rate mode with a slow component to make the attitude go towards zero. In weak leveling your aircraft slowly drifts back to level - sort of rate mode with an assist. Note that it's not recommended for yaw because it basically will turn your nose facing forward again.

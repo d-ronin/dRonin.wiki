@@ -1,5 +1,43 @@
 # dRonin releases
 
+## Release-201805xx ("Inconceivable")
+
+### Changelog (draft)
+- Removed FrSky PWM RSSI
+- POSIX simulator renamed from `sim` to `flightd`
+- Support for various sensors and receiver protocols added to flightd
+- UAVTalk protocol improvements (incl. better compatibility with LibrePilot)
+- Default battery voltage ADC ratio changed from 15.7:1 (Attopilot etc.), to 11:1 (MultiWii/Naze32 and later derivatives)
+- Ability to specify thrust mode separately for each stabilization bank
+- Increased maximum yaw axis PID limits
+- Python API moved to Python 3 (Python 2 support is not a goal anymore)
+- Substantial improvements to Python API
+  - Now used to run flight scenarios on the simulator (flightd) in CI unit tests
+- Revolution: support for barometer on some "omnibus" type clones, support for a wider variety of clone boards
+- Improvements to control input smoothing/interpolation
+- Autotune now calculates a couple of extra things (hangtime and vertical autotune)
+- Manual buzzer now triggers actuator (motor) beeping as well
+- GCS warns when collective channel is configured on anything other than collective pitch helicopters
+- Telemetry (UAVTalk) protocol handling improvements on both ground and flight side
+- FrSky telemetry now uses detected battery cell count
+- __LQG (Linear Quadratic Gaussian) control as an alternative to PID__
+- Ability to limit the maximum speed commanded from individual motors (i.e. artificially limit KV)
+- __Major rearchitecture of radio telemetry__
+  - RFM22b "protocol" removed, OpenLRS protocol is now always used
+  - Substantial improvement to telemetry throughput
+  - Simultaneous telemetry and control is reliable
+  - Interoperable with OpenLRS-NG
+  - Easier binding from within GCS (new Radio tab on config widget), TauLink gadget and RFM bind wizard removed
+- __Flipover mode__
+  - Drives motors on one "edge" to flip the vehicle back upright
+  - "To configure, configure a quad with 3D output thrust, and a
+    stabilization bank with MANUAL/MANUAL/DISABLED/Flipover Mode Thrust
+    Reversed.  In this flight mode, hold the stick left, right, forward, or
+    back (or other directions, I guess ;) and apply a small pulse of
+    throttle to roll upright."
+- Numerous cleanups and bug fixes
+- Numerous build system and automated testing improvements
+
 ## Release-20180212 ("Wired")
 
 ### Vital statistics

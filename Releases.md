@@ -3,38 +3,38 @@
 ## Release-201805xx ("Inconceivable")
 
 ### Changelog (draft)
-- Removed FrSky PWM RSSI
-- POSIX simulator renamed from `sim` to `flightd`
-- Support for various sensors and receiver protocols added to flightd
-- UAVTalk protocol improvements (incl. better compatibility with LibrePilot)
-- Default battery voltage ADC ratio changed from 15.7:1 (Attopilot etc.), to 11:1 (MultiWii/Naze32 and later derivatives)
-- Ability to specify thrust mode separately for each stabilization bank
-- Increased maximum yaw axis PID limits
-- Python API moved to Python 3 (Python 2 support is not a goal anymore)
-- Substantial improvements to Python API
-  - Now used to run flight scenarios on the simulator (flightd) in CI unit tests
-- Revolution: support for barometer on some "omnibus" type clones, support for a wider variety of clone boards
-- Improvements to control input smoothing/interpolation
-- Autotune now calculates a couple of extra things (hangtime and vertical autotune)
-- Manual buzzer now triggers actuator (motor) beeping as well
-- GCS warns when collective channel is configured on anything other than collective pitch helicopters
-- Telemetry (UAVTalk) protocol handling improvements on both ground and flight side
-- FrSky telemetry now uses detected battery cell count
-- __LQG (Linear Quadratic Gaussian) control as an alternative to PID__
-- Ability to limit the maximum speed commanded from individual motors (i.e. artificially limit KV)
+- Core controls and functionality improvements:
+  - __LQG (Linear Quadratic Gaussian) control added as an alternative to PID__.  To use, autotune and then configure LQG or LQGLeveling flight modes.
+  - Increased maximum yaw axis PID limits, as some real crafts with small propellers were hitting them.
+  - Introduced ability to limit the maximum speed commanded from individual motors (i.e. artificially limit kV to run 4S motors on 6S)
+  - Ability added to specify thrust mode separately for each stabilization bank
+  - Improvements made to control input smoothing/interpolation
+  - Autotune now calculates hangtime and vertical / altitude hold control constants
+  - __Flipover mode__
+    - Drives motors on one "edge" to flip the vehicle back upright
+    - "To configure, configure a quad with 3D output thrust, and flight mode FlipReversed.  In this flight mode, hold the stick left, right, forward, or back (or other directions, I guess ;) and apply a small pulse of throttle to roll upright."
 - __Major rearchitecture of radio telemetry__
   - RFM22b "protocol" removed, OpenLRS protocol is now always used
   - Substantial improvement to telemetry throughput
   - Simultaneous telemetry and control is reliable
-  - Interoperable with OpenLRS-NG
+  - Inter-operable with OpenLRSNG
   - Easier binding from within GCS (new Radio tab on config widget), TauLink gadget and RFM bind wizard removed
-- __Flipover mode__
-  - Drives motors on one "edge" to flip the vehicle back upright
-  - "To configure, configure a quad with 3D output thrust, and a
-    stabilization bank with MANUAL/MANUAL/DISABLED/Flipover Mode Thrust
-    Reversed.  In this flight mode, hold the stick left, right, forward, or
-    back (or other directions, I guess ;) and apply a small pulse of
-    throttle to roll upright."
+- Target and hardware support:
+  - Revolution: support a wider variety of "OmnibusF4" clones, including barometer support.
+  - POSIX simulator renamed from `sim` to `flightd`
+  - Support for various sensors and receiver protocols added to flightd
+- Usability improvements:
+  - Default battery voltage ADC ratio changed from 15.7:1 (Attopilot etc.), to 11:1 (MultiWii/Naze32 and later derivatives)
+  - FrSky telemetry now uses detected battery cell count
+  - Manual buzzer now triggers actuator (motor) beeping as well
+  - GCS warns when collective channel is configured on anything other than collective pitch helicopters
+- Code organization and cleanup of deprecated items:
+  - Removed FrSky PWM RSSI
+  - Python API moved to Python 3 (Python 2 support is not a goal anymore)
+  - Substantial improvements to Python API
+  - API is now used to run flight scenarios on the simulator (flightd) in CI unit tests
+  - Telemetry (UAVTalk) protocol handling improvements on both ground and flight side, including greater consistency with LibrePilot protocol changes.
+
 - Numerous cleanups and bug fixes
 - Numerous build system and automated testing improvements
 

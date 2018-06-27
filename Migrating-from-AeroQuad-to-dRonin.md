@@ -1,5 +1,5 @@
 
-This page illustrates how to run dRonin on the Aeroquad32. For non dRonin-specific information, you used to be able to  check the AeroQuad32 [official page](http://aeroquad.com/showwiki.php?title=AeroQuad32-Flight-Control-Board-v2) but that site is no longer maintained. 
+This page illustrates how to run dRonin on the Aeroquad32. For non dRonin-specific information, you used to be able to  check the AeroQuad32 page but that site is no longer maintained. 
 
 Before you can use an AeroQuad32 board with dRonin you must first flash a new bootloader onto the board.  The AQ32 v2 board uses an STM32F407 microcontroller which supports USB DFU (USB Device Firmware Updater).  This is nice because you do not need any specialized hardware in order to flash new firmware onto the microconroller.  All you need is a USB cable.  The basic steps are:
 - install dfu-util for your OS/Distribution

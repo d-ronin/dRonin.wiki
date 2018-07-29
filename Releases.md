@@ -1,42 +1,17 @@
 # dRonin releases
 
-## Release-201805xx ("Inconceivable")
+## Release-20180729 ("Inconceivable")
 
-### Changelog (draft)
-- Core controls and functionality improvements:
-  - __LQG (Linear Quadratic Gaussian) control added as an alternative to PID__.  To use, autotune and then configure LQG or LQGLeveling flight modes.
-  - Increased maximum yaw axis PID limits, as some real crafts with small propellers were hitting them.
-  - Introduced ability to limit the maximum speed commanded from individual motors (i.e. artificially limit kV to run 4S motors on 6S)
-  - Ability added to specify thrust mode separately for each stabilization bank
-  - Improvements made to control input smoothing/interpolation
-  - Autotune now calculates hangtime and vertical / altitude hold control constants
-  - __Flipover mode__
-    - Drives motors on one "edge" to flip the vehicle back upright
-    - "To configure, configure a quad with 3D output thrust, and flight mode FlipReversed.  In this flight mode, hold the stick left, right, forward, or back (or other directions, I guess ;) and apply a small pulse of throttle to roll upright."
-- __Major rearchitecture of radio telemetry__
-  - RFM22b "protocol" removed, OpenLRS protocol is now always used
-  - Substantial improvement to telemetry throughput
-  - Simultaneous telemetry and control is reliable
-  - Inter-operable with OpenLRSNG
-  - Easier binding from within GCS (new Radio tab on config widget), TauLink gadget and RFM bind wizard removed
-- Target and hardware support:
-  - Revolution: support a wider variety of "OmnibusF4" clones, including barometer support.
-  - POSIX simulator renamed from `sim` to `flightd`
-  - Support for various sensors and receiver protocols added to flightd
-- Usability improvements:
-  - Default battery voltage ADC ratio changed from 15.7:1 (Attopilot etc.), to 11:1 (MultiWii/Naze32 and later derivatives)
-  - FrSky telemetry now uses detected battery cell count
-  - Manual buzzer now triggers actuator (motor) beeping as well
-  - GCS warns when collective channel is configured on anything other than collective pitch helicopters
-- Code organization and cleanup of deprecated items:
-  - Removed FrSky PWM RSSI
-  - Python API moved to Python 3 (Python 2 support is not a goal anymore)
-  - Substantial improvements to Python API
-  - API is now used to run flight scenarios on the simulator (flightd) in CI unit tests
-  - Telemetry (UAVTalk) protocol handling improvements on both ground and flight side, including greater consistency with LibrePilot protocol changes.
+### Vital statistics
 
-- Numerous cleanups and bug fixes
-- Numerous build system and automated testing improvements
+* Release page: https://github.com/d-ronin/dRonin/releases/tag/Release-20180729
+* Githash: 4df9abe5a7c52ce162c9f40821b075149050c032 / Release-20180729
+* Jenkins build: http://jar.lyle.org:8080/job/dronin/1866/
+* Issues: https://github.com/d-ronin/dRonin/milestone/8?closed=1
+
+### Postmortem facts and opinions:
+
+* We all got tied up with other things, and it was slow-going at the end.
 
 ## Release-20180212 ("Wired")
 

@@ -9,9 +9,12 @@ Instructions for the old module are provided at the bottom of this page (see 'Ou
 
 **Same tune after some software filtering:**
 
+(see [FAQ](https://dronin.org/docs/other/frequently-asked-questions/) on how to apply software filtering and physical dampening)
+
 ![Autotune dampened vibration](https://forum.dronin.org/forum/assets/files/2017-12-18/1513622282-0-funcopterautotunewithlowpassfilter.png)
 
 **Same tune after the proper filtering is applied;**
+
 
 ![Autotune Ok](https://forum.dronin.org/forum/assets/files/2017-12-19/1513704208-0-2017-12-19.png)
 

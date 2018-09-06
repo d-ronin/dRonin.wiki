@@ -1,5 +1,23 @@
 
+# This module is outdated !
+
+Instructions for the old module are provided at the bottom of this page (see 'Outdated Module Description'), but should you want to monitor vibrations, just perform an autotune and have a look at the graphs, it provides quite a good overview: no need to find the appropriate frequency, no need to isolate noise from motion, etc...
+
+**Here is a tune plagued with lots of vibrations:**
+
+![Autotune Recorded Vibrations](https://forum.dronin.org/forum/assets/files/2017-12-18/1513618201-0-funcopterautotune.jpeg)
+
+**Same tune after some software filtering:**
+
+![Autotune dampened vibration](https://forum.dronin.org/forum/assets/files/2017-12-18/1513622282-0-funcopterautotunewithlowpassfilter.png)
+
+**Same tune after the proper filtering is applied;**
+
+![Autotune Ok](https://forum.dronin.org/forum/assets/files/2017-12-19/1513704208-0-2017-12-19.png)
+
 > Source : https://groups.google.com/forum/#!topic/phoenixpilot/Ah5ZidTWSAk
+
+# Outdated module description
 
 You can test your vehicle's vibration in flight, and use that data to improve vibration dampening. You could use it on the test bench to detect if a particular motor is poorly balanced (although test-bed vibration response can be very different from in-flight vibration). 
 

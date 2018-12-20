@@ -5,8 +5,8 @@ To analyze log files collected from either internal flash or with telemetry usin
 The easiest solution is to download the windows binary version, as published by mlyle in the dRonin forum (http://jar.lyle.org/~mlyle/logview-20170306.zip for dRonin "Artifice"). Alternatively it's easy to install the official Python package.
 
 1. install [python](https://www.python.org/downloads/windows/)
-2. install dronin package: from the command prompt type `pip3 install dRonin[all]`
-3. The logviewer is under `C:\Program Files\\Python36\Scripts\dronin-logview.exe` on Windows. ( `36` being python version 3.6).  On Linux and Mac OS X, you can usually start it by typing `dronin-logview` at the command line.
+2. install dronin package: from the command prompt type `pip3 install dRonin[all]`  (`pip3.exe` can be found in `C:\Program Files\Python36\Scripts`, `36` being python version 3.6)
+3. The logviewer is under `C:\Program Files\\Python36\Scripts\dronin-logview.exe` on Windows.  On Linux and Mac OS X, you can usually start it by typing `dronin-logview` at the command line.
 4. Use file-open to open a logfile for viewing.
 5. To zoom, use the mousewheel.  It works best if you hold the mouse cursor over the time axis.
 

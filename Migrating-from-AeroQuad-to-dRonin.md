@@ -24,7 +24,7 @@ In order to place the board into firmware update mode you need to power up the b
 
 
 ![](https://imgoat.com/uploads/7c6a1e7ce5/46185.png)
-![](http://aeroquad.com/wiki_asset.php?pid=2191&x=640)
+
 
 ## Test to be sure dfu-util can see the board
 
@@ -87,4 +87,7 @@ Remove the jumper on the BOOT0 pin and power cycle the board.
 ## Launch dRonin and plug in the board
 Now you can use dRonin to flash the flight controller firmware onto the board.
 
+## More info (pinout, diagram, etc...)
+
+![PinOut](https://raw.githubusercontent.com/d-ronin/dronin-hw/master/aq32/v2/AQ32_v2_dRonin_pin_assignments.png)
 

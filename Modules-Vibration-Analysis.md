@@ -31,13 +31,11 @@ Note:
 
 1.  Enable the VibrationAnalysis module, click the red up arrow (tooltip: Save), and then reboot.
 2. After rebooting, turn VibrationAnalysis on
-3. Configure VibrationAnalysis->FFTWindowSize to 16, 64, or 256. Do not configure to 1024. 
-4. Configure the sample rate to the appropriate frequency. The frequency band you will be plotted is half the SampleRate frequency (don't blame me, this is the math). So for instance, at 20ms, that's 50Hz. Thus, if you are interested in frequencies around the motor speed, you will want to set the sample rate to 1/(2*motor_rpm * pi/180). So for a 10" blade which spins around 4800 rpm, you'd want about 5ms in order to best capture the motor vibrations. For a 2300kv quad on 3s at 25% throttle you'd want 4ms, and 3ms with a 4s lipo.
+3. Configure VibrationAnalysis->FFTWindowSize to 16, 64, or 256. FlyingF3 only has enough RAM free for 16 samples. Revolution/RM have enough RAM for 256 samples. The full 1024 samples requires 30ko of memory. GCS cannot handle that many objects anyway (64 samples or less).
+4. Configure the sample rate to the appropriate frequency. **The frequency band you will be plotted is half the SampleRate frequency** (don't blame me, this is the math). So for instance, at 20ms, that's 50Hz. Thus, if you are interested in frequencies around the motor speed, you will want to set the sample rate to 1/(2*motor_rpm * pi/180). So for a 10" blade which spins around 4800 rpm, you'd want about 5ms in order to best capture the motor vibrations. For a 2300kv quad on 3s at 25% throttle you'd want 4ms, and 3ms with a 4s lipo.
 5. Reboot.
 6. Change the VibrationAnalysisOutput metadata to FlightUpdatePeriodic = 1 
 7. Click the red up arrow and reboot. 
-
-Note that if you have a reset button in the board you have to redo step 6 & 7 every time the board is reset
 
 ![VibAnalysis System Brower](https://lh4.googleusercontent.com/-3PHknSAmJfc/UTCCc_l4-fI/AAAAAAAAAGE/xBW5pLpCwbw/s1600/Screen+Shot+2013-03-01+at+11.26.14+AM.png)
  

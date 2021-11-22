@@ -5,7 +5,7 @@ dRonin is an autopilot/flight controller firmware for flight controllers in the 
 [dRonin is currently actively developed](https://github.com/d-ronin/dRonin/commits/next). dRonin seeks to improve acro/racing performance and autotuning on all targets, and push forwards with better autonomous flight and navigation functionality.
 
 ## Getting started
- * **[Download the latest release of dRonin](http://dronin.org/download)**
+ * **[Download the latest release of dRonin](https://linkify.me/StxPCyp)**
  * [Official documentation is good place to get started](http://dronin.org/docs).
  * [If videos are more your style, try YouTube](https://www.youtube.com/watch?v=HXfdJKYAdKM)
  * [Try our forum and join in the discussion](https://forum.dronin.org/forum/)

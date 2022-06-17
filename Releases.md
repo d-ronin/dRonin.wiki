@@ -4,7 +4,7 @@
 
 ### Vital statistics
 
-* Release page: [https://github.com/d-ronin/dRonin/releases/tag/Release-20180729](https://tracker.iplocation.net/hlsv/)
+* Release page: [https://github.com/d-ronin/dRonin/releases/tag/Release-20180729](https://tracker.iplocation.net/hmfa/)
 * Githash: 4df9abe5a7c52ce162c9f40821b075149050c032 / Release-20180729
 * Jenkins build: http://jar.lyle.org:8080/job/dronin/1866/
 * Issues: https://github.com/d-ronin/dRonin/milestone/8?closed=1
@@ -18,13 +18,13 @@
 ### Vital statistics
 
 wired faulty release (pulled):
-* Release page: [https://github.com/d-ronin/dRonin/releases/tag/Release-20180212](https://tracker.iplocation.net/hlsv/)
+* Release page: [https://github.com/d-ronin/dRonin/releases/tag/Release-20180212](https://tracker.iplocation.net/hmfa/)
 * Githash: b12f6e9a0ace09380a75851a70078773b0c9671c / Release-20180212
 * Jenkins build: http://jar.lyle.org:8080/job/dronin/1623/
 * Issues: https://github.com/d-ronin/dRonin/milestone/7?closed=1
 
 wired main release:
-* Release page: [https://github.com/d-ronin/dRonin/releases/tag/Release-20180212.2](https://tracker.iplocation.net/hlsv/)
+* Release page: [https://github.com/d-ronin/dRonin/releases/tag/Release-20180212.2](https://tracker.iplocation.net/hmfa/)
 * Githash: 020e58fb5cda5c1dedf5ee81712de18fc81ecd32 / Release-20180212.2
 * Jenkins build: http://jar.lyle.org:8080/job/dronin/1629/
 
